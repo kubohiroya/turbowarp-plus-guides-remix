@@ -1,0 +1,1033 @@
+kamishibai: "4.0"
+controls:
+  keymaps:
+    production:
+      Space: navigation.nextAction
+bubbleStyles:
+  lesson:
+    maxWidth: 320
+    textLocale: ja
+    distance: 0
+    tailLength: 8
+assets:
+  PuraIdle:
+    kind: costume
+    target: Pura
+    file: assets/pura.png
+  MokoIdle:
+    kind: costume
+    target: Moko
+    file: assets/moko.png
+  Unit1:
+    kind: costume
+    file: assets/Unit1.svg
+    target: Unit1
+  Unit2:
+    kind: costume
+    file: assets/Unit2.svg
+    target: Unit2
+  Unit3:
+    kind: costume
+    file: assets/Unit3.svg
+    target: Unit3
+  Unit4:
+    kind: costume
+    file: assets/Unit4.svg
+    target: Unit4
+  Unit5:
+    kind: costume
+    file: assets/Unit5.svg
+    target: Unit5
+  Unit6:
+    kind: costume
+    file: assets/Unit6.svg
+    target: Unit6
+  AnswerA:
+    kind: costume
+    file: assets/AnswerA.svg
+    target: AnswerA
+  AnswerB:
+    kind: costume
+    file: assets/AnswerB.svg
+    target: AnswerB
+  NextUnit:
+    kind: costume
+    file: assets/NextUnit.svg
+    target: NextUnit
+  Menu:
+    kind: costume
+    file: assets/Menu.svg
+    target: Menu
+  remixMenu:
+    kind: backdrop
+    file: assets/remixMenu.svg
+  remixButton1:
+    kind: costume
+    file: assets/remixButton1.svg
+    target: Unit1
+  remixButton2:
+    kind: costume
+    file: assets/remixButton2.svg
+    target: Unit2
+  remixButton3:
+    kind: costume
+    file: assets/remixButton3.svg
+    target: Unit3
+  remixButton4:
+    kind: costume
+    file: assets/remixButton4.svg
+    target: Unit4
+  remixButton5:
+    kind: costume
+    file: assets/remixButton5.svg
+    target: Unit5
+  remixButton6:
+    kind: costume
+    file: assets/remixButton6.svg
+    target: Unit6
+  Board_remix_source:
+    kind: backdrop
+    file: assets/Board_remix_source.svg
+  Quiz_remix_source:
+    kind: backdrop
+    file: assets/Quiz_remix_source.svg
+  Recap_remix_source:
+    kind: backdrop
+    file: assets/Recap_remix_source.svg
+  Board_remix_permission:
+    kind: backdrop
+    file: assets/Board_remix_permission.svg
+  Quiz_remix_permission:
+    kind: backdrop
+    file: assets/Quiz_remix_permission.svg
+  Recap_remix_permission:
+    kind: backdrop
+    file: assets/Recap_remix_permission.svg
+  Board_remix_dependencies:
+    kind: backdrop
+    file: assets/Board_remix_dependencies.svg
+  Quiz_remix_dependencies:
+    kind: backdrop
+    file: assets/Quiz_remix_dependencies.svg
+  Recap_remix_dependencies:
+    kind: backdrop
+    file: assets/Recap_remix_dependencies.svg
+  Board_remix_transfer:
+    kind: backdrop
+    file: assets/Board_remix_transfer.svg
+  Quiz_remix_transfer:
+    kind: backdrop
+    file: assets/Quiz_remix_transfer.svg
+  Recap_remix_transfer:
+    kind: backdrop
+    file: assets/Recap_remix_transfer.svg
+  Board_remix_adapt:
+    kind: backdrop
+    file: assets/Board_remix_adapt.svg
+  Quiz_remix_adapt:
+    kind: backdrop
+    file: assets/Quiz_remix_adapt.svg
+  Recap_remix_adapt:
+    kind: backdrop
+    file: assets/Recap_remix_adapt.svg
+  Board_remix_credit:
+    kind: backdrop
+    file: assets/Board_remix_credit.svg
+  Quiz_remix_credit:
+    kind: backdrop
+    file: assets/Quiz_remix_credit.svg
+  Recap_remix_credit:
+    kind: backdrop
+    file: assets/Recap_remix_credit.svg
+actors:
+  Pura: PuraIdle
+  Moko: MokoIdle
+  Unit1: Unit1
+  Unit2: Unit2
+  Unit3: Unit3
+  Unit4: Unit4
+  Unit5: Unit5
+  Unit6: Unit6
+  AnswerA: AnswerA
+  AnswerB: AnswerB
+  NextUnit: NextUnit
+  Menu: Menu
+cover:
+  backdrop: remixMenu
+scenes:
+  menu:
+    - stage: remixMenu
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.hide: {}
+    - Moko.hide: {}
+    - Unit1.show:
+        skin: remixButton1
+        x: -112
+        y: 55
+        scale: 100
+    - Unit2.show:
+        skin: remixButton2
+        x: 112
+        y: 55
+        scale: 100
+    - Unit3.show:
+        skin: remixButton3
+        x: -112
+        y: -12
+        scale: 100
+    - Unit4.show:
+        skin: remixButton4
+        x: 112
+        y: -12
+        scale: 100
+    - Unit5.show:
+        skin: remixButton5
+        x: -112
+        y: -79
+        scale: 100
+    - Unit6.show:
+        skin: remixButton6
+        x: 112
+        y: -79
+        scale: 100
+    - broadcastMessageAndWait: choice:remix_menu
+    - goto: menu
+  source_intro:
+    - stage: Board_remix_source
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Moko.say:
+        text: 星の列、気に入った！ スプライトごと使う？
+        seconds: 4.8
+        styles:
+          - lesson
+    - Pura.say:
+        text: まず何が欲しいか決めよう。星の絵、星が並ぶ処理、列を置くというアイデアはそれぞれ別に扱えるよ。
+        seconds: 9
+        styles:
+          - lesson
+    - Pura.say:
+        text: 同じ絵で動きを試すならコスチュームも使う。自分の絵で動きだけ使うなら、処理とその入力を見よう。
+        seconds: 9
+        styles:
+          - lesson
+    - goto: source_quiz
+  source_quiz:
+    - stage: Quiz_remix_source
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - AnswerA.show:
+        skin: AnswerA
+        x: -112
+        y: -57
+        scale: 100
+    - AnswerB.show:
+        skin: AnswerB
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:remix_source_quiz
+    - goto: source_quiz
+  source_retry:
+    - stage: Quiz_remix_source
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: プラの説明を思い出して、もう一度選んでみよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - goto: source_quiz
+  source_yes:
+    - stage: Recap_remix_source
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: 再利用の目的が決まると、確認する範囲を絞れる。
+        seconds: 5.1
+        styles:
+          - lesson
+    - Menu.show:
+        skin: Menu
+        x: 112
+        y: -57
+        scale: 100
+    - NextUnit.show:
+        skin: NextUnit
+        x: -112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:remix_source_yes
+    - goto: menu
+  permission_intro:
+    - stage: Board_remix_permission
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Moko.say:
+        text: 借りた絵に作者名を書けば、もう配っていい？
+        seconds: 4.8
+        styles:
+          - lesson
+    - Pura.say:
+        text: まず元の作品と素材の利用条件を確かめよう。作者の表示と、改変・再配布が許される条件はそれぞれ確認するよ。
+        seconds: 9.8
+        styles:
+          - lesson
+    - Pura.say:
+        text: この講座の練習用の星は制作した素材。別の作品から音を持ってきたら、その音の条件も確かめる。
+        seconds: 8.7
+        styles:
+          - lesson
+    - goto: permission_quiz
+  permission_quiz:
+    - stage: Quiz_remix_permission
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - AnswerA.show:
+        skin: AnswerA
+        x: -112
+        y: -57
+        scale: 100
+    - AnswerB.show:
+        skin: AnswerB
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:remix_permission_quiz
+    - goto: permission_quiz
+  permission_retry:
+    - stage: Quiz_remix_permission
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: プラの説明を思い出して、もう一度選んでみよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - goto: permission_quiz
+  permission_yes:
+    - stage: Recap_remix_permission
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: 作品に含まれる素材の条件も確認し、必要な表示を残そう。
+        seconds: 5.8
+        styles:
+          - lesson
+    - Menu.show:
+        skin: Menu
+        x: 112
+        y: -57
+        scale: 100
+    - NextUnit.show:
+        skin: NextUnit
+        x: -112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:remix_permission_yes
+    - goto: menu
+  dependencies_intro:
+    - stage: Board_remix_dependencies
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Moko.say:
+        text: 処理だけ移したら星が出なくなった！
+        seconds: 4.5
+        styles:
+          - lesson
+    - Pura.say:
+        text: ブロックの定義、変数、メッセージ、コスチュームを順に見よう。呼び出し側の処理だけを持っていくと、残りが必要なことがある。
+        seconds: 11.1
+        styles:
+          - lesson
+    - Pura.say:
+        text: この例なら「星を並べる」の定義と G キーからの呼び出しを組にして探せるよ。
+        seconds: 7.5
+        styles:
+          - lesson
+    - broadcastMessageAndWait: lesson:remix_dependencies
+    - goto: dependencies_quiz
+  dependencies_quiz:
+    - stage: Quiz_remix_dependencies
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - AnswerA.show:
+        skin: AnswerA
+        x: -112
+        y: -57
+        scale: 100
+    - AnswerB.show:
+        skin: AnswerB
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:remix_dependencies_quiz
+    - goto: dependencies_quiz
+  dependencies_retry:
+    - stage: Quiz_remix_dependencies
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: プラの説明を思い出して、もう一度選んでみよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - goto: dependencies_quiz
+  dependencies_yes:
+    - stage: Recap_remix_dependencies
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: 移す前に、動かすために必要なものをリストにしよう。
+        seconds: 5.4
+        styles:
+          - lesson
+    - Menu.show:
+        skin: Menu
+        x: 112
+        y: -57
+        scale: 100
+    - NextUnit.show:
+        skin: NextUnit
+        x: -112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:remix_dependencies_yes
+    - goto: menu
+  transfer_intro:
+    - stage: Board_remix_transfer
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Moko.say:
+        text: コピーできたら、数字も色も全部変えよう！
+        seconds: 4.6
+        styles:
+          - lesson
+    - Pura.say:
+        text: まず元と同じ条件で動かそう。移した直後に違いがあればコピー時の不足を調べられる。元と同じなら変更に進める。
+        seconds: 9.9
+        styles:
+          - lesson
+    - Pura.say:
+        text: 「星の原案」を複製して別名を付け、練習用のコピーで G の動きを比べる。
+        seconds: 7.2
+        styles:
+          - lesson
+    - goto: transfer_quiz
+  transfer_quiz:
+    - stage: Quiz_remix_transfer
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - AnswerA.show:
+        skin: AnswerA
+        x: -112
+        y: -57
+        scale: 100
+    - AnswerB.show:
+        skin: AnswerB
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:remix_transfer_quiz
+    - goto: transfer_quiz
+  transfer_retry:
+    - stage: Quiz_remix_transfer
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: プラの説明を思い出して、もう一度選んでみよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - goto: transfer_quiz
+  transfer_yes:
+    - stage: Recap_remix_transfer
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: まず動く状態をそろえると、その後の変更の影響を調べやすい。
+        seconds: 6.1
+        styles:
+          - lesson
+    - Menu.show:
+        skin: Menu
+        x: 112
+        y: -57
+        scale: 100
+    - NextUnit.show:
+        skin: NextUnit
+        x: -112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:remix_transfer_yes
+    - goto: menu
+  adapt_intro:
+    - stage: Board_remix_adapt
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Moko.say:
+        text: 自分の作品では、星は三つでいいな。
+        seconds: 4.5
+        styles:
+          - lesson
+    - Pura.say:
+        text: 定義を共用できる形なら、まず呼び出しの入力だけ変えよう。星の個数を 5 から 3 にすれば、並べ方の処理はそのまま使える。
+        seconds: 11.2
+        styles:
+          - lesson
+    - Pura.say:
+        text: 同じ入力で比べたコピーを使って、個数だけ変える。結果は星が三つになり、間隔は引き継がれる。
+        seconds: 8.7
+        styles:
+          - lesson
+    - goto: adapt_quiz
+  adapt_quiz:
+    - stage: Quiz_remix_adapt
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - AnswerA.show:
+        skin: AnswerA
+        x: -112
+        y: -57
+        scale: 100
+    - AnswerB.show:
+        skin: AnswerB
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:remix_adapt_quiz
+    - goto: adapt_quiz
+  adapt_retry:
+    - stage: Quiz_remix_adapt
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: プラの説明を思い出して、もう一度選んでみよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - goto: adapt_quiz
+  adapt_yes:
+    - stage: Recap_remix_adapt
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: 入力と処理を分けておくと、自分の用途に合わせやすい。
+        seconds: 5.6
+        styles:
+          - lesson
+    - Menu.show:
+        skin: Menu
+        x: 112
+        y: -57
+        scale: 100
+    - NextUnit.show:
+        skin: NextUnit
+        x: -112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:remix_adapt_yes
+    - goto: menu
+  credit_intro:
+    - stage: Board_remix_credit
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Moko.say:
+        text: 「星がきれいです」って書けば分かる？
+        seconds: 4.5
+        styles:
+          - lesson
+    - Pura.say:
+        text: 何を借り、何を変え、どう試すかを書こう。元を探したい人も、遊びたい人も、別の場所から来られる説明にする。
+        seconds: 9.8
+        styles:
+          - lesson
+    - Pura.say:
+        text: 「練習用の星を複製。H で三つ、G で原案の五つ。出典は同梱の NOTICE」と書けば再現できる。
+        seconds: 9.3
+        styles:
+          - lesson
+    - goto: credit_quiz
+  credit_quiz:
+    - stage: Quiz_remix_credit
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - AnswerA.show:
+        skin: AnswerA
+        x: -112
+        y: -57
+        scale: 100
+    - AnswerB.show:
+        skin: AnswerB
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:remix_credit_quiz
+    - goto: credit_quiz
+  credit_retry:
+    - stage: Quiz_remix_credit
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: プラの説明を思い出して、もう一度選んでみよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - goto: credit_quiz
+  credit_yes:
+    - stage: Recap_remix_credit
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: 次の人が元を確認して、自分でも改変できる形で渡そう。
+        seconds: 5.6
+        styles:
+          - lesson
+    - Menu.show:
+        skin: Menu
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:remix_credit_yes
+    - goto: menu

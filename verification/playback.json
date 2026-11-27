@@ -1,0 +1,84 @@
+{
+  "ok": true,
+  "headless": true,
+  "editorRevision": "2a2791fb675ceae88dcfb485909814f3aa20ad83",
+  "artifact": {
+    "filename": "remix-4.0.sb3",
+    "bytes": 5243414,
+    "sha256": "8ac2d4e2aa52723331132e783d65d3707e50052f0668771759ece4110dba8d3d"
+  },
+  "checks": [
+    {
+      "practice": [
+        "G creates five star clones and releases them"
+      ]
+    },
+    {
+      "unit": "source",
+      "route": "next unit and green-flag reset"
+    },
+    {
+      "unit": "source",
+      "paths": [
+        "selected",
+        "retry",
+        "correct",
+        "next unit"
+      ]
+    },
+    {
+      "unit": "permission",
+      "paths": [
+        "selected",
+        "retry",
+        "correct",
+        "menu"
+      ]
+    },
+    {
+      "unit": "dependencies",
+      "guide": "click"
+    },
+    {
+      "unit": "dependencies",
+      "guide": "X skip"
+    },
+    {
+      "unit": "dependencies",
+      "paths": [
+        "selected",
+        "retry",
+        "correct",
+        "menu"
+      ]
+    },
+    {
+      "unit": "transfer",
+      "paths": [
+        "selected",
+        "retry",
+        "correct",
+        "menu"
+      ]
+    },
+    {
+      "unit": "adapt",
+      "paths": [
+        "selected",
+        "retry",
+        "correct",
+        "menu"
+      ]
+    },
+    {
+      "unit": "credit",
+      "paths": [
+        "selected",
+        "retry",
+        "correct",
+        "menu"
+      ]
+    }
+  ],
+  "errors": []
+}
