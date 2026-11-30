@@ -23,8 +23,8 @@
   },
   "artifact": {
     "filename": "remix-4.0.sb3",
-    "bytes": 5217271,
-    "sha256": "5c00f8a15c2db55b750fba182cf29c2a82aa93b3f1ae172ebd03288431ce620b"
+    "bytes": 2480210,
+    "sha256": "fe652fdabcc31f2a3ca16b575a8fbe4ba11c14b1698d2cb79ac9423719ab93de"
   },
   "units": [
     {
@@ -37,7 +37,7 @@
     },
     {
       "unit": "dependencies",
-      "dialogueSeconds": 28
+      "dialogueSeconds": 35
     },
     {
       "unit": "transfer",
