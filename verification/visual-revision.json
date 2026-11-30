@@ -1,0 +1,20 @@
+{
+  "headless": true,
+  "editorRevision": "dc09164e1633a7fe6bd8badafd9bfc91a707ce57",
+  "artifact": {
+    "filename": "remix-4.0.sb3",
+    "bytes": 2480210,
+    "sha256": "fe652fdabcc31f2a3ca16b575a8fbe4ba11c14b1698d2cb79ac9423719ab93de"
+  },
+  "stageVisuals": 6,
+  "observedDialogueCostumes": [
+    "MokoSurprise",
+    "PuraSurprise",
+    "PuraExplain",
+    "MokoExplain"
+  ],
+  "checks": [
+    "diagram, read pacing, expression switches",
+    "wrong-answer retry, both celebrations, return to menu"
+  ]
+}
