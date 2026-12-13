@@ -1,49 +1,73 @@
 {
   "version": 1,
   "course": "remix",
-  "title": "リミックス",
+  "title": "プラとモコのリミックス講座",
   "lessons": [
     {
       "id": "remix-source",
       "unit": "source",
+      "file": "source.json",
+      "source": "lessons/remix-source.k4.yml",
+      "presentation": "lessons/remix-source.presentation.json",
       "title": "リミックス：使うものを決める",
       "summary": "再利用したい見た目と処理を分け、取り込む範囲を決められます。",
-      "file": "source.json"
+      "project": "../work/remix-source-4.0.sb3",
+      "script": "../work/remix-source.k4.yml"
     },
     {
       "id": "remix-permission",
       "unit": "permission",
+      "file": "permission.json",
+      "source": "lessons/remix-permission.k4.yml",
+      "presentation": "lessons/remix-permission.presentation.json",
       "title": "リミックス：出典を確かめる",
       "summary": "コードと画像それぞれの出典・利用条件・変更の記録を確認できます。",
-      "file": "permission.json"
+      "project": "../work/remix-permission-4.0.sb3",
+      "script": "../work/remix-permission.k4.yml"
     },
     {
       "id": "remix-dependencies",
       "unit": "dependencies",
+      "file": "dependencies.json",
+      "source": "lessons/remix-dependencies.k4.yml",
+      "presentation": "lessons/remix-dependencies.presentation.json",
       "title": "リミックス：つながりを探す",
       "summary": "ブロックが参照する変数・素材・メッセージ・拡張を洗い出せます。",
-      "file": "dependencies.json"
+      "project": "../work/remix-dependencies-4.0.sb3",
+      "script": "../work/remix-dependencies.k4.yml"
     },
     {
       "id": "remix-transfer",
       "unit": "transfer",
+      "file": "transfer.json",
+      "source": "lessons/remix-transfer.k4.yml",
+      "presentation": "lessons/remix-transfer.presentation.json",
       "title": "リミックス：小さく移す",
       "summary": "スプライトを小さな単位で複製・移動し、移動先で元の動きを確認できます。",
-      "file": "transfer.json"
+      "project": "../work/remix-transfer-4.0.sb3",
+      "script": "../work/remix-transfer.k4.yml"
     },
     {
       "id": "remix-adapt",
       "unit": "adapt",
+      "file": "adapt.json",
+      "source": "lessons/remix-adapt.k4.yml",
+      "presentation": "lessons/remix-adapt.presentation.json",
       "title": "リミックス：一つ変えて試す",
       "summary": "原案を残しながら入力を一つ変え、改造による違いを説明できます。",
-      "file": "adapt.json"
+      "project": "../work/remix-adapt-4.0.sb3",
+      "script": "../work/remix-adapt.k4.yml"
     },
     {
       "id": "remix-credit",
       "unit": "credit",
+      "file": "credit.json",
+      "source": "lessons/remix-credit.k4.yml",
+      "presentation": "lessons/remix-credit.presentation.json",
       "title": "リミックス：次の人へ渡す",
       "summary": "出典・利用条件・変更点・再現方法をまとめ、次の人が確認できる形で渡せます。",
-      "file": "credit.json"
+      "project": "../work/remix-credit-4.0.sb3",
+      "script": "../work/remix-credit.k4.yml"
     }
   ]
 }
