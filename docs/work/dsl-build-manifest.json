@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "course": "remix",
+  "app": {
+    "version": "4.0.91",
+    "baseSha256": "0e0237feaecf7c189caf09612adac63b962ba47a7e936807804de203d3374f8b",
+    "runtimeSha256": "58b3edd66c207cfa7d17bd2c295d8b4daedad485bacedcedba41cb9723b73e0a",
+    "requiredCapability": "direct-story-start-v1"
+  },
+  "artifacts": [
+    {
+      "filename": "remix-source-4.0.sb3",
+      "bytes": 1844957,
+      "sha256": "091496b453fef039492e7d01f700e1a8b307f16596687a60cc9dfae106157824",
+      "source": "story/lessons/remix-source.k4.yml",
+      "sourceSha256": "6ede3a69269bee33ed0f51bdecd7d2fa479f0ca8b5fcfbc28583e433d40caa07",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：使うものを決める",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "remix-permission-4.0.sb3",
+      "bytes": 1845088,
+      "sha256": "7ee65bf023b8d7e158f11dee6927992518c255863ec9c674ca36099dc9794f6b",
+      "source": "story/lessons/remix-permission.k4.yml",
+      "sourceSha256": "8d954c5dc9baaf972569b6013f9915cb6021a50d70a3eb8a55711e2997066e01",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：出典を確かめる",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "remix-dependencies-4.0.sb3",
+      "bytes": 1845959,
+      "sha256": "b093c8f742ddf5417f51cf00b867d836d7ca305af766019e6b4b6d02262b15be",
+      "source": "story/lessons/remix-dependencies.k4.yml",
+      "sourceSha256": "f69b71e9bb545b952fa4d9aec05c2242811369d42074d2cb2041434b7a143d3f",
+      "sections": 4,
+      "speeches": 19,
+      "targets": [
+        "Stage",
+        "講座：つながりを探す",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 1
+    },
+    {
+      "filename": "remix-transfer-4.0.sb3",
+      "bytes": 1845091,
+      "sha256": "e29fed7ac36f9f9687168a30ef665917614ecd9ecd943fcb36a5e2339d8bd40f",
+      "source": "story/lessons/remix-transfer.k4.yml",
+      "sourceSha256": "79478362da6c99be6a26261903be378372011a6fb67413f5957ea27b5fe5d7d2",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：小さく移す",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "remix-adapt-4.0.sb3",
+      "bytes": 1844839,
+      "sha256": "52d6d48d6c08541682572c2d6fe43fc85fe30e3a03116a12275bc17f22fd6e10",
+      "source": "story/lessons/remix-adapt.k4.yml",
+      "sourceSha256": "f901b7b49844f8617eb1b3d27913c096d504fc98ff229b8b93ea1ff518e75b57",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：一つ変えて試す",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "remix-credit-4.0.sb3",
+      "bytes": 1845021,
+      "sha256": "29cfaa2d366ded59393cb186946ae3221b522c9a49332e17e2059415b8ba1023",
+      "source": "story/lessons/remix-credit.k4.yml",
+      "sourceSha256": "e681305718fe8e8539b7236dade0ecd5a3a76534d966e3d99895e00de43eb760",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：次の人へ渡す",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "remix-4.0.sb3",
+      "bytes": 1882593,
+      "sha256": "07c8af3065e7c3d6ea3f4d3fb06c050d0973c4888b4d40a7f1d7be4396d01760",
+      "source": "story/remix.k4.yml",
+      "sourceSha256": "5f81684cb427fcc0508dd07eb3719f0dd177f16c04a61a3d6b1811c807c99da6",
+      "sections": 24,
+      "speeches": 109,
+      "targets": [
+        "Stage",
+        "講座：使うものを決める",
+        "講座：出典を確かめる",
+        "講座：つながりを探す",
+        "講座：小さく移す",
+        "講座：一つ変えて試す",
+        "講座：次の人へ渡す",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 1
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-13",
+  "course": "remix",
+  "baseCommit": "fc3835181d10bb0582b84a4aa007e8e4943bfb8f",
+  "branch": "codex/guide/all-tutorial-dsl",
+  "issue": "kubohiroya/turbowarp-plus-guides-intro#5",
+  "lessons": 6,
+  "sections": 24,
+  "speeches": 109,
+  "references": 36,
+  "wordingChanges": 14,
+  "contentParity": "All original speech IDs, actors, order, stamps, links and placement retained; only documented wording adapted to native playback.",
+  "practiceSprites": "Original practice target JSON and every asset matched the pre-migration git contents.",
+  "staticChecks": {
+    "talk": "passed",
+    "dslTests": 6,
+    "gitDiffCheck": "passed"
+  },
+  "headless": {
+    "editorCommit": "88477f07cbf7d0799e987595a18998cbaf904126",
+    "guiCommit": "ee8b44bfc8a40aa9afd62e459c6801216d7d01eb",
+    "artifacts": [
+      {
+        "course": "remix",
+        "artifact": "remix-permission-4.0.sb3",
+        "source": "story/lessons/remix-permission.k4.yml",
+        "sha256": "7ee65bf023b8d7e158f11dee6927992518c255863ec9c674ca36099dc9794f6b",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "remix",
+        "artifact": "remix-transfer-4.0.sb3",
+        "source": "story/lessons/remix-transfer.k4.yml",
+        "sha256": "e29fed7ac36f9f9687168a30ef665917614ecd9ecd943fcb36a5e2339d8bd40f",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "remix",
+        "artifact": "remix-credit-4.0.sb3",
+        "source": "story/lessons/remix-credit.k4.yml",
+        "sha256": "29cfaa2d366ded59393cb186946ae3221b522c9a49332e17e2059415b8ba1023",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "remix",
+        "artifact": "remix-source-4.0.sb3",
+        "source": "story/lessons/remix-source.k4.yml",
+        "sha256": "091496b453fef039492e7d01f700e1a8b307f16596687a60cc9dfae106157824",
+        "fullFlow": true,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "remix",
+        "artifact": "remix-dependencies-4.0.sb3",
+        "source": "story/lessons/remix-dependencies.k4.yml",
+        "sha256": "b093c8f742ddf5417f51cf00b867d836d7ca305af766019e6b4b6d02262b15be",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "remix",
+        "artifact": "remix-adapt-4.0.sb3",
+        "source": "story/lessons/remix-adapt.k4.yml",
+        "sha256": "52d6d48d6c08541682572c2d6fe43fc85fe30e3a03116a12275bc17f22fd6e10",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "remix",
+        "artifact": "remix-4.0.sb3",
+        "source": "story/remix.k4.yml",
+        "sha256": "07c8af3065e7c3d6ea3f4d3fb06c050d0973c4888b4d40a7f1d7be4396d01760",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      }
+    ],
+    "errors": [],
+    "scope": "Every unit and combined course: editable source, direct start, default triangle, stable pair. Full dialogue playback for the first unit of each course and keyword search.",
+    "documentEditor": {
+      "version": "0.4.1",
+      "shasum": "3e7a81de8421cdfb6018bd808b71dbe0dbf9602a",
+      "integrity": "sha512-jmBlO5OY6YfiqOySCmQk97k8nBN2qgHYGLfyfteSu+eW4tgiCTzCDeI6+73RKW3ZDTggWL2RP6AwxsvijfTngw==",
+      "runtimeFilesMatchLocalPreview": true,
+      "provenance": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@kubohiroya%2fturbowarp-document-editor@0.4.1",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      }
+    },
+    "previewSnapshot": "1797150744198-c0657051"
+  },
+  "runtime": {
+    "version": "4.0.91",
+    "baseSha256": "0e0237feaecf7c189caf09612adac63b962ba47a7e936807804de203d3374f8b",
+    "runtimeSha256": "58b3edd66c207cfa7d17bd2c295d8b4daedad485bacedcedba41cb9723b73e0a",
+    "requiredCapability": "direct-story-start-v1"
+  },
+  "publication": "Built from the published App package and official SB3; every archive matches the headless-tested bytes. PR and Pages publication are tracked in GitHub.",
+  "publishedArtifactParity": {
+    "appRelease": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/tag/v4.0.91",
+    "appCommit": "4be764e233247b71897928ad0dd59a82592902b2",
+    "allCourseArchivesMatchBrowserTestedBytes": true,
+    "sha256": {
+      "remix-source-4.0.sb3": "091496b453fef039492e7d01f700e1a8b307f16596687a60cc9dfae106157824",
+      "remix-permission-4.0.sb3": "7ee65bf023b8d7e158f11dee6927992518c255863ec9c674ca36099dc9794f6b",
+      "remix-dependencies-4.0.sb3": "b093c8f742ddf5417f51cf00b867d836d7ca305af766019e6b4b6d02262b15be",
+      "remix-transfer-4.0.sb3": "e29fed7ac36f9f9687168a30ef665917614ecd9ecd943fcb36a5e2339d8bd40f",
+      "remix-adapt-4.0.sb3": "52d6d48d6c08541682572c2d6fe43fc85fe30e3a03116a12275bc17f22fd6e10",
+      "remix-credit-4.0.sb3": "29cfaa2d366ded59393cb186946ae3221b522c9a49332e17e2059415b8ba1023",
+      "remix-4.0.sb3": "07c8af3065e7c3d6ea3f4d3fb06c050d0973c4888b4d40a7f1d7be4396d01760"
+    }
+  }
+}

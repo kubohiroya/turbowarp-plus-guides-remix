@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "remix",
+  "title": "プラとモコのリミックス講座",
+  "summary": "素材とコードの出典・依存・変更点を確認し、小さく取り込んで再利用します。",
+  "legacyName": "remix",
+  "extraSources": [],
+  "lessons": [
+    {
+      "id": "remix-source",
+      "unit": "source",
+      "file": "source.json",
+      "source": "lessons/remix-source.k4.yml",
+      "presentation": "lessons/remix-source.presentation.json"
+    },
+    {
+      "id": "remix-permission",
+      "unit": "permission",
+      "file": "permission.json",
+      "source": "lessons/remix-permission.k4.yml",
+      "presentation": "lessons/remix-permission.presentation.json"
+    },
+    {
+      "id": "remix-dependencies",
+      "unit": "dependencies",
+      "file": "dependencies.json",
+      "source": "lessons/remix-dependencies.k4.yml",
+      "presentation": "lessons/remix-dependencies.presentation.json"
+    },
+    {
+      "id": "remix-transfer",
+      "unit": "transfer",
+      "file": "transfer.json",
+      "source": "lessons/remix-transfer.k4.yml",
+      "presentation": "lessons/remix-transfer.presentation.json"
+    },
+    {
+      "id": "remix-adapt",
+      "unit": "adapt",
+      "file": "adapt.json",
+      "source": "lessons/remix-adapt.k4.yml",
+      "presentation": "lessons/remix-adapt.presentation.json"
+    },
+    {
+      "id": "remix-credit",
+      "unit": "credit",
+      "file": "credit.json",
+      "source": "lessons/remix-credit.k4.yml",
+      "presentation": "lessons/remix-credit.presentation.json"
+    }
+  ]
+}
