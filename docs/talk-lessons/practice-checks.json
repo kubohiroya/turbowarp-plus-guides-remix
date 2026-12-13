@@ -1,0 +1,62 @@
+[
+  {
+    "id": "remix-source",
+    "fixture": "assets/source.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "remix-permission",
+    "fixture": "assets/permission.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "remix-dependencies",
+    "fixture": "assets/dependencies.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "remix-transfer",
+    "fixture": "assets/transfer.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "remix-adapt",
+    "fixture": "assets/adapt.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "remix-credit",
+    "fixture": "assets/credit.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  }
+]

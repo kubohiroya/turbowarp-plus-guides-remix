@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "course": "remix",
+  "title": "リミックス",
+  "lessons": [
+    {
+      "id": "remix-source",
+      "unit": "source",
+      "title": "リミックス：使うものを決める",
+      "summary": "再利用したい見た目と処理を分け、取り込む範囲を決められます。",
+      "file": "source.json"
+    },
+    {
+      "id": "remix-permission",
+      "unit": "permission",
+      "title": "リミックス：出典を確かめる",
+      "summary": "コードと画像それぞれの出典・利用条件・変更の記録を確認できます。",
+      "file": "permission.json"
+    },
+    {
+      "id": "remix-dependencies",
+      "unit": "dependencies",
+      "title": "リミックス：つながりを探す",
+      "summary": "ブロックが参照する変数・素材・メッセージ・拡張を洗い出せます。",
+      "file": "dependencies.json"
+    },
+    {
+      "id": "remix-transfer",
+      "unit": "transfer",
+      "title": "リミックス：小さく移す",
+      "summary": "スプライトを小さな単位で複製・移動し、移動先で元の動きを確認できます。",
+      "file": "transfer.json"
+    },
+    {
+      "id": "remix-adapt",
+      "unit": "adapt",
+      "title": "リミックス：一つ変えて試す",
+      "summary": "原案を残しながら入力を一つ変え、改造による違いを説明できます。",
+      "file": "adapt.json"
+    },
+    {
+      "id": "remix-credit",
+      "unit": "credit",
+      "title": "リミックス：次の人へ渡す",
+      "summary": "出典・利用条件・変更点・再現方法をまとめ、次の人が確認できる形で渡せます。",
+      "file": "credit.json"
+    }
+  ]
+}
