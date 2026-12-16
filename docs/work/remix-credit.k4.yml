@@ -12,80 +12,102 @@ variables:
 scenes:
   motivation:
     # 1 動機
-    - stage: motivationBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
+        styles: [moko]
         stableId: want
         text: 改造した作品を渡すとき、元の作者と自分の変更が分かるようにしたい。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: clarify
         text: クレジットに加え、何をどう試せば差が分かるかも残したいのかな？
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: answer
         text: うん。GとHの比較手順まで書きたい。
         waitFor: advance
     - goto: feature
   feature:
     # 2 機能
-    - stage: featureBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: capability
         text: 出典・利用条件・変更点・再現方法をまとめ、次の人が確認できる形で渡せます。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-0
         text: 「星がきれいです」って書けば分かる？
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-1
         text: 何を借り、何を変え、どう試すかを書こう。元を探したい人も、遊びたい人も、別の場所から来られる説明にする。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-2
         text: 「練習用の星を複製。H で三つ、G で原案の五つ。出典は同梱の NOTICE」と書けば再現できる。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: how
         text: 「次の人へ渡す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
   practice:
     # 3 使い方
-    - stage: practiceBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: practice-0
         text: 出典とライセンス、同梱するNOTICEなどを整理し、配布物から読める場所へ置こう。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: practice-1
         text: 「元の5個をG、変更した3個をHで表示。間隔60と消える時間は同じ」と変更点を書くね。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: practice-2
         text: 新しく開いたコピーでGとHを順番に実行し、記載した結果を再確認しよう。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: practice-3
         text: 受け手へ必要なEditorや拡張、最初の操作、未確認の環境を案内するね。画像とコードの出典を一括で省略しない。
         waitFor: advance
     - goto: more
   more:
     # 4 補足
-    - stage: moreBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: question
         text: |-
           この場面で試すなら、どちら？
@@ -94,35 +116,44 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: explanation
         text: B。次の人が元を確認して、自分でも改変できる形で渡そう。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: caution-0
         text: 確認していない元作者の意図や承認を、事実として書かない。出典の記載と推薦・承認は別。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: caution-1
         text: コピー先で編集を続けた場合は、改造内容と動作確認の記録も更新する。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles: [moko]
         stableId: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           次の人が元を確認して、自分でも改変できる形で渡そう。
         waitFor: advance
+bubbleStyles:
+  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+  pura: { fillColor: '#cfe2ff' }
+  moko: { fillColor: '#d3f1c8' }
+textStyles:
+  # 上部の見出し。単元名と場面名は variables から表示します。
+  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }
   MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-  motivationBoard: { kind: backdrop, name: motivation }
-  featureBoard: { kind: backdrop, name: feature }
-  practiceBoard: { kind: backdrop, name: practice }
-  moreBoard: { kind: backdrop, name: more }
-actors: { Pura: PuraExplain, Moko: MokoThink }
-cover: { backdrop: motivationBoard }
+  board: { kind: backdrop, name: board }
+  Heading: { kind: costume, target: Heading, name: Heading }
+actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+cover: { backdrop: board }
 controls:
   keymaps:
     production:
