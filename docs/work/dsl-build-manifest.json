@@ -2,18 +2,18 @@
   "version": 1,
   "course": "remix",
   "app": {
-    "version": "4.0.103",
-    "baseSha256": "35ae0f537f3eb057295fed65164b4746a0429f8148a0646e50c5cfcab863fd8a",
-    "runtimeSha256": "4b5198b9892bb1479685998a4215151848aa51ed0e57e365662d8108921e63a1",
+    "version": "4.0.105",
+    "baseSha256": "5a1f55e2a7e8d63ed613b567c675b0eb66e0ab6cf60c2a1dec4e0e13e4fae678",
+    "runtimeSha256": "dac370a9f88f459aa14350bf6c3748c3a6f4616b82852b221bc9fc51775a9d42",
     "requiredCapability": "direct-story-start-v1"
   },
   "artifacts": [
     {
       "filename": "remix-source-4.0.sb3",
-      "bytes": 1855314,
-      "sha256": "0341b57e1ca01f6c2a0f27c24de804c6ffd9bb89170a3943280e6dd7b67883c7",
+      "bytes": 1855596,
+      "sha256": "1480c43c74e89ee07204c66ae9339e4ba0398a94f4dda87ab0e235c0a4a8c99a",
       "source": "story/lessons/remix-source.k4.yml",
-      "sourceSha256": "2550015ab6074b9cc1d5cb1b7ba2095a0d607f265ea4ff4615f64798573762c7",
+      "sourceSha256": "fe702ef83181e38ccd3c5c1fa209185b72a28340d9ace4035db0b4a8daeef1cf",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -27,10 +27,10 @@
     },
     {
       "filename": "remix-permission-4.0.sb3",
-      "bytes": 1855436,
-      "sha256": "13055ddd67ce068ad077efd382d27b8e08d800dc22e501f19ed5000905cee167",
+      "bytes": 1855725,
+      "sha256": "d774dc8d0ce054861a9b18415b7cd1b6bca63736adcd416fb07722a3e190f12f",
       "source": "story/lessons/remix-permission.k4.yml",
-      "sourceSha256": "b54274ad5b83863d064d1f549261d8a18391b7ccdefe1dc79221a1cc6c3b85ad",
+      "sourceSha256": "78817033e03d4b1148fbb7e93c7cfe59b5d852fef3a4bd07ae31ed709d9ef68b",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -44,10 +44,10 @@
     },
     {
       "filename": "remix-dependencies-4.0.sb3",
-      "bytes": 1856082,
-      "sha256": "9612c6c8d323b833cd5fb8775f058486399fadd0a0454c6784849672a333ac1a",
+      "bytes": 1856608,
+      "sha256": "51e1e9dbfb2bec270c6503a98fc8b58c94653fc1ed626f7b50456b82198c934a",
       "source": "story/lessons/remix-dependencies.k4.yml",
-      "sourceSha256": "4d7a3669f813538895927e30f5133b8f308e64f3d4f040622f9f6f65ed06a4a1",
+      "sourceSha256": "30f5844af6dc0ab9173fbb62b2ea26f7d74f9d9333b7c36c7b22209eb41a2d3c",
       "sections": 4,
       "speeches": 19,
       "targets": [
@@ -61,10 +61,10 @@
     },
     {
       "filename": "remix-transfer-4.0.sb3",
-      "bytes": 1855448,
-      "sha256": "0a699bcb11620ab1c79c4502d65073210dd98b6132a3735652d9f0120ea2437a",
+      "bytes": 1855714,
+      "sha256": "41afd7c6db113bbdec453c407a86b6494c8d90bc60e4d0f99261d7e5b4fda8a2",
       "source": "story/lessons/remix-transfer.k4.yml",
-      "sourceSha256": "637693dc4a2d422f8ac5ecda7da853dc207e5c4e8e3edceb403b4b37b0b4d5c9",
+      "sourceSha256": "4c1b27d83ff02f18ce8341a49db33ded07b86f3c49c35c8af4e03580ddca3111",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -78,10 +78,10 @@
     },
     {
       "filename": "remix-adapt-4.0.sb3",
-      "bytes": 1855228,
-      "sha256": "5e214102872069a9e4fc20bf5d65c87ea75d5582f905b60fbbab88d85f76b348",
+      "bytes": 1855505,
+      "sha256": "9145c03460a7c43080efb61e674adcd1a27b8f5403ccae6012e7c2ac8504094c",
       "source": "story/lessons/remix-adapt.k4.yml",
-      "sourceSha256": "e069ba1e8ece8932a1c61fdcacc1d697ce144fdb0899594647565396efb482b0",
+      "sourceSha256": "51ea8ffb32a696ae9e890d6c5d966c26269b79162fc2c0d7dfef82550992cfea",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -95,10 +95,10 @@
     },
     {
       "filename": "remix-credit-4.0.sb3",
-      "bytes": 1855411,
-      "sha256": "69460b0ba9c3a1efffc7ea680b0168ddf6dfcb25c3efe75aa7ded81ebb97e49b",
+      "bytes": 1855692,
+      "sha256": "2acbce194579807b8c7436c392ad6d4133fa5fac29ceb904fb325c76c7f7c50c",
       "source": "story/lessons/remix-credit.k4.yml",
-      "sourceSha256": "eb65c10b95d95836fe20e57cbc9212685a2e509ba2cd87b746d78e5962470905",
+      "sourceSha256": "0219e523d2d8e2a409f3a3f1a10a77a2170c1847a91c604f4b034bdff2bfc8ee",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -112,10 +112,10 @@
     },
     {
       "filename": "remix-4.0.sb3",
-      "bytes": 1889909,
-      "sha256": "9a8c81cca86294d95d1ede357ebce85a339a05358793df8918b102ae21290722",
+      "bytes": 1890634,
+      "sha256": "63df59982a100a688f1136efce238718bd0382a61d617fd4bf85a98d6993d5a5",
       "source": "story/remix.k4.yml",
-      "sourceSha256": "eb74a696d7248dd77da6342b377c826d1a9bef4a428dc792378718fe78d2877f",
+      "sourceSha256": "b7bf32cf2a0b4a699b77643078f11819baf90bcce2f8ccae58a87ae5fd442502",
       "sections": 24,
       "speeches": 109,
       "targets": [
