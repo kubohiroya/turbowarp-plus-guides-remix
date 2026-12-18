@@ -181,7 +181,7 @@ scenes:
           この場面で試すなら、どちら？
           A：使いたい要素を一つ選ぶ
           B：全部を取り込んでから考える
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -388,7 +388,7 @@ scenes:
           この場面で試すなら、どちら？
           A：作品の作者名だけ書く
           B：素材ごとに利用条件を読む
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -602,7 +602,7 @@ scenes:
           この場面で試すなら、どちら？
           A：定義と入力のつながりを見る
           B：見えた呼び出しだけ移す
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -809,7 +809,7 @@ scenes:
           この場面で試すなら、どちら？
           A：コピーと仕様変更を同時にする
           B：移した時点の動きを確かめる
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1016,7 +1016,7 @@ scenes:
           この場面で試すなら、どちら？
           A：変えたい入力を一つ選ぶ
           B：並べる処理も同時に作り直す
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1223,7 +1223,7 @@ scenes:
           この場面で試すなら、どちら？
           A：見た目の感想だけを書く
           B：出典・変更点・操作を書く
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1292,7 +1292,6 @@ cover:
 controls:
   keymaps:
     tutorial:
-      Space: null
       ArrowLeft: history.previousAction
       ArrowRight: navigation.nextAction
       ArrowUp: history.previousScene
