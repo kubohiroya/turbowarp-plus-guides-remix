@@ -1,0 +1,438 @@
+{
+  "inputs": "a9b807b0e8850a06dfc828ee177f32c3406cbd9a2e4e052625fa6d518dcdd2e6",
+  "renderer": "9194208b0a08ac000fc4f628148e183c083d3be79df6ba71df5d811628a675bc",
+  "files": {
+    "assets/diagram-remix-source-0.gif": {
+      "input": "55362d2fc36e5606887e974f3be670aff6253d16fd55688ef7b1c5a5065b5efe",
+      "sha256": "b972ff9840063ff7f32491d8f5c102e88f6433cfc6401a7c8519aa4cd9b9ea5c",
+      "frames": [
+        [
+          800,
+          19400
+        ],
+        [
+          59154,
+          78175
+        ],
+        [
+          117808,
+          136340
+        ]
+      ]
+    },
+    "assets/diagram-remix-source-1.gif": {
+      "input": "26801388415e5a356d35c59f633898b73eacd0d5918dca4662d7bf8db379f89d",
+      "sha256": "c55b0f120010880690ffd56fcf62731e9f4d03bf3e4aedfd12ddc503d6ea650b",
+      "frames": [
+        [
+          800,
+          14635
+        ],
+        [
+          32003,
+          49111
+        ],
+        [
+          67106,
+          85353
+        ]
+      ]
+    },
+    "assets/diagram-remix-source-2.gif": {
+      "input": "0d0d21e578d2114e037ab2059c40b4242338a311116f7dc3318aed70a16074a9",
+      "sha256": "d6fd6a43dc2abb713e068419129b187fd62d8fa94276cbbe8d3dcf2cbbe6e1ae",
+      "frames": [
+        [
+          800,
+          18027
+        ],
+        [
+          49533,
+          68224
+        ],
+        [
+          98708,
+          116539
+        ]
+      ]
+    },
+    "assets/diagram-remix-source-3.gif": {
+      "input": "f73c630cb68c93b0e060150ee8589e6b9fe3e0a3d6fb239748e22f8c87061c53",
+      "sha256": "92be4ae9c6528b978e83e672b7424f1598ab6d5a1d549a3a60620a0c2121e2ce",
+      "frames": [
+        [
+          800,
+          19018
+        ],
+        [
+          51354,
+          71199
+        ],
+        [
+          106951,
+          127109
+        ]
+      ]
+    },
+    "assets/diagram-remix-permission-0.gif": {
+      "input": "f09312ed900d161b846129d50b8fd45b6579019857b27541df6e81da643e8671",
+      "sha256": "e5f642c7fc42f7bb59aa4f01aca623ccd09b6084179d03f125b9c6681197c4a7",
+      "frames": [
+        [
+          800,
+          20022
+        ],
+        [
+          64529,
+          83830
+        ],
+        [
+          126709,
+          145675
+        ]
+      ]
+    },
+    "assets/diagram-remix-permission-1.gif": {
+      "input": "2b8f879e6d6891b680a9f80812038d565a87c8e28f65da0b630f5122dbd66e8e",
+      "sha256": "030e5f77d9785aa1e125dfc659f2861fa7030ac027877e7d83ea7b0097837559",
+      "frames": [
+        [
+          800,
+          14275
+        ],
+        [
+          36286,
+          53595
+        ],
+        [
+          71634,
+          89863
+        ]
+      ]
+    },
+    "assets/diagram-remix-permission-2.gif": {
+      "input": "6f346e03d3b4c3d4b99f045a75882cb5a9afa8a55be09fe1a536787a8193612a",
+      "sha256": "85923c67c042d80697fd99938d8a66219504df7e2aa680b7f70ece144d8b1aa3",
+      "frames": [
+        [
+          800,
+          17472
+        ],
+        [
+          53626,
+          72821
+        ],
+        [
+          102839,
+          120192
+        ]
+      ]
+    },
+    "assets/diagram-remix-permission-3.gif": {
+      "input": "3b0a92feb4deac7a327c4700617cdf872e956049ad6343ddd177c54893c80eed",
+      "sha256": "d5a85070306a4e8b14a42088b7d00c525e2741863b0961305cfcd8a8bd780861",
+      "frames": [
+        [
+          800,
+          19242
+        ],
+        [
+          55212,
+          75521
+        ],
+        [
+          113754,
+          133358
+        ]
+      ]
+    },
+    "assets/diagram-remix-dependencies-0.gif": {
+      "input": "d9658028413f95b0a5101c21bcc603e587103a425c5e40e2f007e5917f0a51c3",
+      "sha256": "3107bc91076f0334514b48f6af9201291157355e40583896655b17c892cc1c24",
+      "frames": [
+        [
+          800,
+          17576
+        ],
+        [
+          55336,
+          73019
+        ],
+        [
+          109011,
+          126853
+        ]
+      ]
+    },
+    "assets/diagram-remix-dependencies-1.gif": {
+      "input": "b49fcd74dda60d697db8def1f5ddaef55fd7baf7b6a60519fdbba6c1c63ae8d4",
+      "sha256": "48c22e0b4a1ff1b3a2ea439c63b5b57ce8d5d9c0e082307b3c806a9e9c2cb041",
+      "frames": [
+        [
+          800,
+          16325
+        ],
+        [
+          31167,
+          48609
+        ],
+        [
+          65867,
+          84812
+        ]
+      ]
+    },
+    "assets/diagram-remix-dependencies-2.gif": {
+      "input": "f390c3bd46995819c8d4235c3199d62f7492fc66b52e82c9188f1fe153bbb096",
+      "sha256": "2dea6f56466241f419bf6343f0352e64731387952bed9e630a1c0233488784c9",
+      "frames": [
+        [
+          800,
+          15534
+        ],
+        [
+          41581,
+          56604
+        ],
+        [
+          83346,
+          98857
+        ]
+      ]
+    },
+    "assets/diagram-remix-dependencies-3.gif": {
+      "input": "64d88bda2f76d0e31de59453927342883edf40f603199ebae8e5594715018fcd",
+      "sha256": "cd0c07f48b82936b5560562a9b5d793fe0eb73fc258f881c57891b7a177c39c8",
+      "frames": [
+        [
+          800,
+          19183
+        ],
+        [
+          49046,
+          67586
+        ],
+        [
+          98549,
+          117761
+        ]
+      ]
+    },
+    "assets/diagram-remix-transfer-0.gif": {
+      "input": "0b7b8ad8451eeecf9c7c6894adcabb70f537f9ec46e861a2b4b4bb9454042e67",
+      "sha256": "6172f7904fb41b55b2c91eeadb7bd9d410a33dfffb375435f79e424036f5c1bf",
+      "frames": [
+        [
+          800,
+          19781
+        ],
+        [
+          62921,
+          81627
+        ],
+        [
+          126586,
+          145760
+        ]
+      ]
+    },
+    "assets/diagram-remix-transfer-1.gif": {
+      "input": "49c40042d04e48a200b178ec8303cc10013c54b095c19aaf29b4a7f1b53e3949",
+      "sha256": "3399916931c4bfe9249698cce290927e8797ef8297987b246e0e9d064a2ded44",
+      "frames": [
+        [
+          800,
+          16880
+        ],
+        [
+          38089,
+          55549
+        ],
+        [
+          76039,
+          94190
+        ]
+      ]
+    },
+    "assets/diagram-remix-transfer-2.gif": {
+      "input": "d44182fd8998bb23f445bc80d2d7ee3f48095eeabd0c47ade4f7ea228209286d",
+      "sha256": "11c5e721036231552f8eb978f7117fa46f3873f2c5bfc8be374434ecc3bc510c",
+      "frames": [
+        [
+          800,
+          17270
+        ],
+        [
+          52830,
+          71512
+        ],
+        [
+          105459,
+          124163
+        ]
+      ]
+    },
+    "assets/diagram-remix-transfer-3.gif": {
+      "input": "38117640a7b5f3120ea303e7992423891940b166b913e386bb90d476b94392fc",
+      "sha256": "ac79efe7d83e4cba5dedf431a6a40bfb4b561965161eae8884a29b0e99d47c0b",
+      "frames": [
+        [
+          800,
+          19294
+        ],
+        [
+          53711,
+          72771
+        ],
+        [
+          112890,
+          133319
+        ]
+      ]
+    },
+    "assets/diagram-remix-adapt-0.gif": {
+      "input": "55da45b8d88ea802785fbe16a63d8a4664655b8138c17cf6400c290ffda75c71",
+      "sha256": "969e645fa60f21cafbf10ecdda60eee007d6ee6dec4d6a7db73221f5c13ffdba",
+      "frames": [
+        [
+          800,
+          18577
+        ],
+        [
+          57010,
+          75729
+        ],
+        [
+          113589,
+          132305
+        ]
+      ]
+    },
+    "assets/diagram-remix-adapt-1.gif": {
+      "input": "ff744cd763b8f74069cd94712625fa6fc2b6283a26c8eb348a1a61bc6d23c9db",
+      "sha256": "980cdcbce1e89286bcf9d360f493cd2e36a0108a8578db0f63a6eeb04303bdc4",
+      "frames": [
+        [
+          800,
+          13473
+        ],
+        [
+          28688,
+          43512
+        ],
+        [
+          59235,
+          76364
+        ]
+      ]
+    },
+    "assets/diagram-remix-adapt-2.gif": {
+      "input": "f6b29b7852c9e34e7e2ed0bb3c783050474966317a320d4de14e1369b2b43f5b",
+      "sha256": "bf2cc3280f6c440a260e0e27ae66c776612e89d0d2f5b7a28a256550df638a0c",
+      "frames": [
+        [
+          800,
+          18171
+        ],
+        [
+          47509,
+          65264
+        ],
+        [
+          93043,
+          111400
+        ]
+      ]
+    },
+    "assets/diagram-remix-adapt-3.gif": {
+      "input": "02689709017b7525aa968bcbbeaa2ac6c790bced14909ba09c7d2a602740ca72",
+      "sha256": "e500e51a23c846229f2ede5436b85b2340ae6d3bfd174dc1304162834484f9fe",
+      "frames": [
+        [
+          800,
+          19044
+        ],
+        [
+          49914,
+          68682
+        ],
+        [
+          102629,
+          122655
+        ]
+      ]
+    },
+    "assets/diagram-remix-credit-0.gif": {
+      "input": "b066673d7276bf1f1b57214817166fc51334544acb8731f091c5413f8f9cdbf6",
+      "sha256": "9cfb7ff3c68999ff51ebf3b6402671edfbf30d38c452cd70525bb9b1e326a23c",
+      "frames": [
+        [
+          800,
+          18750
+        ],
+        [
+          57149,
+          76100
+        ],
+        [
+          116676,
+          135536
+        ]
+      ]
+    },
+    "assets/diagram-remix-credit-1.gif": {
+      "input": "1e94b56c02c02514b274f75be6c209ff7de5d93cc83bc3d1d910e9c04fd61440",
+      "sha256": "464fe1d6d9e1bd21c3bfde8360f00cdb846226e5bd4628eb3b78dd6a3899ea6a",
+      "frames": [
+        [
+          800,
+          15676
+        ],
+        [
+          32400,
+          49679
+        ],
+        [
+          68632,
+          87703
+        ]
+      ]
+    },
+    "assets/diagram-remix-credit-2.gif": {
+      "input": "9a74f3e115adad9bf84ef8404b9a7e5a01040e251a91ea600a440a2a107dbc26",
+      "sha256": "2af80683b378d5a37658f7d0cb1998742a846521cad9b76420fc4175ae53e0e6",
+      "frames": [
+        [
+          800,
+          18136
+        ],
+        [
+          47829,
+          64122
+        ],
+        [
+          94945,
+          112704
+        ]
+      ]
+    },
+    "assets/diagram-remix-credit-3.gif": {
+      "input": "f6371aef9bc9a1be9ed2eccc32ab3369d598397c3600272a3bc16266c3e5e56c",
+      "sha256": "9eae2b80f46d26ff83640b29b17196f28736ddc1e2b543984fb588452c6411a3",
+      "frames": [
+        [
+          800,
+          18808
+        ],
+        [
+          50091,
+          69888
+        ],
+        [
+          107058,
+          127258
+        ]
+      ]
+    }
+  }
+}
