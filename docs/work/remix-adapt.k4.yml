@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 星の数も間隔も色も変えたら、原案から何を学んだか分からなくなった。
+        text: "星の数も間隔も色も変えたら、原案から何を学んだか分からなくなった。カレーに具を全部入れたら、何の味か分からなくなったみたい。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 公開されている素材なら、自由に名前を変えて配ってもよいのかな。
+        text: "公開されている素材なら、自由に名前を変えて配ってもよいのかな。おばあちゃんのレシピを勝手に『モコ特製』って呼んだら怒られるよね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

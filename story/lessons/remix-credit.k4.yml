@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 改造した作品を渡すとき、元の作者と自分の変更が分かるようにしたい。
+        text: "改造した作品を渡すとき、元の作者と自分の変更が分かるようにしたい。バトンには名札をつけて渡したいな。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
