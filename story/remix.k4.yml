@@ -45,19 +45,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: remix-source__want
+        anchor: remix-source__want
         text: この星を自分の作品へ使いたいけれど、全部コピーすればよいのか迷った。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-source__clarify
+        anchor: remix-source__clarify
         text: 欲しいのは星の絵だけかな。それとも並べて消す動きも必要かな？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-source__answer
+        anchor: remix-source__answer
         text: 絵と、個数を変えて横に並べる動きが欲しい。
         waitFor: advance
     - goto: remix-source__feature
@@ -86,19 +86,19 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-source__capability
+        anchor: remix-source__capability
         text: 再利用したい見た目と処理を分け、取り込む範囲を決められます。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-source__feature-0
+        anchor: remix-source__feature-0
         text: 星の列、気に入った！ スプライトごと使う？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-source__feature-1
+        anchor: remix-source__feature-1
         text:
           - まず何が欲しいか決めよう。
           - span:
@@ -121,13 +121,13 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-source__feature-2
+        anchor: remix-source__feature-2
         text: 同じ絵で動きを試すならコスチュームも使う。自分の絵で動きだけ使うなら、処理とその入力を見よう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-source__how
+        anchor: remix-source__how
         text: 「使うものを決める」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: remix-source__practice
@@ -156,31 +156,31 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-source__prepare
+        anchor: remix-source__prepare
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-source__practice-0
+        anchor: remix-source__practice-0
         text: Gのかたまりをクリックし、五つの星が並んで消える動きを確認しよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-source__practice-1
+        anchor: remix-source__practice-1
         text: コスチュームの星の絵と、定義「星を並べる」の処理を別々に読むね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-source__practice-2
+        anchor: remix-source__practice-2
         text: 自分の作品で必要なものを「星の画像、定義、呼び出し、クローンの表示と削除」と書き出そう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-source__practice-3
+        anchor: remix-source__practice-3
         text: Hも実行して三つになることを確認するね。同じ絵と定義に違う個数を渡せるので、必要な変更を小さくできる。
         waitFor: advance
     - goto: remix-source__more
@@ -209,7 +209,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-source__question
+        anchor: remix-source__question
         text: |-
           この場面で試すなら、どちら？
           A：使いたい要素を一つ選ぶ
@@ -219,26 +219,26 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-source__explanation
+        anchor: remix-source__explanation
         text: A。再利用の目的が決まると、確認する範囲を絞れる。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-source__caution-0
+        anchor: remix-source__caution-0
         text: 画面に見えている絵だけでは、処理の依存は分からない。変数・メッセージ・拡張も確認する。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-source__caution-1
+        anchor: remix-source__caution-1
         text: 最初から元の作品全体を置き換えず、目的に必要な範囲を決めて複製で試す。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
           - moko
-        stableId: remix-source__takeaway
+        anchor: remix-source__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           再利用の目的が決まると、確認する範囲を絞れる。
@@ -269,19 +269,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: remix-permission__want
+        anchor: remix-permission__want
         text: 公開されている素材なら、自由に名前を変えて配ってもよいのかな。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-permission__clarify
+        anchor: remix-permission__clarify
         text: 見られることと、再配布や変更の条件が分かることを区別したいのかな？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-permission__answer
+        anchor: remix-permission__answer
         text: そう。星の画像とコードの情報を、別々に確認したい。
         waitFor: advance
     - goto: remix-permission__feature
@@ -310,19 +310,19 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-permission__capability
+        anchor: remix-permission__capability
         text: コードと画像それぞれの出典・利用条件・変更の記録を確認できます。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-permission__feature-0
+        anchor: remix-permission__feature-0
         text: 借りた絵に作者名を書けば、もう配っていい？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-permission__feature-1
+        anchor: remix-permission__feature-1
         text:
           - まず元の作品と素材の利用条件を確かめよう。
           - span:
@@ -341,13 +341,13 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-permission__feature-2
+        anchor: remix-permission__feature-2
         text: この講座の練習用の星は制作した素材。別の作品から音を持ってきたら、その音の条件も確かめる。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-permission__how
+        anchor: remix-permission__how
         text: 「出典を確かめる」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: remix-permission__practice
@@ -376,31 +376,31 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-permission__prepare
+        anchor: remix-permission__prepare
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-permission__practice-0
+        anchor: remix-permission__practice-0
         text: 教材のREADME・NOTICE・ライセンスを開き、コードと画像の出典がどこに書かれているか確認しよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-permission__practice-1
+        anchor: remix-permission__practice-1
         text: この教材の星は、ビルドスクリプト内のSVGから生成しているね。プラとモコの画像など他の素材と同じ扱いだと決めず、それぞれの記載を読む。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-permission__practice-2
+        anchor: remix-permission__practice-2
         text: 持ち込む素材について、作者、入手元、ライセンス、必要な表示、変更した箇所をメモしよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-permission__practice-3
+        anchor: remix-permission__practice-3
         text: 条件が見つからない場合は、公開されているだけで許可されたと考えず、別の素材を選ぶか提供元へ確認するね。
         waitFor: advance
     - goto: remix-permission__more
@@ -429,7 +429,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-permission__question
+        anchor: remix-permission__question
         text: |-
           この場面で試すなら、どちら？
           A：作品の作者名だけ書く
@@ -439,26 +439,26 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-permission__explanation
+        anchor: remix-permission__explanation
         text: B。作品に含まれる素材の条件も確認し、必要な表示を残そう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-permission__caution-0
+        anchor: remix-permission__caution-0
         text: この教材の条件を、他の作品から持ってきた音や画像へ流用しない。素材ごとの出典を確認する。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-permission__caution-1
+        anchor: remix-permission__caution-1
         text: クレジットを書くだけで、すべての利用条件を満たせるとは限らない。配布形式や変更の条件も読む。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
           - moko
-        stableId: remix-permission__takeaway
+        anchor: remix-permission__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           作品に含まれる素材の条件も確認し、必要な表示を残そう。
@@ -489,19 +489,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: remix-dependencies__want
+        anchor: remix-dependencies__want
         text: 定義だけコピーしたら、星が消えずに残ってしまった。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-dependencies__clarify
+        anchor: remix-dependencies__clarify
         text: 動きに必要な別の帽子やデータを取り落としていないか調べたいのかな？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-dependencies__answer
+        anchor: remix-dependencies__answer
         text: うん。定義以外に必要な処理を見つけたい。
         waitFor: advance
     - goto: remix-dependencies__feature
@@ -530,19 +530,19 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-dependencies__capability
+        anchor: remix-dependencies__capability
         text: ブロックが参照する変数・素材・メッセージ・拡張を洗い出せます。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-dependencies__feature-0
+        anchor: remix-dependencies__feature-0
         text: 処理だけ移したら星が出なくなった！
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-dependencies__feature-1
+        anchor: remix-dependencies__feature-1
         text:
           - span:
               text: ブロックの定義、変数、メッセージ、コスチューム
@@ -556,19 +556,19 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-dependencies__feature-2
+        anchor: remix-dependencies__feature-2
         text: この例なら「星を並べる」の定義と G キーからの呼び出しを組にして探せるよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-dependencies__feature-3
+        anchor: remix-dependencies__feature-3
         text: 図をたどると、呼び出しだけでなく、定義とクローンの処理も要ると分かるね。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-dependencies__how
+        anchor: remix-dependencies__how
         text: 「つながりを探す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: remix-dependencies__practice
@@ -597,31 +597,31 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-dependencies__prepare
+        anchor: remix-dependencies__prepare
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-dependencies__practice-0
+        anchor: remix-dependencies__practice-0
         text: Gの呼び出しから定義へ進み、個数・間隔・表示した数の変数と、星のコスチュームを確認しよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-dependencies__practice-1
+        anchor: remix-dependencies__practice-1
         text: 「クローンされたとき」の帽子も読むね。表示、待機、削除の処理は、定義と別のかたまりにある。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-dependencies__practice-2
+        anchor: remix-dependencies__practice-2
         text: クローンかの変数が、クローン自身による再実行を防ぐ条件に使われていることも確認しよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-dependencies__practice-3
+        anchor: remix-dependencies__practice-3
         text: 必要なデータとスクリプトを一覧にするね。この例は標準ブロックだけだが、他の作品では専用拡張や背景も依存に含める。
         waitFor: advance
     - broadcastMessageAndWait: remix-dependencies__講座の操作を確かめる
@@ -651,7 +651,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-dependencies__question
+        anchor: remix-dependencies__question
         text: |-
           この場面で試すなら、どちら？
           A：定義と入力のつながりを見る
@@ -661,26 +661,26 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-dependencies__explanation
+        anchor: remix-dependencies__explanation
         text: A。移す前に、動かすために必要なものをリストにしよう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-dependencies__caution-0
+        anchor: remix-dependencies__caution-0
         text: 同じ変数名があっても、スプライト専用と全体共有では参照範囲が違う。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-dependencies__caution-1
+        anchor: remix-dependencies__caution-1
         text: この教材のメッセージを使う別講座では識別子が付く。名前を削って既存作品と合流させる場合は、意図した送受信か確認する。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
           - moko
-        stableId: remix-dependencies__takeaway
+        anchor: remix-dependencies__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           移す前に、動かすために必要なものをリストにしよう。
@@ -711,19 +711,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: remix-transfer__want
+        anchor: remix-transfer__want
         text: 別の作品へ持っていくとき、何が変わったのか追えなくなった。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-transfer__clarify
+        anchor: remix-transfer__clarify
         text: まず動きを変えずにコピーできたことを確認してから、改造したいのかな？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-transfer__answer
+        anchor: remix-transfer__answer
         text: そう。元の五つの星が同じように動くか見たい。
         waitFor: advance
     - goto: remix-transfer__feature
@@ -752,19 +752,19 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-transfer__capability
+        anchor: remix-transfer__capability
         text: スプライトを小さな単位で複製・移動し、移動先で元の動きを確認できます。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-transfer__feature-0
+        anchor: remix-transfer__feature-0
         text: コピーできたら、数字も色も全部変えよう！
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-transfer__feature-1
+        anchor: remix-transfer__feature-1
         text:
           - まず
           - span:
@@ -779,13 +779,13 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-transfer__feature-2
+        anchor: remix-transfer__feature-2
         text: 講座用スプライトを複製して別名を付け、コピーのGのかたまりをクリックして元の動きと比べよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-transfer__how
+        anchor: remix-transfer__how
         text: 「小さく移す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: remix-transfer__practice
@@ -814,31 +814,31 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-transfer__prepare
+        anchor: remix-transfer__prepare
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-transfer__practice-0
+        anchor: remix-transfer__practice-0
         text: 講座用スプライトを複製するか、スプライトとして書き出して練習用の別作品へ読み込もう。元の作品とコピー先を先に保存する。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-transfer__practice-1
+        anchor: remix-transfer__practice-1
         text: コピーしたスプライトに、どの版から来たか分かる名前を付けるね。Gのかたまりをコード画面から実行する。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-transfer__practice-2
+        anchor: remix-transfer__practice-2
         text: 星5個・間隔60・約1.8秒で消える動きと、変数の所属を確認しよう。必要な定義やクローンの帽子が残っているかも読む。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-transfer__practice-3
+        anchor: remix-transfer__practice-3
         text: コピー先の他のスプライトを勝手に動かしていないか確認するね。動きが一致してから、次の改造を始める。
         waitFor: advance
     - goto: remix-transfer__more
@@ -867,7 +867,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-transfer__question
+        anchor: remix-transfer__question
         text: |-
           この場面で試すなら、どちら？
           A：コピーと仕様変更を同時にする
@@ -877,26 +877,26 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-transfer__explanation
+        anchor: remix-transfer__explanation
         text: B。まず動く状態をそろえると、その後の変更の影響を調べやすい。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-transfer__caution-0
+        anchor: remix-transfer__caution-0
         text: Gをキーで押すとコピー元とコピー先が両方反応する場合がある。比較中は対象のかたまりをクリックする。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-transfer__caution-1
+        anchor: remix-transfer__caution-1
         text: 同名の変数・メッセージ・コスチュームがある場合は、意図したものを参照しているか確認する。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
           - moko
-        stableId: remix-transfer__takeaway
+        anchor: remix-transfer__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           まず動く状態をそろえると、その後の変更の影響を調べやすい。
@@ -927,19 +927,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: remix-adapt__want
+        anchor: remix-adapt__want
         text: 星の数も間隔も色も変えたら、原案から何を学んだか分からなくなった。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-adapt__clarify
+        anchor: remix-adapt__clarify
         text: 最初は個数だけ変えて、同じ定義を使えるか確かめたいのかな？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-adapt__answer
+        anchor: remix-adapt__answer
         text: そう。Gの五つとHの三つを比べたい。
         waitFor: advance
     - goto: remix-adapt__feature
@@ -968,19 +968,19 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-adapt__capability
+        anchor: remix-adapt__capability
         text: 原案を残しながら入力を一つ変え、改造による違いを説明できます。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-adapt__feature-0
+        anchor: remix-adapt__feature-0
         text: 自分の作品では、星は三つでいいな。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-adapt__feature-1
+        anchor: remix-adapt__feature-1
         text:
           - 定義を共用できる形なら、まず
           - span:
@@ -995,13 +995,13 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-adapt__feature-2
+        anchor: remix-adapt__feature-2
         text: 同じ入力で比べたコピーを使って、個数だけ変える。結果は星が三つになり、間隔は引き継がれる。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-adapt__how
+        anchor: remix-adapt__how
         text: 「一つ変えて試す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: remix-adapt__practice
@@ -1030,31 +1030,31 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-adapt__prepare
+        anchor: remix-adapt__prepare
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-adapt__practice-0
+        anchor: remix-adapt__practice-0
         text: Gのかたまりで五つの星を表示し、最後の個数5・間隔60を確認しよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-adapt__practice-1
+        anchor: remix-adapt__practice-1
         text: 星が消えてからHのかたまりを実行するね。最後の個数3・間隔60になる。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-adapt__practice-2
+        anchor: remix-adapt__practice-2
         text: GとHが同じ定義を呼び、最初の引数だけが違うことを確かめよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-adapt__practice-3
+        anchor: remix-adapt__practice-3
         text: 改造案をさらに変える場合はH側だけを変更し、Gを比較の基準として残すね。変更の理由と結果を書き添える。
         waitFor: advance
     - goto: remix-adapt__more
@@ -1083,7 +1083,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-adapt__question
+        anchor: remix-adapt__question
         text: |-
           この場面で試すなら、どちら？
           A：変えたい入力を一つ選ぶ
@@ -1093,26 +1093,26 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-adapt__explanation
+        anchor: remix-adapt__explanation
         text: A。入力と処理を分けておくと、自分の用途に合わせやすい。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-adapt__caution-0
+        anchor: remix-adapt__caution-0
         text: 入力を変更しただけでも、画面の端や最大数など条件が変わる。元の確認結果をそのまま使わず再実行する。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-adapt__caution-1
+        anchor: remix-adapt__caution-1
         text: 原案の出典と、自分が追加・変更した部分を区別して記す。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
           - moko
-        stableId: remix-adapt__takeaway
+        anchor: remix-adapt__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           入力と処理を分けておくと、自分の用途に合わせやすい。
@@ -1143,19 +1143,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: remix-credit__want
+        anchor: remix-credit__want
         text: 改造した作品を渡すとき、元の作者と自分の変更が分かるようにしたい。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-credit__clarify
+        anchor: remix-credit__clarify
         text: クレジットに加え、何をどう試せば差が分かるかも残したいのかな？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-credit__answer
+        anchor: remix-credit__answer
         text: うん。GとHの比較手順まで書きたい。
         waitFor: advance
     - goto: remix-credit__feature
@@ -1184,19 +1184,19 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-credit__capability
+        anchor: remix-credit__capability
         text: 出典・利用条件・変更点・再現方法をまとめ、次の人が確認できる形で渡せます。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-credit__feature-0
+        anchor: remix-credit__feature-0
         text: 「星がきれいです」って書けば分かる？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-credit__feature-1
+        anchor: remix-credit__feature-1
         text:
           - span:
               text: 何を借り、何を変え、どう試すか
@@ -1210,13 +1210,13 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-credit__feature-2
+        anchor: remix-credit__feature-2
         text: 「練習用の星を複製。H で三つ、G で原案の五つ。出典は同梱の NOTICE」と書けば再現できる。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-credit__how
+        anchor: remix-credit__how
         text: 「次の人へ渡す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: remix-credit__practice
@@ -1245,31 +1245,31 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-credit__prepare
+        anchor: remix-credit__prepare
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-credit__practice-0
+        anchor: remix-credit__practice-0
         text: 出典とライセンス、同梱するNOTICEなどを整理し、配布物から読める場所へ置こう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-credit__practice-1
+        anchor: remix-credit__practice-1
         text: 「元の5個をG、変更した3個をHで表示。間隔60と消える時間は同じ」と変更点を書くね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-credit__practice-2
+        anchor: remix-credit__practice-2
         text: 新しく開いたコピーでGとHを順番に実行し、記載した結果を再確認しよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-credit__practice-3
+        anchor: remix-credit__practice-3
         text: 受け手へ必要なEditorや拡張、最初の操作、未確認の環境を案内するね。画像とコードの出典を一括で省略しない。
         waitFor: advance
     - goto: remix-credit__more
@@ -1298,7 +1298,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-credit__question
+        anchor: remix-credit__question
         text: |-
           この場面で試すなら、どちら？
           A：見た目の感想だけを書く
@@ -1308,26 +1308,26 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: remix-credit__explanation
+        anchor: remix-credit__explanation
         text: B。次の人が元を確認して、自分でも改変できる形で渡そう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: remix-credit__caution-0
+        anchor: remix-credit__caution-0
         text: 確認していない元作者の意図や承認を、事実として書かない。出典の記載と推薦・承認は別。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: remix-credit__caution-1
+        anchor: remix-credit__caution-1
         text: コピー先で編集を続けた場合は、改造内容と動作確認の記録も更新する。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
           - moko
-        stableId: remix-credit__takeaway
+        anchor: remix-credit__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           次の人が元を確認して、自分でも改変できる形で渡そう。
