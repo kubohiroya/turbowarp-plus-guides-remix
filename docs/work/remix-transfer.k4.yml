@@ -34,17 +34,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
         styles: [moko]
-        stableId: want
+        anchor: want
         text: 別の作品へ持っていくとき、何が変わったのか追えなくなった。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: clarify
+        anchor: clarify
         text: まず動きを変えずにコピーできたことを確認してから、改造したいのかな？
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: answer
+        anchor: answer
         text: そう。元の五つの星が同じように動くか見たい。
         waitFor: advance
     - goto: feature
@@ -57,17 +57,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: capability
+        anchor: capability
         text: スプライトを小さな単位で複製・移動し、移動先で元の動きを確認できます。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-0
+        anchor: feature-0
         text: コピーできたら、数字も色も全部変えよう！
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-1
+        anchor: feature-1
         text:
           - "まず"
           - span: {text: "元と同じ条件で動かそう", style: keyword}
@@ -79,12 +79,12 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-2
+        anchor: feature-2
         text: 講座用スプライトを複製して別名を付け、コピーのGのかたまりをクリックして元の動きと比べよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: how
+        anchor: how
         text: 「小さく移す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
@@ -97,27 +97,27 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: prepare
+        anchor: prepare
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-0
+        anchor: practice-0
         text: 講座用スプライトを複製するか、スプライトとして書き出して練習用の別作品へ読み込もう。元の作品とコピー先を先に保存する。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-1
+        anchor: practice-1
         text: コピーしたスプライトに、どの版から来たか分かる名前を付けるね。Gのかたまりをコード画面から実行する。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-2
+        anchor: practice-2
         text: 星5個・間隔60・約1.8秒で消える動きと、変数の所属を確認しよう。必要な定義やクローンの帽子が残っているかも読む。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-3
+        anchor: practice-3
         text: コピー先の他のスプライトを勝手に動かしていないか確認するね。動きが一致してから、次の改造を始める。
         waitFor: advance
     - goto: more
@@ -130,7 +130,7 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: question
+        anchor: question
         text: |-
           この場面で試すなら、どちら？
           A：コピーと仕様変更を同時にする
@@ -139,23 +139,23 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: explanation
+        anchor: explanation
         text: B。まず動く状態をそろえると、その後の変更の影響を調べやすい。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-0
+        anchor: caution-0
         text: Gをキーで押すとコピー元とコピー先が両方反応する場合がある。比較中は対象のかたまりをクリックする。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: caution-1
+        anchor: caution-1
         text: 同名の変数・メッセージ・コスチュームがある場合は、意図したものを参照しているか確認する。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
-        stableId: takeaway
+        anchor: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           まず動く状態をそろえると、その後の変更の影響を調べやすい。
