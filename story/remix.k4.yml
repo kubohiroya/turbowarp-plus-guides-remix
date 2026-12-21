@@ -157,18 +157,23 @@ scenes:
         styles:
           - pura
         stableId: remix-source__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         stableId: remix-source__practice-0
+        point:
+          block: key
         text: Gのかたまりをクリックし、五つの星が並んで消える動きを確認しよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         stableId: remix-source__practice-1
+        point:
+          block: def
         text: コスチュームの星の絵と、定義「星を並べる」の処理を別々に読むね。
         waitFor: advance
     - Pura.say:
@@ -181,6 +186,8 @@ scenes:
         styles:
           - moko
         stableId: remix-source__practice-3
+        point:
+          block: hkey
         text: Hも実行して三つになることを確認するね。同じ絵と定義に違う個数を渡せるので、必要な変更を小さくできる。
         waitFor: advance
     - goto: remix-source__more
@@ -377,6 +384,7 @@ scenes:
         styles:
           - pura
         stableId: remix-permission__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
         waitFor: advance
     - Pura.say:
@@ -598,12 +606,15 @@ scenes:
         styles:
           - pura
         stableId: remix-dependencies__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         stableId: remix-dependencies__practice-0
+        point:
+          block: call
         text: Gの呼び出しから定義へ進み、個数・間隔・表示した数の変数と、星のコスチュームを確認しよう。
         waitFor: advance
     - Moko.say:
@@ -815,12 +826,14 @@ scenes:
         styles:
           - pura
         stableId: remix-transfer__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         stableId: remix-transfer__practice-0
+        point: sprite.list
         text: 講座用スプライトを複製するか、スプライトとして書き出して練習用の別作品へ読み込もう。元の作品とコピー先を先に保存する。
         waitFor: advance
     - Moko.say:
@@ -1031,30 +1044,40 @@ scenes:
         styles:
           - pura
         stableId: remix-adapt__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         stableId: remix-adapt__practice-0
+        point:
+          block: key
         text: Gのかたまりで五つの星を表示し、最後の個数5・間隔60を確認しよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         stableId: remix-adapt__practice-1
+        point:
+          block: hkey
         text: 星が消えてからHのかたまりを実行するね。最後の個数3・間隔60になる。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         stableId: remix-adapt__practice-2
+        point:
+          block: def
         text: GとHが同じ定義を呼び、最初の引数だけが違うことを確かめよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         stableId: remix-adapt__practice-3
+        point:
+          block: hcall
+          input: count
         text: 改造案をさらに変える場合はH側だけを変更し、Gを比較の基準として残すね。変更の理由と結果を書き添える。
         waitFor: advance
     - goto: remix-adapt__more
@@ -1246,6 +1269,7 @@ scenes:
         styles:
           - pura
         stableId: remix-credit__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
         waitFor: advance
     - Pura.say:
