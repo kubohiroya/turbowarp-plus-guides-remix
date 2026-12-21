@@ -34,17 +34,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
         styles: [moko]
-        stableId: want
-        text: 公開されている素材なら、自由に名前を変えて配ってもよいのかな。
+        anchor: want
+        text: "公開されている素材なら、自由に名前を変えて配ってもよいのかな。おばあちゃんのレシピを勝手に『モコ特製』って呼んだら怒られるよね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: clarify
+        anchor: clarify
         text: 見られることと、再配布や変更の条件が分かることを区別したいのかな？
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: answer
+        anchor: answer
         text: そう。星の画像とコードの情報を、別々に確認したい。
         waitFor: advance
     - goto: feature
@@ -57,17 +57,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: capability
+        anchor: capability
         text: コードと画像それぞれの出典・利用条件・変更の記録を確認できます。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-0
+        anchor: feature-0
         text: 借りた絵に作者名を書けば、もう配っていい？
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-1
+        anchor: feature-1
         text:
           - "まず元の作品と素材の利用条件を確かめよう。"
           - span: {text: "作者の表示", style: keyword}
@@ -81,12 +81,12 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-2
+        anchor: feature-2
         text: この講座の練習用の星は制作した素材。別の作品から音を持ってきたら、その音の条件も確かめる。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: how
+        anchor: how
         text: 「出典を確かめる」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
@@ -99,28 +99,28 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: prepare
+        anchor: prepare
         point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-0
+        anchor: practice-0
         text: 教材のREADME・NOTICE・ライセンスを開き、コードと画像の出典がどこに書かれているか確認しよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-1
+        anchor: practice-1
         text: この教材の星は、ビルドスクリプト内のSVGから生成しているね。プラとモコの画像など他の素材と同じ扱いだと決めず、それぞれの記載を読む。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-2
+        anchor: practice-2
         text: 持ち込む素材について、作者、入手元、ライセンス、必要な表示、変更した箇所をメモしよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-3
+        anchor: practice-3
         text: 条件が見つからない場合は、公開されているだけで許可されたと考えず、別の素材を選ぶか提供元へ確認するね。
         waitFor: advance
     - goto: more
@@ -133,7 +133,7 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: question
+        anchor: question
         text: |-
           この場面で試すなら、どちら？
           A：作品の作者名だけ書く
@@ -142,23 +142,23 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: explanation
+        anchor: explanation
         text: B。作品に含まれる素材の条件も確認し、必要な表示を残そう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-0
+        anchor: caution-0
         text: この教材の条件を、他の作品から持ってきた音や画像へ流用しない。素材ごとの出典を確認する。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: caution-1
+        anchor: caution-1
         text: クレジットを書くだけで、すべての利用条件を満たせるとは限らない。配布形式や変更の条件も読む。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
-        stableId: takeaway
+        anchor: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           作品に含まれる素材の条件も確認し、必要な表示を残そう。
