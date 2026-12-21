@@ -102,16 +102,19 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
+        point: {block: key}
         text: Gのかたまりをクリックし、五つの星が並んで消える動きを確認しよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
+        point: {block: def}
         text: コスチュームの星の絵と、定義「星を並べる」の処理を別々に読むね。
         waitFor: advance
     - Pura.say:
@@ -122,6 +125,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-3
+        point: {block: hkey}
         text: Hも実行して三つになることを確認するね。同じ絵と定義に違う個数を渡せるので、必要な変更を小さくできる。
         waitFor: advance
     - goto: more

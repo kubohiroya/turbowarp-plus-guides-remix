@@ -162,6 +162,7 @@
           "id": "prepare",
           "actor": "pura",
           "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。",
+          "point": "code.workspace",
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -191,6 +192,9 @@
           "id": "practice-0",
           "actor": "pura",
           "text": "Gのかたまりをクリックし、五つの星が並んで消える動きを確認しよう。",
+          "point": {
+            "block": "key"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -206,6 +210,9 @@
           "id": "practice-1",
           "actor": "moko",
           "text": "コスチュームの星の絵と、定義「星を並べる」の処理を別々に読むね。",
+          "point": {
+            "block": "def"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -236,6 +243,9 @@
           "id": "practice-3",
           "actor": "moko",
           "text": "Hも実行して三つになることを確認するね。同じ絵と定義に違う個数を渡せるので、必要な変更を小さくできる。",
+          "point": {
+            "block": "hkey"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",

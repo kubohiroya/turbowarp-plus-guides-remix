@@ -11,10 +11,10 @@
   "artifacts": [
     {
       "filename": "remix-source-4.0.sb3",
-      "bytes": 86703,
-      "sha256": "c5435876dc9cd63f74bbd8eff711eeea08a7ec7b4100ec69746cb857b9ab226b",
+      "bytes": 86962,
+      "sha256": "be8de6c3ed2ccb2753a2ddbe6b974ca77f6a422f2aa35de74a214aafb61d08d3",
       "source": "story/lessons/remix-source.k4.yml",
-      "sourceSha256": "dcab207e3927d94597e527692a1019d8daa89863b7ab52cb0e7495a8360ecbe8",
+      "sourceSha256": "6472b6e2ae280896b6ed108ec04c21d3c4d2ffddf0438cabaae1ea29783da407",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -28,10 +28,10 @@
     },
     {
       "filename": "remix-permission-4.0.sb3",
-      "bytes": 87164,
-      "sha256": "a3dca7c209fda634cae6cf6a277407cec657d180a2e592fa673f35640e004ddd",
+      "bytes": 87237,
+      "sha256": "a3f5004c76a87a86c5bb321fbcca4f83ed2971128d673b75dbaf3859b4bd2c9f",
       "source": "story/lessons/remix-permission.k4.yml",
-      "sourceSha256": "73a214541af46cb68659b7a7d609acc39f7ed672d5dc2664b21baec73e8232be",
+      "sourceSha256": "05e9b244e22bade5052209e62de9aa20d16d5cb3bd9894f58b64c8d7b0f620e0",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -45,10 +45,10 @@
     },
     {
       "filename": "remix-dependencies-4.0.sb3",
-      "bytes": 87803,
-      "sha256": "97613e11e41a8c1e97d827aa592a65c1ac35baa8f999a5ddfa20b03979201a5d",
+      "bytes": 87947,
+      "sha256": "f16c858287bcf2abeac976d9f63ad54362f4f1dd69889cf582d3ff09550f6f48",
       "source": "story/lessons/remix-dependencies.k4.yml",
-      "sourceSha256": "204ce026acea942af9e87499ea2c091a9b89e03bfc44be897df0b3f4d9bd6624",
+      "sourceSha256": "7c205b982d9408bb4bae8e691a35c3c825d35710eeece6c0538843c48f1d8936",
       "sections": 4,
       "speeches": 19,
       "targets": [
@@ -62,10 +62,10 @@
     },
     {
       "filename": "remix-transfer-4.0.sb3",
-      "bytes": 87000,
-      "sha256": "47f71d586956498cd22376207f7f1c47de321c9d8017b2d268b1275e88ec4c9d",
+      "bytes": 87129,
+      "sha256": "6e9bed915f1da0bab0a2a1a6505ad30592d2ede5718ec5bcb5aeb79286e45904",
       "source": "story/lessons/remix-transfer.k4.yml",
-      "sourceSha256": "83d19ba0cc11dabe70776bc29f61959269b1435d39ab6468cec29a199fdd47c6",
+      "sourceSha256": "f59ab42c33acd825d50579dfc887cf67d5e4f35aa55cc9f2f1b0412aaa0b6a54",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -79,10 +79,10 @@
     },
     {
       "filename": "remix-adapt-4.0.sb3",
-      "bytes": 86773,
-      "sha256": "f92707d8b97bb9860668940cacd0f96c66117442aed59ca2ffaa0ac7651161ad",
+      "bytes": 87042,
+      "sha256": "bcf26887bbad22fbf73898e3c686f8e6d3c216e98b1dba65095dd75f1b25c37a",
       "source": "story/lessons/remix-adapt.k4.yml",
-      "sourceSha256": "0464f24c9e866f3329ab09b4aca78783a180fc541e1b9c1f5d0a3b25ba8537c1",
+      "sourceSha256": "fea463bfefa91141b8e8634c4a53fe563a9e3bd465ce9c64102c658e610662de",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -96,10 +96,10 @@
     },
     {
       "filename": "remix-credit-4.0.sb3",
-      "bytes": 86828,
-      "sha256": "3b457ba1a0f1f9a82ce19f3b85fce2dc779cf1b9d4c3e6e1b49f1a3d70a60201",
+      "bytes": 86909,
+      "sha256": "5baeba4abe1c87b7cd98c6b6b81caea5fd2fed96d1b0d6850be306d34a46ea91",
       "source": "story/lessons/remix-credit.k4.yml",
-      "sourceSha256": "c3dcd703dc2c4f914e4cf5b291d62d387faa68935be25746c6d190e0039f3708",
+      "sourceSha256": "9ce892993548204437c013f7a42a7e28c4fc98b16734803c713454f5f5b975f4",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -113,10 +113,10 @@
     },
     {
       "filename": "remix-4.0.sb3",
-      "bytes": 124787,
-      "sha256": "de0710f3dbc20552baf73e2097fc6e772ae784c4bde3432a7562a54455b84a2c",
+      "bytes": 125140,
+      "sha256": "db577922996618141b922117625a770a15a3b712d5187575f3032f20535ed912",
       "source": "story/remix.k4.yml",
-      "sourceSha256": "fa7a2c38f85463792719dbc639b827497cae2bddb519e43fee058ccbd12b7b1f",
+      "sourceSha256": "0df6568a5ae83258619f19e96a07d96cc0457069029aa6e5a7496f75f87d9260",
       "sections": 24,
       "speeches": 109,
       "targets": [

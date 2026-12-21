@@ -98,26 +98,31 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
+        point: {block: key}
         text: Gのかたまりで五つの星を表示し、最後の個数5・間隔60を確認しよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
+        point: {block: hkey}
         text: 星が消えてからHのかたまりを実行するね。最後の個数3・間隔60になる。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
+        point: {block: def}
         text: GとHが同じ定義を呼び、最初の引数だけが違うことを確かめよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-3
+        point: {block: hcall, input: count}
         text: 改造案をさらに変える場合はH側だけを変更し、Gを比較の基準として残すね。変更の理由と結果を書き添える。
         waitFor: advance
     - goto: more
