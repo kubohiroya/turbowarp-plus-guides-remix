@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: この星を自分の作品へ使いたいけれど、全部コピーすればよいのか迷った。
+        text: "この星を自分の作品へ使いたいけれど、全部コピーすればよいのか迷った。星だけほしいのに、家ごと引っ越してくるのは大げさだよね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

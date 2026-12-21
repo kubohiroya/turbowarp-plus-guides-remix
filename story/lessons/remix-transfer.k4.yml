@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 別の作品へ持っていくとき、何が変わったのか追えなくなった。
+        text: "別の作品へ持っていくとき、何が変わったのか追えなくなった。引っ越しで箱に何を入れたか分からなくなるのと同じだね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

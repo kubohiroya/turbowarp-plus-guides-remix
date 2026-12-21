@@ -46,7 +46,7 @@ scenes:
         styles:
           - moko
         anchor: remix-source__want
-        text: この星を自分の作品へ使いたいけれど、全部コピーすればよいのか迷った。
+        text: この星を自分の作品へ使いたいけれど、全部コピーすればよいのか迷った。星だけほしいのに、家ごと引っ越してくるのは大げさだよね。
         waitFor: advance
     - Pura.say:
         styles:
@@ -270,7 +270,7 @@ scenes:
         styles:
           - moko
         anchor: remix-permission__want
-        text: 公開されている素材なら、自由に名前を変えて配ってもよいのかな。
+        text: 公開されている素材なら、自由に名前を変えて配ってもよいのかな。おばあちゃんのレシピを勝手に『モコ特製』って呼んだら怒られるよね。
         waitFor: advance
     - Pura.say:
         styles:
@@ -490,7 +490,7 @@ scenes:
         styles:
           - moko
         anchor: remix-dependencies__want
-        text: 定義だけコピーしたら、星が消えずに残ってしまった。
+        text: 定義だけコピーしたら、星が消えずに残ってしまった。星が帰り道を忘れちゃったみたい。
         waitFor: advance
     - Pura.say:
         styles:
@@ -712,7 +712,7 @@ scenes:
         styles:
           - moko
         anchor: remix-transfer__want
-        text: 別の作品へ持っていくとき、何が変わったのか追えなくなった。
+        text: 別の作品へ持っていくとき、何が変わったのか追えなくなった。引っ越しで箱に何を入れたか分からなくなるのと同じだね。
         waitFor: advance
     - Pura.say:
         styles:
@@ -928,7 +928,7 @@ scenes:
         styles:
           - moko
         anchor: remix-adapt__want
-        text: 星の数も間隔も色も変えたら、原案から何を学んだか分からなくなった。
+        text: 星の数も間隔も色も変えたら、原案から何を学んだか分からなくなった。カレーに具を全部入れたら、何の味か分からなくなったみたい。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1144,7 +1144,7 @@ scenes:
         styles:
           - moko
         anchor: remix-credit__want
-        text: 改造した作品を渡すとき、元の作者と自分の変更が分かるようにしたい。
+        text: 改造した作品を渡すとき、元の作者と自分の変更が分かるようにしたい。バトンには名札をつけて渡したいな。
         waitFor: advance
     - Pura.say:
         styles:
