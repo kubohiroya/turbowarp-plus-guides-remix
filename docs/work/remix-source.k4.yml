@@ -14,6 +14,9 @@ presentation:
   speakers:
     Pura: {name: プラ, side: left}
     Moko: {name: モコ, side: right}
+inlineStyles:
+  keyword: {color: "#1d4ed8", fontWeight: bold}
+  important: {fontWeight: bold}
 variables:
   title: リミックス：使うものを決める
   summary: 再利用したい見た目と処理を分け、取り込む範囲を決められます。
@@ -65,7 +68,18 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-1
-        text: まず何が欲しいか決めよう。星の絵、星が並ぶ処理、列を置くというアイデアはそれぞれ別に扱えるよ。
+        text:
+          - "まず何が欲しいか決めよう。"
+          - span: {text: "星の絵", style: keyword}
+          - "、"
+          - span: {text: "星が並ぶ処理", style: keyword}
+          - "、列を置くという"
+          - span: {text: "アイデア", style: keyword}
+          - "はそれぞれ別に扱えるよ。"
+        figure:
+          asset: figure_remix_source
+          alt: "使うものを決めるの説明図"
+          caption: "使うものを決める"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -158,6 +172,12 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  figure_remix_source:
+    kind: image
+    file: figures/source.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }

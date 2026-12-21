@@ -99,7 +99,24 @@ scenes:
         styles:
           - pura
         stableId: remix-source__feature-1
-        text: まず何が欲しいか決めよう。星の絵、星が並ぶ処理、列を置くというアイデアはそれぞれ別に扱えるよ。
+        text:
+          - まず何が欲しいか決めよう。
+          - span:
+              text: 星の絵
+              style: keyword
+          - 、
+          - span:
+              text: 星が並ぶ処理
+              style: keyword
+          - 、列を置くという
+          - span:
+              text: アイデア
+              style: keyword
+          - はそれぞれ別に扱えるよ。
+        figure:
+          asset: figure_remix_source
+          alt: 使うものを決めるの説明図
+          caption: 使うものを決める
         waitFor: advance
     - Pura.say:
         styles:
@@ -306,7 +323,20 @@ scenes:
         styles:
           - pura
         stableId: remix-permission__feature-1
-        text: まず元の作品と素材の利用条件を確かめよう。作者の表示と、改変・再配布が許される条件はそれぞれ確認するよ。
+        text:
+          - まず元の作品と素材の利用条件を確かめよう。
+          - span:
+              text: 作者の表示
+              style: keyword
+          - と、
+          - span:
+              text: 改変・再配布
+              style: keyword
+          - が許される条件はそれぞれ確認するよ。
+        figure:
+          asset: figure_remix_permission
+          alt: 出典を確かめるの説明図
+          caption: 出典を確かめる
         waitFor: advance
     - Pura.say:
         styles:
@@ -513,7 +543,15 @@ scenes:
         styles:
           - pura
         stableId: remix-dependencies__feature-1
-        text: ブロックの定義、変数、メッセージ、コスチュームを順に見よう。呼び出し側の処理だけを持っていくと、残りが必要なことがある。
+        text:
+          - span:
+              text: ブロックの定義、変数、メッセージ、コスチューム
+              style: keyword
+          - を順に見よう。呼び出し側の処理だけを持っていくと、残りが必要なことがある。
+        figure:
+          asset: figure_remix_dependencies
+          alt: つながりを探すの説明図
+          caption: つながりを探す
         waitFor: advance
     - Pura.say:
         styles:
@@ -727,7 +765,16 @@ scenes:
         styles:
           - pura
         stableId: remix-transfer__feature-1
-        text: まず元と同じ条件で動かそう。移した直後に違いがあればコピー時の不足を調べられる。元と同じなら変更に進める。
+        text:
+          - まず
+          - span:
+              text: 元と同じ条件で動かそう
+              style: keyword
+          - 。移した直後に違いがあればコピー時の不足を調べられる。元と同じなら変更に進める。
+        figure:
+          asset: figure_remix_transfer
+          alt: 小さく移すの説明図
+          caption: 小さく移す
         waitFor: advance
     - Pura.say:
         styles:
@@ -934,7 +981,16 @@ scenes:
         styles:
           - pura
         stableId: remix-adapt__feature-1
-        text: 定義を共用できる形なら、まず呼び出しの入力だけ変えよう。星の個数を 5 から 3 にすれば、並べ方の処理はそのまま使える。
+        text:
+          - 定義を共用できる形なら、まず
+          - span:
+              text: 呼び出しの入力だけ変えよう
+              style: keyword
+          - 。星の個数を 5 から 3 にすれば、並べ方の処理はそのまま使える。
+        figure:
+          asset: figure_remix_adapt
+          alt: 一つ変えて試すの説明図
+          caption: 一つ変えて試す
         waitFor: advance
     - Pura.say:
         styles:
@@ -1141,7 +1197,15 @@ scenes:
         styles:
           - pura
         stableId: remix-credit__feature-1
-        text: 何を借り、何を変え、どう試すかを書こう。元を探したい人も、遊びたい人も、別の場所から来られる説明にする。
+        text:
+          - span:
+              text: 何を借り、何を変え、どう試すか
+              style: keyword
+          - を書こう。元を探したい人も、遊びたい人も、別の場所から来られる説明にする。
+        figure:
+          asset: figure_remix_credit
+          alt: 次の人へ渡すの説明図
+          caption: 次の人へ渡す
         waitFor: advance
     - Pura.say:
         styles:
@@ -1299,6 +1363,48 @@ assets:
     kind: costume
     target: Heading
     name: Heading
+  figure_remix_source:
+    kind: image
+    file: lessons/figures/source.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_remix_permission:
+    kind: image
+    file: lessons/figures/permission.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_remix_dependencies:
+    kind: image
+    file: lessons/figures/dependencies.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_remix_transfer:
+    kind: image
+    file: lessons/figures/transfer.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_remix_adapt:
+    kind: image
+    file: lessons/figures/adapt.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_remix_credit:
+    kind: image
+    file: lessons/figures/credit.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
 actors:
   Pura: PuraExplain
   Moko: MokoThink
