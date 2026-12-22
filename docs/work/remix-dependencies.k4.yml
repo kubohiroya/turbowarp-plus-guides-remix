@@ -110,16 +110,28 @@ scenes:
         anchor: practice-0
         point: {block: call}
         text: Gの呼び出しから定義へ進み、個数・間隔・表示した数の変数と、星のコスチュームを確認しよう。
+        figure:
+          asset: blocks_dependencies_define
+          alt: "上はGの台本で「星を並べる 5 60」が赤い枠、下は定義「星を並べる」で、表示した数・最後の個数・最後の間隔を決める三つのブロックが赤い枠です。"
+          caption: "Gの呼び出しから定義へ（赤い枠：呼び出しと三つの変数）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
         text: 「クローンされたとき」の帽子も読むね。表示、待機、削除の処理は、定義と別のかたまりにある。
+        figure:
+          asset: blocks_dependencies_clone
+          alt: "「クローンされたとき」の台本。帽子と「表示する」「1.8秒待つ」「このクローンを削除する」が赤い枠で囲まれています。"
+          caption: "定義とは別のかたまり（赤い枠：帽子・表示・待機・削除）"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
         text: クローンかの変数が、クローン自身による再実行を防ぐ条件に使われていることも確認しよう。
+        figure:
+          asset: blocks_dependencies_flag
+          alt: "上はGの台本で条件「クローンか＝0」が赤い枠、下は「クローンされたとき」の台本で「クローンかを1にする」が赤い枠です。"
+          caption: "再実行を防ぐクローンか（赤い枠：条件と、1にする場所）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -175,6 +187,25 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_dependencies_define:
+    kind: image
+    file: figures/blocks/dependencies-define.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_dependencies_clone:
+    kind: image
+    file: figures/blocks/dependencies-clone.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_dependencies_flag:
+    kind: image
+    file: figures/blocks/dependencies-flag.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_remix_dependencies:
     kind: image
     file: figures/dependencies.svg

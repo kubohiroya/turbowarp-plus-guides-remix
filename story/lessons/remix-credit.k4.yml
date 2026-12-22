@@ -109,6 +109,10 @@ scenes:
         styles: [moko]
         anchor: practice-1
         text: 「元の5個をG、変更した3個をHで表示。間隔60と消える時間は同じ」と変更点を書くね。
+        figure:
+          asset: blocks_credit_gh
+          alt: "上はGの台本で「星を並べる 5 60」、下はHの台本で「星を並べる 3 60」が赤い枠で囲まれています。間隔60は同じです。"
+          caption: "変更点として書く違い（赤い枠：5個のGと3個のH）"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -168,6 +172,13 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_credit_gh:
+    kind: image
+    file: figures/blocks/credit-gh.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_remix_credit:
     kind: image
     file: figures/credit.svg

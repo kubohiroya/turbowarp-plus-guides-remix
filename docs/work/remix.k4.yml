@@ -167,6 +167,10 @@ scenes:
         point:
           block: key
         text: Gのかたまりをクリックし、五つの星が並んで消える動きを確認しよう。
+        figure:
+          asset: blocks_source_g
+          alt: 「gキーが押されたとき」の台本。もしクローンか＝0なら「星を並べる 5 60」を呼びます。帽子が赤い枠で囲まれています。
+          caption: クリックして試すGのかたまり（赤い枠）
         waitFor: advance
     - Moko.say:
         styles:
@@ -175,6 +179,10 @@ scenes:
         point:
           block: def
         text: コスチュームの星の絵と、定義「星を並べる」の処理を別々に読むね。
+        figure:
+          asset: blocks_source_define
+          alt: 定義「星を並べる」の台本。隠す、変数の初期化、x座標-160へ移動の後、個数だけ繰り返してクローンを作り、x座標を間隔ずつ変えます。定義の帽子が赤い枠で囲まれています。
+          caption: 星が並ぶ処理は定義「星を並べる」（赤い枠）
         waitFor: advance
     - Pura.say:
         styles:
@@ -189,6 +197,10 @@ scenes:
         point:
           block: hkey
         text: Hも実行して三つになることを確認するね。同じ絵と定義に違う個数を渡せるので、必要な変更を小さくできる。
+        figure:
+          asset: blocks_source_h
+          alt: 「hキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 3 60」が赤い枠で囲まれています。
+          caption: Hは同じ定義に3を渡す（赤い枠：星を並べる 3 60）
         waitFor: advance
     - goto: remix-source__more
   remix-source__more:
@@ -616,18 +628,30 @@ scenes:
         point:
           block: call
         text: Gの呼び出しから定義へ進み、個数・間隔・表示した数の変数と、星のコスチュームを確認しよう。
+        figure:
+          asset: blocks_dependencies_define
+          alt: 上はGの台本で「星を並べる 5 60」が赤い枠、下は定義「星を並べる」で、表示した数・最後の個数・最後の間隔を決める三つのブロックが赤い枠です。
+          caption: Gの呼び出しから定義へ（赤い枠：呼び出しと三つの変数）
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-dependencies__practice-1
         text: 「クローンされたとき」の帽子も読むね。表示、待機、削除の処理は、定義と別のかたまりにある。
+        figure:
+          asset: blocks_dependencies_clone
+          alt: 「クローンされたとき」の台本。帽子と「表示する」「1.8秒待つ」「このクローンを削除する」が赤い枠で囲まれています。
+          caption: 定義とは別のかたまり（赤い枠：帽子・表示・待機・削除）
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-dependencies__practice-2
         text: クローンかの変数が、クローン自身による再実行を防ぐ条件に使われていることも確認しよう。
+        figure:
+          asset: blocks_dependencies_flag
+          alt: 上はGの台本で条件「クローンか＝0」が赤い枠、下は「クローンされたとき」の台本で「クローンかを1にする」が赤い枠です。
+          caption: 再実行を防ぐクローンか（赤い枠：条件と、1にする場所）
         waitFor: advance
     - Moko.say:
         styles:
@@ -841,12 +865,20 @@ scenes:
           - moko
         anchor: remix-transfer__practice-1
         text: コピーしたスプライトに、どの版から来たか分かる名前を付けるね。Gのかたまりをコード画面から実行する。
+        figure:
+          asset: blocks_transfer_g
+          alt: 「gキーが押されたとき」の台本。もしクローンか＝0なら「星を並べる 5 60」を呼びます。帽子が赤い枠で囲まれています。
+          caption: コード画面でクリックするGのかたまり（赤い枠）
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-transfer__practice-2
         text: 星5個・間隔60・約1.8秒で消える動きと、変数の所属を確認しよう。必要な定義やクローンの帽子が残っているかも読む。
+        figure:
+          asset: blocks_transfer_check
+          alt: 上からGの台本、定義「星を並べる」、「クローンされたとき」の台本。「星を並べる 5 60」、定義の帽子、クローンの帽子、「1.8秒待つ」が赤い枠で囲まれています。
+          caption: コピー先に残っているか読む（赤い枠：5・60の呼び出し・定義・クローンの帽子・1.8秒）
         waitFor: advance
     - Moko.say:
         styles:
@@ -1054,6 +1086,10 @@ scenes:
         point:
           block: key
         text: Gのかたまりで五つの星を表示し、最後の個数5・間隔60を確認しよう。
+        figure:
+          asset: blocks_adapt_g
+          alt: 「gキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 5 60」が赤い枠で囲まれています。
+          caption: 原案のG（赤い枠：星を並べる 5 60）
         waitFor: advance
     - Moko.say:
         styles:
@@ -1062,6 +1098,10 @@ scenes:
         point:
           block: hkey
         text: 星が消えてからHのかたまりを実行するね。最後の個数3・間隔60になる。
+        figure:
+          asset: blocks_adapt_h
+          alt: 「hキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 3 60」が赤い枠で囲まれています。
+          caption: 変更案のH（赤い枠：星を並べる 3 60）
         waitFor: advance
     - Pura.say:
         styles:
@@ -1070,6 +1110,10 @@ scenes:
         point:
           block: def
         text: GとHが同じ定義を呼び、最初の引数だけが違うことを確かめよう。
+        figure:
+          asset: blocks_adapt_compare
+          alt: 上からGの台本、Hの台本、定義「星を並べる」の帽子。「星を並べる 5 60」「星を並べる 3 60」と定義の帽子が赤い枠で囲まれています。
+          caption: 同じ定義を呼び、違うのは最初の数だけ（赤い枠：二つの呼び出しと定義）
         waitFor: advance
     - Moko.say:
         styles:
@@ -1283,6 +1327,10 @@ scenes:
           - moko
         anchor: remix-credit__practice-1
         text: 「元の5個をG、変更した3個をHで表示。間隔60と消える時間は同じ」と変更点を書くね。
+        figure:
+          asset: blocks_credit_gh
+          alt: 上はGの台本で「星を並べる 5 60」、下はHの台本で「星を並べる 3 60」が赤い枠で囲まれています。間隔60は同じです。
+          caption: 変更点として書く違い（赤い枠：5個のGと3個のH）
         waitFor: advance
     - Pura.say:
         styles:
@@ -1387,6 +1435,24 @@ assets:
     kind: costume
     target: Heading
     name: Heading
+  blocks_source_g:
+    kind: image
+    file: lessons/figures/blocks/source-g.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_source_define:
+    kind: image
+    file: lessons/figures/blocks/source-define.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_source_h:
+    kind: image
+    file: lessons/figures/blocks/source-h.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_remix_source:
     kind: image
     file: lessons/figures/source.svg
@@ -1399,9 +1465,39 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
+  blocks_dependencies_define:
+    kind: image
+    file: lessons/figures/blocks/dependencies-define.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_dependencies_clone:
+    kind: image
+    file: lessons/figures/blocks/dependencies-clone.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_dependencies_flag:
+    kind: image
+    file: lessons/figures/blocks/dependencies-flag.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_remix_dependencies:
     kind: image
     file: lessons/figures/dependencies.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_transfer_g:
+    kind: image
+    file: lessons/figures/blocks/transfer-g.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_transfer_check:
+    kind: image
+    file: lessons/figures/blocks/transfer-check.svg
     delivery: embedded
     loading: eager
     retention: story
@@ -1411,9 +1507,33 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
+  blocks_adapt_g:
+    kind: image
+    file: lessons/figures/blocks/adapt-g.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_adapt_h:
+    kind: image
+    file: lessons/figures/blocks/adapt-h.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_adapt_compare:
+    kind: image
+    file: lessons/figures/blocks/adapt-compare.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_remix_adapt:
     kind: image
     file: lessons/figures/adapt.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_credit_gh:
+    kind: image
+    file: lessons/figures/blocks/credit-gh.svg
     delivery: embedded
     loading: eager
     retention: story
