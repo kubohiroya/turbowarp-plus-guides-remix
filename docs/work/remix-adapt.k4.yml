@@ -106,18 +106,30 @@ scenes:
         anchor: practice-0
         point: {block: key}
         text: Gのかたまりで五つの星を表示し、最後の個数5・間隔60を確認しよう。
+        figure:
+          asset: blocks_adapt_g
+          alt: "「gキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 5 60」が赤い枠で囲まれています。"
+          caption: "原案のG（赤い枠：星を並べる 5 60）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
         point: {block: hkey}
         text: 星が消えてからHのかたまりを実行するね。最後の個数3・間隔60になる。
+        figure:
+          asset: blocks_adapt_h
+          alt: "「hキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 3 60」が赤い枠で囲まれています。"
+          caption: "変更案のH（赤い枠：星を並べる 3 60）"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
         point: {block: def}
         text: GとHが同じ定義を呼び、最初の引数だけが違うことを確かめよう。
+        figure:
+          asset: blocks_adapt_compare
+          alt: "上からGの台本、Hの台本、定義「星を並べる」の帽子。「星を並べる 5 60」「星を並べる 3 60」と定義の帽子が赤い枠で囲まれています。"
+          caption: "同じ定義を呼び、違うのは最初の数だけ（赤い枠：二つの呼び出しと定義）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -173,6 +185,25 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_adapt_g:
+    kind: image
+    file: figures/blocks/adapt-g.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_adapt_h:
+    kind: image
+    file: figures/blocks/adapt-h.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_adapt_compare:
+    kind: image
+    file: figures/blocks/adapt-compare.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_remix_adapt:
     kind: image
     file: figures/adapt.svg

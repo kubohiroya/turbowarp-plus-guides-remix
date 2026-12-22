@@ -111,11 +111,19 @@ scenes:
         styles: [moko]
         anchor: practice-1
         text: コピーしたスプライトに、どの版から来たか分かる名前を付けるね。Gのかたまりをコード画面から実行する。
+        figure:
+          asset: blocks_transfer_g
+          alt: "「gキーが押されたとき」の台本。もしクローンか＝0なら「星を並べる 5 60」を呼びます。帽子が赤い枠で囲まれています。"
+          caption: "コード画面でクリックするGのかたまり（赤い枠）"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
         text: 星5個・間隔60・約1.8秒で消える動きと、変数の所属を確認しよう。必要な定義やクローンの帽子が残っているかも読む。
+        figure:
+          asset: blocks_transfer_check
+          alt: "上からGの台本、定義「星を並べる」、「クローンされたとき」の台本。「星を並べる 5 60」、定義の帽子、クローンの帽子、「1.8秒待つ」が赤い枠で囲まれています。"
+          caption: "コピー先に残っているか読む（赤い枠：5・60の呼び出し・定義・クローンの帽子・1.8秒）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -170,6 +178,19 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_transfer_g:
+    kind: image
+    file: figures/blocks/transfer-g.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_transfer_check:
+    kind: image
+    file: figures/blocks/transfer-check.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_remix_transfer:
     kind: image
     file: figures/transfer.svg

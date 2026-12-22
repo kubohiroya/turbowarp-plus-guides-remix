@@ -1,0 +1,111 @@
+# 会話に添えるブロック図の定義です。npm run figures:blocks で figures/blocks/*.svg を作ります
+# （Playwright が要ります。入っていなければ先に npm i --no-save playwright）。
+# 図は練習作品のブロックを Plus Editor で描き、そのまま静的な SVG に写したものです。PNG は使いません。
+#
+# anchors: 図を添えるセリフ。project: ブロックを読む作品。target: スプライト名。
+# parts: 上から並べる台本。script は帽子ブロックから下まで、block はそのブロックだけ。
+# highlight: 赤い枠で囲むブロック。opcode（カテゴリなしの名前でもよい）・hat（所属する台本の
+#            帽子ブロック）・label（値の一致）・has（値の一部）・nth（何番目か、0から）で選びます。
+output: figures/blocks
+figures:
+  source:
+    - anchors: [practice-0]
+      file: source-g.svg
+      project: docs/work/remix-source-4.0.sb3
+      target: 講座：使うものを決める
+      parts: [{script: {opcode: whenkeypressed, label: g}}]
+      highlight: [{opcode: whenkeypressed, label: g}]
+      caption: クリックして試すGのかたまり（赤い枠）
+      alt: 「gキーが押されたとき」の台本。もしクローンか＝0なら「星を並べる 5 60」を呼びます。帽子が赤い枠で囲まれています。
+    - anchors: [practice-1]
+      file: source-define.svg
+      project: docs/work/remix-source-4.0.sb3
+      target: 講座：使うものを決める
+      parts: [{script: {opcode: definition}}]
+      highlight: [{opcode: definition}]
+      caption: 星が並ぶ処理は定義「星を並べる」（赤い枠）
+      alt: 定義「星を並べる」の台本。隠す、変数の初期化、x座標-160へ移動の後、個数だけ繰り返してクローンを作り、x座標を間隔ずつ変えます。定義の帽子が赤い枠で囲まれています。
+    - anchors: [practice-3]
+      file: source-h.svg
+      project: docs/work/remix-source-4.0.sb3
+      target: 講座：使うものを決める
+      parts: [{script: {opcode: whenkeypressed, label: h}}]
+      highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: h}}]
+      caption: Hは同じ定義に3を渡す（赤い枠：星を並べる 3 60）
+      alt: 「hキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 3 60」が赤い枠で囲まれています。
+  adapt:
+    - anchors: [practice-0]
+      file: adapt-g.svg
+      project: docs/work/remix-adapt-4.0.sb3
+      target: 講座：一つ変えて試す
+      parts: [{script: {opcode: whenkeypressed, label: g}}]
+      highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: g}}]
+      caption: 原案のG（赤い枠：星を並べる 5 60）
+      alt: 「gキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 5 60」が赤い枠で囲まれています。
+    - anchors: [practice-1]
+      file: adapt-h.svg
+      project: docs/work/remix-adapt-4.0.sb3
+      target: 講座：一つ変えて試す
+      parts: [{script: {opcode: whenkeypressed, label: h}}]
+      highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: h}}]
+      caption: 変更案のH（赤い枠：星を並べる 3 60）
+      alt: 「hキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 3 60」が赤い枠で囲まれています。
+    - anchors: [practice-2]
+      file: adapt-compare.svg
+      project: docs/work/remix-adapt-4.0.sb3
+      target: 講座：一つ変えて試す
+      parts: [{script: {opcode: whenkeypressed, label: g}}, {script: {opcode: whenkeypressed, label: h}}, {block: {opcode: definition}}]
+      highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: g}}, {opcode: call, hat: {opcode: whenkeypressed, label: h}}, {opcode: definition}]
+      caption: 同じ定義を呼び、違うのは最初の数だけ（赤い枠：二つの呼び出しと定義）
+      alt: 上からGの台本、Hの台本、定義「星を並べる」の帽子。「星を並べる 5 60」「星を並べる 3 60」と定義の帽子が赤い枠で囲まれています。
+  dependencies:
+    - anchors: [practice-0]
+      file: dependencies-define.svg
+      project: docs/work/remix-dependencies-4.0.sb3
+      target: 講座：つながりを探す
+      parts: [{script: {opcode: whenkeypressed, label: g}}, {script: {opcode: definition}}]
+      highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: g}}, {opcode: setvariableto, label: 表示した数}, {opcode: setvariableto, label: 最後の個数}, {opcode: setvariableto, label: 最後の間隔}]
+      caption: Gの呼び出しから定義へ（赤い枠：呼び出しと三つの変数）
+      alt: 上はGの台本で「星を並べる 5 60」が赤い枠、下は定義「星を並べる」で、表示した数・最後の個数・最後の間隔を決める三つのブロックが赤い枠です。
+    - anchors: [practice-1]
+      file: dependencies-clone.svg
+      project: docs/work/remix-dependencies-4.0.sb3
+      target: 講座：つながりを探す
+      parts: [{script: {opcode: start_as_clone}}]
+      highlight: [{opcode: start_as_clone}, {opcode: show, hat: {opcode: start_as_clone}}, {opcode: wait, label: '1.8'}, {opcode: delete_this_clone}]
+      caption: 定義とは別のかたまり（赤い枠：帽子・表示・待機・削除）
+      alt: 「クローンされたとき」の台本。帽子と「表示する」「1.8秒待つ」「このクローンを削除する」が赤い枠で囲まれています。
+    - anchors: [practice-2]
+      file: dependencies-flag.svg
+      project: docs/work/remix-dependencies-4.0.sb3
+      target: 講座：つながりを探す
+      parts: [{script: {opcode: whenkeypressed, label: g}}, {script: {opcode: start_as_clone}}]
+      highlight: [{opcode: equals, hat: {opcode: whenkeypressed, label: g}}, {opcode: setvariableto, label: クローンか}]
+      caption: 再実行を防ぐクローンか（赤い枠：条件と、1にする場所）
+      alt: 上はGの台本で条件「クローンか＝0」が赤い枠、下は「クローンされたとき」の台本で「クローンかを1にする」が赤い枠です。
+  transfer:
+    - anchors: [practice-1]
+      file: transfer-g.svg
+      project: docs/work/remix-transfer-4.0.sb3
+      target: 講座：小さく移す
+      parts: [{script: {opcode: whenkeypressed, label: g}}]
+      highlight: [{opcode: whenkeypressed, label: g}]
+      caption: コード画面でクリックするGのかたまり（赤い枠）
+      alt: 「gキーが押されたとき」の台本。もしクローンか＝0なら「星を並べる 5 60」を呼びます。帽子が赤い枠で囲まれています。
+    - anchors: [practice-2]
+      file: transfer-check.svg
+      project: docs/work/remix-transfer-4.0.sb3
+      target: 講座：小さく移す
+      parts: [{script: {opcode: whenkeypressed, label: g}}, {script: {opcode: definition}}, {script: {opcode: start_as_clone}}]
+      highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: g}}, {opcode: definition}, {opcode: start_as_clone}, {opcode: wait, label: '1.8'}]
+      caption: コピー先に残っているか読む（赤い枠：5・60の呼び出し・定義・クローンの帽子・1.8秒）
+      alt: 上からGの台本、定義「星を並べる」、「クローンされたとき」の台本。「星を並べる 5 60」、定義の帽子、クローンの帽子、「1.8秒待つ」が赤い枠で囲まれています。
+  credit:
+    - anchors: [practice-1]
+      file: credit-gh.svg
+      project: docs/work/remix-credit-4.0.sb3
+      target: 講座：次の人へ渡す
+      parts: [{script: {opcode: whenkeypressed, label: g}}, {script: {opcode: whenkeypressed, label: h}}]
+      highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: g}}, {opcode: call, hat: {opcode: whenkeypressed, label: h}}]
+      caption: 変更点として書く違い（赤い枠：5個のGと3個のH）
+      alt: 上はGの台本で「星を並べる 5 60」、下はHの台本で「星を並べる 3 60」が赤い枠で囲まれています。間隔60は同じです。
