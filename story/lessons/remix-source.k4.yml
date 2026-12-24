@@ -111,9 +111,9 @@ scenes:
         point: {block: key}
         text: Gのかたまりをクリックし、五つの星が並んで消える動きを確認しよう。
         figure:
-          asset: blocks_source_g
-          alt: "「gキーが押されたとき」の台本。もしクローンか＝0なら「星を並べる 5 60」を呼びます。帽子が赤い枠で囲まれています。"
-          caption: "クリックして試すGのかたまり（赤い枠）"
+          asset: result_source_practice_0
+          alt: "Gのかたまりと、実行した後のステージ。五つの星が横に並ぶ。"
+          caption: "Gのかたまりを実行した結果：星が五つ"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -136,9 +136,9 @@ scenes:
         point: {block: hkey}
         text: Hも実行して三つになることを確認するね。同じ絵と定義に違う個数を渡せるので、必要な変更を小さくできる。
         figure:
-          asset: blocks_source_h
-          alt: "「hキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 3 60」が赤い枠で囲まれています。"
-          caption: "Hは同じ定義に3を渡す（赤い枠：星を並べる 3 60）"
+          asset: result_source_practice_3
+          alt: "Hのかたまりの呼び出しの値3が赤い枠で囲まれている。ステージに星が三つ並ぶ。"
+          caption: "Hは同じ定義に3を渡す：星は三つ"
         waitFor: advance
     - goto: more
   more:
@@ -188,22 +188,18 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
-  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-  blocks_source_g:
+  result_source_practice_3:
     kind: image
-    file: figures/blocks/source-g.svg
+    file: figures/results/source-practice-3.svg
     delivery: embedded
-    loading: eager
-    retention: story
+  result_source_practice_0:
+    kind: image
+    file: figures/results/source-practice-0.svg
+    delivery: embedded
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_source_define:
     kind: image
     file: figures/blocks/source-define.svg
-    delivery: embedded
-    loading: eager
-    retention: story
-  blocks_source_h:
-    kind: image
-    file: figures/blocks/source-h.svg
     delivery: embedded
     loading: eager
     retention: story

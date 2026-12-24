@@ -9,14 +9,6 @@
 output: figures/blocks
 figures:
   source:
-    - anchors: [practice-0]
-      file: source-g.svg
-      project: docs/work/remix-source-4.0.sb3
-      target: 講座：使うものを決める
-      parts: [{script: {opcode: whenkeypressed, label: g}}]
-      highlight: [{opcode: whenkeypressed, label: g}]
-      caption: クリックして試すGのかたまり（赤い枠）
-      alt: 「gキーが押されたとき」の台本。もしクローンか＝0なら「星を並べる 5 60」を呼びます。帽子が赤い枠で囲まれています。
     - anchors: [practice-1]
       file: source-define.svg
       project: docs/work/remix-source-4.0.sb3
@@ -25,31 +17,7 @@ figures:
       highlight: [{opcode: definition}]
       caption: 星が並ぶ処理は定義「星を並べる」（赤い枠）
       alt: 定義「星を並べる」の台本。隠す、変数の初期化、x座標-160へ移動の後、個数だけ繰り返してクローンを作り、x座標を間隔ずつ変えます。定義の帽子が赤い枠で囲まれています。
-    - anchors: [practice-3]
-      file: source-h.svg
-      project: docs/work/remix-source-4.0.sb3
-      target: 講座：使うものを決める
-      parts: [{script: {opcode: whenkeypressed, label: h}}]
-      highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: h}}]
-      caption: Hは同じ定義に3を渡す（赤い枠：星を並べる 3 60）
-      alt: 「hキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 3 60」が赤い枠で囲まれています。
   adapt:
-    - anchors: [practice-0]
-      file: adapt-g.svg
-      project: docs/work/remix-adapt-4.0.sb3
-      target: 講座：一つ変えて試す
-      parts: [{script: {opcode: whenkeypressed, label: g}}]
-      highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: g}}]
-      caption: 原案のG（赤い枠：星を並べる 5 60）
-      alt: 「gキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 5 60」が赤い枠で囲まれています。
-    - anchors: [practice-1]
-      file: adapt-h.svg
-      project: docs/work/remix-adapt-4.0.sb3
-      target: 講座：一つ変えて試す
-      parts: [{script: {opcode: whenkeypressed, label: h}}]
-      highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: h}}]
-      caption: 変更案のH（赤い枠：星を並べる 3 60）
-      alt: 「hキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 3 60」が赤い枠で囲まれています。
     - anchors: [practice-2]
       file: adapt-compare.svg
       project: docs/work/remix-adapt-4.0.sb3
@@ -84,14 +52,6 @@ figures:
       caption: 再実行を防ぐクローンか（赤い枠：条件と、1にする場所）
       alt: 上はGの台本で条件「クローンか＝0」が赤い枠、下は「クローンされたとき」の台本で「クローンかを1にする」が赤い枠です。
   transfer:
-    - anchors: [practice-1]
-      file: transfer-g.svg
-      project: docs/work/remix-transfer-4.0.sb3
-      target: 講座：小さく移す
-      parts: [{script: {opcode: whenkeypressed, label: g}}]
-      highlight: [{opcode: whenkeypressed, label: g}]
-      caption: コード画面でクリックするGのかたまり（赤い枠）
-      alt: 「gキーが押されたとき」の台本。もしクローンか＝0なら「星を並べる 5 60」を呼びます。帽子が赤い枠で囲まれています。
     - anchors: [practice-2]
       file: transfer-check.svg
       project: docs/work/remix-transfer-4.0.sb3

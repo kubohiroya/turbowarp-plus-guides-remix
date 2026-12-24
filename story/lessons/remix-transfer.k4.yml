@@ -112,9 +112,9 @@ scenes:
         anchor: practice-1
         text: コピーしたスプライトに、どの版から来たか分かる名前を付けるね。Gのかたまりをコード画面から実行する。
         figure:
-          asset: blocks_transfer_g
-          alt: "「gキーが押されたとき」の台本。もしクローンか＝0なら「星を並べる 5 60」を呼びます。帽子が赤い枠で囲まれています。"
-          caption: "コード画面でクリックするGのかたまり（赤い枠）"
+          asset: result_transfer_practice_1
+          alt: "Gのかたまりの帽子が赤い枠で囲まれている。実行した直後は星が五つ並び、1.8秒を過ぎると星は一つもない。"
+          caption: "コピー先でGを実行した結果：五つ並び、約1.8秒で消える"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -178,13 +178,11 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
-  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-  blocks_transfer_g:
+  result_transfer_practice_1:
     kind: image
-    file: figures/blocks/transfer-g.svg
+    file: figures/results/transfer-practice-1.svg
     delivery: embedded
-    loading: eager
-    retention: story
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_transfer_check:
     kind: image
     file: figures/blocks/transfer-check.svg
