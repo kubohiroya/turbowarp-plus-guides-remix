@@ -107,9 +107,9 @@ scenes:
         point: {block: key}
         text: Gのかたまりで五つの星を表示し、最後の個数5・間隔60を確認しよう。
         figure:
-          asset: blocks_adapt_g
-          alt: "「gキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 5 60」が赤い枠で囲まれています。"
-          caption: "原案のG（赤い枠：星を並べる 5 60）"
+          asset: result_adapt_practice_0
+          alt: "Gの呼び出しが赤い枠で囲まれている。ステージに星が五つ並び、最後の個数は5、最後の間隔は60。"
+          caption: "原案のG：個数5・間隔60"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -117,9 +117,9 @@ scenes:
         point: {block: hkey}
         text: 星が消えてからHのかたまりを実行するね。最後の個数3・間隔60になる。
         figure:
-          asset: blocks_adapt_h
-          alt: "「hキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 3 60」が赤い枠で囲まれています。"
-          caption: "変更案のH（赤い枠：星を並べる 3 60）"
+          asset: result_adapt_practice_1
+          alt: "Hの呼び出しが赤い枠で囲まれている。ステージに星が三つ並び、最後の個数は3、最後の間隔は60。"
+          caption: "変更案のH：個数3・間隔60"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -136,6 +136,10 @@ scenes:
         anchor: practice-3
         point: {block: hcall, input: count}
         text: 改造案をさらに変える場合はH側だけを変更し、Gを比較の基準として残すね。変更の理由と結果を書き添える。
+        figure:
+          asset: result_adapt_practice_3
+          alt: "Gの呼び出しは5のまま。Hの呼び出しの一つ目の値が2に変わり、赤い枠で囲まれている。Gでは星が五つ、Hでは二つ並ぶ。"
+          caption: "H側だけを2に変えた後：Gは5のまま比べられる"
         waitFor: advance
     - goto: more
   more:
@@ -185,19 +189,19 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_adapt_practice_3:
+    kind: image
+    file: figures/results/adapt-practice-3.svg
+    delivery: embedded
+  result_adapt_practice_1:
+    kind: image
+    file: figures/results/adapt-practice-1.svg
+    delivery: embedded
+  result_adapt_practice_0:
+    kind: image
+    file: figures/results/adapt-practice-0.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-  blocks_adapt_g:
-    kind: image
-    file: figures/blocks/adapt-g.svg
-    delivery: embedded
-    loading: eager
-    retention: story
-  blocks_adapt_h:
-    kind: image
-    file: figures/blocks/adapt-h.svg
-    delivery: embedded
-    loading: eager
-    retention: story
   blocks_adapt_compare:
     kind: image
     file: figures/blocks/adapt-compare.svg

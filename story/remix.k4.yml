@@ -168,9 +168,9 @@ scenes:
           block: key
         text: Gのかたまりをクリックし、五つの星が並んで消える動きを確認しよう。
         figure:
-          asset: blocks_source_g
-          alt: 「gキーが押されたとき」の台本。もしクローンか＝0なら「星を並べる 5 60」を呼びます。帽子が赤い枠で囲まれています。
-          caption: クリックして試すGのかたまり（赤い枠）
+          asset: result_source_practice_0
+          alt: Gのかたまりと、実行した後のステージ。五つの星が横に並ぶ。
+          caption: Gのかたまりを実行した結果：星が五つ
         waitFor: advance
     - Moko.say:
         styles:
@@ -198,9 +198,9 @@ scenes:
           block: hkey
         text: Hも実行して三つになることを確認するね。同じ絵と定義に違う個数を渡せるので、必要な変更を小さくできる。
         figure:
-          asset: blocks_source_h
-          alt: 「hキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 3 60」が赤い枠で囲まれています。
-          caption: Hは同じ定義に3を渡す（赤い枠：星を並べる 3 60）
+          asset: result_source_practice_3
+          alt: Hのかたまりの呼び出しの値3が赤い枠で囲まれている。ステージに星が三つ並ぶ。
+          caption: Hは同じ定義に3を渡す：星は三つ
         waitFor: advance
     - goto: remix-source__more
   remix-source__more:
@@ -866,9 +866,9 @@ scenes:
         anchor: remix-transfer__practice-1
         text: コピーしたスプライトに、どの版から来たか分かる名前を付けるね。Gのかたまりをコード画面から実行する。
         figure:
-          asset: blocks_transfer_g
-          alt: 「gキーが押されたとき」の台本。もしクローンか＝0なら「星を並べる 5 60」を呼びます。帽子が赤い枠で囲まれています。
-          caption: コード画面でクリックするGのかたまり（赤い枠）
+          asset: result_transfer_practice_1
+          alt: Gのかたまりの帽子が赤い枠で囲まれている。実行した直後は星が五つ並び、1.8秒を過ぎると星は一つもない。
+          caption: コピー先でGを実行した結果：五つ並び、約1.8秒で消える
         waitFor: advance
     - Pura.say:
         styles:
@@ -1087,9 +1087,9 @@ scenes:
           block: key
         text: Gのかたまりで五つの星を表示し、最後の個数5・間隔60を確認しよう。
         figure:
-          asset: blocks_adapt_g
-          alt: 「gキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 5 60」が赤い枠で囲まれています。
-          caption: 原案のG（赤い枠：星を並べる 5 60）
+          asset: result_adapt_practice_0
+          alt: Gの呼び出しが赤い枠で囲まれている。ステージに星が五つ並び、最後の個数は5、最後の間隔は60。
+          caption: 原案のG：個数5・間隔60
         waitFor: advance
     - Moko.say:
         styles:
@@ -1099,9 +1099,9 @@ scenes:
           block: hkey
         text: 星が消えてからHのかたまりを実行するね。最後の個数3・間隔60になる。
         figure:
-          asset: blocks_adapt_h
-          alt: 「hキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 3 60」が赤い枠で囲まれています。
-          caption: 変更案のH（赤い枠：星を並べる 3 60）
+          asset: result_adapt_practice_1
+          alt: Hの呼び出しが赤い枠で囲まれている。ステージに星が三つ並び、最後の個数は3、最後の間隔は60。
+          caption: 変更案のH：個数3・間隔60
         waitFor: advance
     - Pura.say:
         styles:
@@ -1123,6 +1123,10 @@ scenes:
           block: hcall
           input: count
         text: 改造案をさらに変える場合はH側だけを変更し、Gを比較の基準として残すね。変更の理由と結果を書き添える。
+        figure:
+          asset: result_adapt_practice_3
+          alt: Gの呼び出しは5のまま。Hの呼び出しの一つ目の値が2に変わり、赤い枠で囲まれている。Gでは星が五つ、Hでは二つ並ぶ。
+          caption: H側だけを2に変えた後：Gは5のまま比べられる
         waitFor: advance
     - goto: remix-adapt__more
   remix-adapt__more:
@@ -1337,6 +1341,10 @@ scenes:
           - pura
         anchor: remix-credit__practice-2
         text: 新しく開いたコピーでGとHを順番に実行し、記載した結果を再確認しよう。
+        figure:
+          asset: result_credit_practice_2
+          alt: Gを実行した後は星が五つ、Hを実行した後は星が三つ。間隔はどちらも60。
+          caption: 新しく開いたコピーで確かめる結果：Gは五つ、Hは三つ
         waitFor: advance
     - Moko.say:
         styles:
@@ -1435,21 +1443,17 @@ assets:
     kind: costume
     target: Heading
     name: Heading
-  blocks_source_g:
+  result_source_practice_3:
     kind: image
-    file: lessons/figures/blocks/source-g.svg
+    file: lessons/figures/results/source-practice-3.svg
     delivery: embedded
-    loading: eager
-    retention: story
+  result_source_practice_0:
+    kind: image
+    file: lessons/figures/results/source-practice-0.svg
+    delivery: embedded
   blocks_source_define:
     kind: image
     file: lessons/figures/blocks/source-define.svg
-    delivery: embedded
-    loading: eager
-    retention: story
-  blocks_source_h:
-    kind: image
-    file: lessons/figures/blocks/source-h.svg
     delivery: embedded
     loading: eager
     retention: story
@@ -1489,12 +1493,10 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
-  blocks_transfer_g:
+  result_transfer_practice_1:
     kind: image
-    file: lessons/figures/blocks/transfer-g.svg
+    file: lessons/figures/results/transfer-practice-1.svg
     delivery: embedded
-    loading: eager
-    retention: story
   blocks_transfer_check:
     kind: image
     file: lessons/figures/blocks/transfer-check.svg
@@ -1507,18 +1509,18 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
-  blocks_adapt_g:
+  result_adapt_practice_3:
     kind: image
-    file: lessons/figures/blocks/adapt-g.svg
+    file: lessons/figures/results/adapt-practice-3.svg
     delivery: embedded
-    loading: eager
-    retention: story
-  blocks_adapt_h:
+  result_adapt_practice_1:
     kind: image
-    file: lessons/figures/blocks/adapt-h.svg
+    file: lessons/figures/results/adapt-practice-1.svg
     delivery: embedded
-    loading: eager
-    retention: story
+  result_adapt_practice_0:
+    kind: image
+    file: lessons/figures/results/adapt-practice-0.svg
+    delivery: embedded
   blocks_adapt_compare:
     kind: image
     file: lessons/figures/blocks/adapt-compare.svg
@@ -1531,6 +1533,10 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
+  result_credit_practice_2:
+    kind: image
+    file: lessons/figures/results/credit-practice-2.svg
+    delivery: embedded
   blocks_credit_gh:
     kind: image
     file: lessons/figures/blocks/credit-gh.svg

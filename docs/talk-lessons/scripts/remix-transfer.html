@@ -112,9 +112,9 @@
 <span class="ln" id="L112">112</span>        anchor: practice-1
 <span class="ln" id="L113">113</span>        text: コピーしたスプライトに、どの版から来たか分かる名前を付けるね。Gのかたまりをコード画面から実行する。
 <span class="ln" id="L114">114</span>        figure:
-<span class="ln" id="L115">115</span>          asset: blocks_transfer_g
-<span class="ln" id="L116">116</span>          alt: &quot;「gキーが押されたとき」の台本。もしクローンか＝0なら「星を並べる 5 60」を呼びます。帽子が赤い枠で囲まれています。&quot;
-<span class="ln" id="L117">117</span>          caption: &quot;コード画面でクリックするGのかたまり（赤い枠）&quot;
+<span class="ln" id="L115">115</span>          asset: result_transfer_practice_1
+<span class="ln" id="L116">116</span>          alt: &quot;Gのかたまりの帽子が赤い枠で囲まれている。実行した直後は星が五つ並び、1.8秒を過ぎると星は一つもない。&quot;
+<span class="ln" id="L117">117</span>          caption: &quot;コピー先でGを実行した結果：五つ並び、約1.8秒で消える&quot;
 <span class="ln" id="L118">118</span>        waitFor: advance
 </div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#remix-transfer--practice-2">会話で読む</a><span class="ln" id="L119">119</span>    - Pura.say:
 <span class="ln" id="L120">120</span>        styles: [pura]
@@ -178,38 +178,36 @@
 <span class="ln" id="L178">178</span>  # 上部の見出し。単元名と場面名は variables から表示します。
 <span class="ln" id="L179">179</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 <span class="ln" id="L180">180</span>assets:
-<span class="ln" id="L181">181</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-<span class="ln" id="L182">182</span>  blocks_transfer_g:
-<span class="ln" id="L183">183</span>    kind: image
-<span class="ln" id="L184">184</span>    file: figures/blocks/transfer-g.svg
-<span class="ln" id="L185">185</span>    delivery: embedded
-<span class="ln" id="L186">186</span>    loading: eager
-<span class="ln" id="L187">187</span>    retention: story
-<span class="ln" id="L188">188</span>  blocks_transfer_check:
-<span class="ln" id="L189">189</span>    kind: image
-<span class="ln" id="L190">190</span>    file: figures/blocks/transfer-check.svg
-<span class="ln" id="L191">191</span>    delivery: embedded
-<span class="ln" id="L192">192</span>    loading: eager
-<span class="ln" id="L193">193</span>    retention: story
-<span class="ln" id="L194">194</span>  figure_remix_transfer:
-<span class="ln" id="L195">195</span>    kind: image
-<span class="ln" id="L196">196</span>    file: figures/transfer.svg
-<span class="ln" id="L197">197</span>    delivery: embedded
-<span class="ln" id="L198">198</span>    loading: eager
-<span class="ln" id="L199">199</span>    retention: story
-<span class="ln" id="L200">200</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
-<span class="ln" id="L201">201</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
-<span class="ln" id="L202">202</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
-<span class="ln" id="L203">203</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-<span class="ln" id="L204">204</span>  board: { kind: backdrop, name: board }
-<span class="ln" id="L205">205</span>  Heading: { kind: costume, target: Heading, name: Heading }
-<span class="ln" id="L206">206</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
-<span class="ln" id="L207">207</span>cover: { backdrop: board }
-<span class="ln" id="L208">208</span>controls:
-<span class="ln" id="L209">209</span>  keymaps:
-<span class="ln" id="L210">210</span>    tutorial:
-<span class="ln" id="L211">211</span>      ArrowLeft: history.previousAction
-<span class="ln" id="L212">212</span>      ArrowRight: navigation.nextAction
-<span class="ln" id="L213">213</span>      ArrowUp: history.previousScene
-<span class="ln" id="L214">214</span>      ArrowDown: navigation.nextScene
+<span class="ln" id="L181">181</span>  result_transfer_practice_1:
+<span class="ln" id="L182">182</span>    kind: image
+<span class="ln" id="L183">183</span>    file: figures/results/transfer-practice-1.svg
+<span class="ln" id="L184">184</span>    delivery: embedded
+<span class="ln" id="L185">185</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+<span class="ln" id="L186">186</span>  blocks_transfer_check:
+<span class="ln" id="L187">187</span>    kind: image
+<span class="ln" id="L188">188</span>    file: figures/blocks/transfer-check.svg
+<span class="ln" id="L189">189</span>    delivery: embedded
+<span class="ln" id="L190">190</span>    loading: eager
+<span class="ln" id="L191">191</span>    retention: story
+<span class="ln" id="L192">192</span>  figure_remix_transfer:
+<span class="ln" id="L193">193</span>    kind: image
+<span class="ln" id="L194">194</span>    file: figures/transfer.svg
+<span class="ln" id="L195">195</span>    delivery: embedded
+<span class="ln" id="L196">196</span>    loading: eager
+<span class="ln" id="L197">197</span>    retention: story
+<span class="ln" id="L198">198</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+<span class="ln" id="L199">199</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+<span class="ln" id="L200">200</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+<span class="ln" id="L201">201</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+<span class="ln" id="L202">202</span>  board: { kind: backdrop, name: board }
+<span class="ln" id="L203">203</span>  Heading: { kind: costume, target: Heading, name: Heading }
+<span class="ln" id="L204">204</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+<span class="ln" id="L205">205</span>cover: { backdrop: board }
+<span class="ln" id="L206">206</span>controls:
+<span class="ln" id="L207">207</span>  keymaps:
+<span class="ln" id="L208">208</span>    tutorial:
+<span class="ln" id="L209">209</span>      ArrowLeft: history.previousAction
+<span class="ln" id="L210">210</span>      ArrowRight: navigation.nextAction
+<span class="ln" id="L211">211</span>      ArrowUp: history.previousScene
+<span class="ln" id="L212">212</span>      ArrowDown: navigation.nextScene
 </pre><script>const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)t.scrollIntoView({block:"center"});</script></main></html>

@@ -118,6 +118,10 @@ scenes:
         styles: [pura]
         anchor: practice-2
         text: 新しく開いたコピーでGとHを順番に実行し、記載した結果を再確認しよう。
+        figure:
+          asset: result_credit_practice_2
+          alt: "Gを実行した後は星が五つ、Hを実行した後は星が三つ。間隔はどちらも60。"
+          caption: "新しく開いたコピーで確かめる結果：Gは五つ、Hは三つ"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -172,6 +176,10 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_credit_practice_2:
+    kind: image
+    file: figures/results/credit-practice-2.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_credit_gh:
     kind: image

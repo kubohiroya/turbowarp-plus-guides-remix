@@ -107,9 +107,9 @@
 <span class="ln" id="L107">107</span>        point: {block: key}
 <span class="ln" id="L108">108</span>        text: Gのかたまりで五つの星を表示し、最後の個数5・間隔60を確認しよう。
 <span class="ln" id="L109">109</span>        figure:
-<span class="ln" id="L110">110</span>          asset: blocks_adapt_g
-<span class="ln" id="L111">111</span>          alt: &quot;「gキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 5 60」が赤い枠で囲まれています。&quot;
-<span class="ln" id="L112">112</span>          caption: &quot;原案のG（赤い枠：星を並べる 5 60）&quot;
+<span class="ln" id="L110">110</span>          asset: result_adapt_practice_0
+<span class="ln" id="L111">111</span>          alt: &quot;Gの呼び出しが赤い枠で囲まれている。ステージに星が五つ並び、最後の個数は5、最後の間隔は60。&quot;
+<span class="ln" id="L112">112</span>          caption: &quot;原案のG：個数5・間隔60&quot;
 <span class="ln" id="L113">113</span>        waitFor: advance
 </div><div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#remix-adapt--practice-1">会話で読む</a><span class="ln" id="L114">114</span>    - Moko.say:
 <span class="ln" id="L115">115</span>        styles: [moko]
@@ -117,9 +117,9 @@
 <span class="ln" id="L117">117</span>        point: {block: hkey}
 <span class="ln" id="L118">118</span>        text: 星が消えてからHのかたまりを実行するね。最後の個数3・間隔60になる。
 <span class="ln" id="L119">119</span>        figure:
-<span class="ln" id="L120">120</span>          asset: blocks_adapt_h
-<span class="ln" id="L121">121</span>          alt: &quot;「hキーが押されたとき」の台本。もしクローンか＝0なら呼ぶ「星を並べる 3 60」が赤い枠で囲まれています。&quot;
-<span class="ln" id="L122">122</span>          caption: &quot;変更案のH（赤い枠：星を並べる 3 60）&quot;
+<span class="ln" id="L120">120</span>          asset: result_adapt_practice_1
+<span class="ln" id="L121">121</span>          alt: &quot;Hの呼び出しが赤い枠で囲まれている。ステージに星が三つ並び、最後の個数は3、最後の間隔は60。&quot;
+<span class="ln" id="L122">122</span>          caption: &quot;変更案のH：個数3・間隔60&quot;
 <span class="ln" id="L123">123</span>        waitFor: advance
 </div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#remix-adapt--practice-2">会話で読む</a><span class="ln" id="L124">124</span>    - Pura.say:
 <span class="ln" id="L125">125</span>        styles: [pura]
@@ -136,93 +136,97 @@
 <span class="ln" id="L136">136</span>        anchor: practice-3
 <span class="ln" id="L137">137</span>        point: {block: hcall, input: count}
 <span class="ln" id="L138">138</span>        text: 改造案をさらに変える場合はH側だけを変更し、Gを比較の基準として残すね。変更の理由と結果を書き添える。
-<span class="ln" id="L139">139</span>        waitFor: advance
-</div><span class="ln" id="L140">140</span>    - goto: more
-<span class="ln" id="L141">141</span><span id="scene-more"></span>  more:
-<span class="ln" id="L142">142</span>    # 4 補足
-<span class="ln" id="L143">143</span>    - stage: board
-<span class="ln" id="L144">144</span>    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
-<span class="ln" id="L145">145</span>    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
-<span class="ln" id="L146">146</span>    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
-<span class="ln" id="L147">147</span>    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: [&quot;\n4 &quot;, { variable: more_title }] }] } } }
-<div class="action" id="question"><a class="say" href="../../talk-lessons/index.html#remix-adapt--question">会話で読む</a><span class="ln" id="L148">148</span>    - Pura.say:
-<span class="ln" id="L149">149</span>        styles: [pura]
-<span class="ln" id="L150">150</span>        anchor: question
-<span class="ln" id="L151">151</span>        text: |-
-<span class="ln" id="L152">152</span>          この場面で試すなら、どちら？
-<span class="ln" id="L153">153</span>          A：変えたい入力を一つ選ぶ
-<span class="ln" id="L154">154</span>          B：並べる処理も同時に作り直す
-<span class="ln" id="L155">155</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
-<span class="ln" id="L156">156</span>        waitFor: advance
-</div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#remix-adapt--explanation">会話で読む</a><span class="ln" id="L157">157</span>    - Pura.say:
-<span class="ln" id="L158">158</span>        styles: [pura]
-<span class="ln" id="L159">159</span>        anchor: explanation
-<span class="ln" id="L160">160</span>        text: A。入力と処理を分けておくと、自分の用途に合わせやすい。
-<span class="ln" id="L161">161</span>        waitFor: advance
-</div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#remix-adapt--caution-0">会話で読む</a><span class="ln" id="L162">162</span>    - Pura.say:
-<span class="ln" id="L163">163</span>        styles: [pura]
-<span class="ln" id="L164">164</span>        anchor: caution-0
-<span class="ln" id="L165">165</span>        text: 入力を変更しただけでも、画面の端や最大数など条件が変わる。元の確認結果をそのまま使わず再実行する。
-<span class="ln" id="L166">166</span>        waitFor: advance
-</div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#remix-adapt--caution-1">会話で読む</a><span class="ln" id="L167">167</span>    - Moko.say:
-<span class="ln" id="L168">168</span>        styles: [moko]
-<span class="ln" id="L169">169</span>        anchor: caution-1
-<span class="ln" id="L170">170</span>        text: 原案の出典と、自分が追加・変更した部分を区別して記す。
-<span class="ln" id="L171">171</span>        waitFor: advance
-</div><span class="ln" id="L172">172</span>    - Moko.setSkin: MokoCelebrate
-<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#remix-adapt--takeaway">会話で読む</a><span class="ln" id="L173">173</span>    - Moko.say:
-<span class="ln" id="L174">174</span>        styles: [moko]
-<span class="ln" id="L175">175</span>        anchor: takeaway
-<span class="ln" id="L176">176</span>        text: |-
-<span class="ln" id="L177">177</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L178">178</span>          入力と処理を分けておくと、自分の用途に合わせやすい。
-<span class="ln" id="L179">179</span>        waitFor: advance
-</div><span class="ln" id="L180">180</span>bubbleStyles:
-<span class="ln" id="L181">181</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
-<span class="ln" id="L182">182</span>  pura: { fillColor: '#cfe2ff' }
-<span class="ln" id="L183">183</span>  moko: { fillColor: '#d3f1c8' }
-<span class="ln" id="L184">184</span>textStyles:
-<span class="ln" id="L185">185</span>  # 上部の見出し。単元名と場面名は variables から表示します。
-<span class="ln" id="L186">186</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
-<span class="ln" id="L187">187</span>assets:
-<span class="ln" id="L188">188</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-<span class="ln" id="L189">189</span>  blocks_adapt_g:
-<span class="ln" id="L190">190</span>    kind: image
-<span class="ln" id="L191">191</span>    file: figures/blocks/adapt-g.svg
-<span class="ln" id="L192">192</span>    delivery: embedded
-<span class="ln" id="L193">193</span>    loading: eager
-<span class="ln" id="L194">194</span>    retention: story
-<span class="ln" id="L195">195</span>  blocks_adapt_h:
-<span class="ln" id="L196">196</span>    kind: image
-<span class="ln" id="L197">197</span>    file: figures/blocks/adapt-h.svg
-<span class="ln" id="L198">198</span>    delivery: embedded
-<span class="ln" id="L199">199</span>    loading: eager
-<span class="ln" id="L200">200</span>    retention: story
-<span class="ln" id="L201">201</span>  blocks_adapt_compare:
-<span class="ln" id="L202">202</span>    kind: image
-<span class="ln" id="L203">203</span>    file: figures/blocks/adapt-compare.svg
-<span class="ln" id="L204">204</span>    delivery: embedded
-<span class="ln" id="L205">205</span>    loading: eager
-<span class="ln" id="L206">206</span>    retention: story
-<span class="ln" id="L207">207</span>  figure_remix_adapt:
-<span class="ln" id="L208">208</span>    kind: image
-<span class="ln" id="L209">209</span>    file: figures/adapt.svg
-<span class="ln" id="L210">210</span>    delivery: embedded
-<span class="ln" id="L211">211</span>    loading: eager
-<span class="ln" id="L212">212</span>    retention: story
-<span class="ln" id="L213">213</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
-<span class="ln" id="L214">214</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
-<span class="ln" id="L215">215</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
-<span class="ln" id="L216">216</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-<span class="ln" id="L217">217</span>  board: { kind: backdrop, name: board }
-<span class="ln" id="L218">218</span>  Heading: { kind: costume, target: Heading, name: Heading }
-<span class="ln" id="L219">219</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
-<span class="ln" id="L220">220</span>cover: { backdrop: board }
-<span class="ln" id="L221">221</span>controls:
-<span class="ln" id="L222">222</span>  keymaps:
-<span class="ln" id="L223">223</span>    tutorial:
-<span class="ln" id="L224">224</span>      ArrowLeft: history.previousAction
-<span class="ln" id="L225">225</span>      ArrowRight: navigation.nextAction
-<span class="ln" id="L226">226</span>      ArrowUp: history.previousScene
-<span class="ln" id="L227">227</span>      ArrowDown: navigation.nextScene
+<span class="ln" id="L139">139</span>        figure:
+<span class="ln" id="L140">140</span>          asset: result_adapt_practice_3
+<span class="ln" id="L141">141</span>          alt: &quot;Gの呼び出しは5のまま。Hの呼び出しの一つ目の値が2に変わり、赤い枠で囲まれている。Gでは星が五つ、Hでは二つ並ぶ。&quot;
+<span class="ln" id="L142">142</span>          caption: &quot;H側だけを2に変えた後：Gは5のまま比べられる&quot;
+<span class="ln" id="L143">143</span>        waitFor: advance
+</div><span class="ln" id="L144">144</span>    - goto: more
+<span class="ln" id="L145">145</span><span id="scene-more"></span>  more:
+<span class="ln" id="L146">146</span>    # 4 補足
+<span class="ln" id="L147">147</span>    - stage: board
+<span class="ln" id="L148">148</span>    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+<span class="ln" id="L149">149</span>    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+<span class="ln" id="L150">150</span>    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+<span class="ln" id="L151">151</span>    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: [&quot;\n4 &quot;, { variable: more_title }] }] } } }
+<div class="action" id="question"><a class="say" href="../../talk-lessons/index.html#remix-adapt--question">会話で読む</a><span class="ln" id="L152">152</span>    - Pura.say:
+<span class="ln" id="L153">153</span>        styles: [pura]
+<span class="ln" id="L154">154</span>        anchor: question
+<span class="ln" id="L155">155</span>        text: |-
+<span class="ln" id="L156">156</span>          この場面で試すなら、どちら？
+<span class="ln" id="L157">157</span>          A：変えたい入力を一つ選ぶ
+<span class="ln" id="L158">158</span>          B：並べる処理も同時に作り直す
+<span class="ln" id="L159">159</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L160">160</span>        waitFor: advance
+</div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#remix-adapt--explanation">会話で読む</a><span class="ln" id="L161">161</span>    - Pura.say:
+<span class="ln" id="L162">162</span>        styles: [pura]
+<span class="ln" id="L163">163</span>        anchor: explanation
+<span class="ln" id="L164">164</span>        text: A。入力と処理を分けておくと、自分の用途に合わせやすい。
+<span class="ln" id="L165">165</span>        waitFor: advance
+</div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#remix-adapt--caution-0">会話で読む</a><span class="ln" id="L166">166</span>    - Pura.say:
+<span class="ln" id="L167">167</span>        styles: [pura]
+<span class="ln" id="L168">168</span>        anchor: caution-0
+<span class="ln" id="L169">169</span>        text: 入力を変更しただけでも、画面の端や最大数など条件が変わる。元の確認結果をそのまま使わず再実行する。
+<span class="ln" id="L170">170</span>        waitFor: advance
+</div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#remix-adapt--caution-1">会話で読む</a><span class="ln" id="L171">171</span>    - Moko.say:
+<span class="ln" id="L172">172</span>        styles: [moko]
+<span class="ln" id="L173">173</span>        anchor: caution-1
+<span class="ln" id="L174">174</span>        text: 原案の出典と、自分が追加・変更した部分を区別して記す。
+<span class="ln" id="L175">175</span>        waitFor: advance
+</div><span class="ln" id="L176">176</span>    - Moko.setSkin: MokoCelebrate
+<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#remix-adapt--takeaway">会話で読む</a><span class="ln" id="L177">177</span>    - Moko.say:
+<span class="ln" id="L178">178</span>        styles: [moko]
+<span class="ln" id="L179">179</span>        anchor: takeaway
+<span class="ln" id="L180">180</span>        text: |-
+<span class="ln" id="L181">181</span>          操作した場所と結果を自分で確かめるね。
+<span class="ln" id="L182">182</span>          入力と処理を分けておくと、自分の用途に合わせやすい。
+<span class="ln" id="L183">183</span>        waitFor: advance
+</div><span class="ln" id="L184">184</span>bubbleStyles:
+<span class="ln" id="L185">185</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+<span class="ln" id="L186">186</span>  pura: { fillColor: '#cfe2ff' }
+<span class="ln" id="L187">187</span>  moko: { fillColor: '#d3f1c8' }
+<span class="ln" id="L188">188</span>textStyles:
+<span class="ln" id="L189">189</span>  # 上部の見出し。単元名と場面名は variables から表示します。
+<span class="ln" id="L190">190</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
+<span class="ln" id="L191">191</span>assets:
+<span class="ln" id="L192">192</span>  result_adapt_practice_3:
+<span class="ln" id="L193">193</span>    kind: image
+<span class="ln" id="L194">194</span>    file: figures/results/adapt-practice-3.svg
+<span class="ln" id="L195">195</span>    delivery: embedded
+<span class="ln" id="L196">196</span>  result_adapt_practice_1:
+<span class="ln" id="L197">197</span>    kind: image
+<span class="ln" id="L198">198</span>    file: figures/results/adapt-practice-1.svg
+<span class="ln" id="L199">199</span>    delivery: embedded
+<span class="ln" id="L200">200</span>  result_adapt_practice_0:
+<span class="ln" id="L201">201</span>    kind: image
+<span class="ln" id="L202">202</span>    file: figures/results/adapt-practice-0.svg
+<span class="ln" id="L203">203</span>    delivery: embedded
+<span class="ln" id="L204">204</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+<span class="ln" id="L205">205</span>  blocks_adapt_compare:
+<span class="ln" id="L206">206</span>    kind: image
+<span class="ln" id="L207">207</span>    file: figures/blocks/adapt-compare.svg
+<span class="ln" id="L208">208</span>    delivery: embedded
+<span class="ln" id="L209">209</span>    loading: eager
+<span class="ln" id="L210">210</span>    retention: story
+<span class="ln" id="L211">211</span>  figure_remix_adapt:
+<span class="ln" id="L212">212</span>    kind: image
+<span class="ln" id="L213">213</span>    file: figures/adapt.svg
+<span class="ln" id="L214">214</span>    delivery: embedded
+<span class="ln" id="L215">215</span>    loading: eager
+<span class="ln" id="L216">216</span>    retention: story
+<span class="ln" id="L217">217</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+<span class="ln" id="L218">218</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+<span class="ln" id="L219">219</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+<span class="ln" id="L220">220</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+<span class="ln" id="L221">221</span>  board: { kind: backdrop, name: board }
+<span class="ln" id="L222">222</span>  Heading: { kind: costume, target: Heading, name: Heading }
+<span class="ln" id="L223">223</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+<span class="ln" id="L224">224</span>cover: { backdrop: board }
+<span class="ln" id="L225">225</span>controls:
+<span class="ln" id="L226">226</span>  keymaps:
+<span class="ln" id="L227">227</span>    tutorial:
+<span class="ln" id="L228">228</span>      ArrowLeft: history.previousAction
+<span class="ln" id="L229">229</span>      ArrowRight: navigation.nextAction
+<span class="ln" id="L230">230</span>      ArrowUp: history.previousScene
+<span class="ln" id="L231">231</span>      ArrowDown: navigation.nextScene
 </pre><script>const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)t.scrollIntoView({block:"center"});</script></main></html>
