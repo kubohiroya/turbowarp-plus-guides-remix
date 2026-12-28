@@ -1,0 +1,342 @@
+# Remixing: Move a little at a time
+# Generated from the Japanese source story/lessons/remix-transfer.k4.yml and story/locales/en/remix-transfer.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: "Remixing: Move a little at a time"
+  summary: Copy or move a sprite in small steps, and check that it works as before in its new place.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: want
+        text: When I took it to another project, I lost track of what had changed. It's like moving house and forgetting what you put in which box.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: clarify
+        text: So you want to check that it was copied without changing how it works, before you start changing it?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: answer
+        text: Yes. I want to see if the original five stars work the same way.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: capability
+        text: You can copy or move a sprite in small steps, and check that it works as before in its new place.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-0
+        text: Once it's copied, let's change all the numbers and colors!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text:
+          - "First, "
+          - span:
+              text: run it under the same conditions as the original
+              style: keyword
+          - . If something is different right after the move, you can look for what was missed in the copy. If it's the same, go on to your changes.
+        figure:
+          asset: figure_remix_transfer
+          alt: A diagram about moving a little at a time
+          caption: Move a little at a time
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-2
+        text: Duplicate the lesson sprite and give it another name, then click the G script in the copy and compare it with the original.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: how
+        text: I want to try "Move a little at a time" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First compare them inside the lesson sprite only. If you move something to another project, save the one you're copying to as well.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-0
+        point: sprite.list
+        text: Duplicate the lesson sprite, or export it as a sprite and load it into another practice project. Save the original project and the one you're copying to first.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-1
+        text: I'll give the copied sprite a name that shows which version it came from. Then I'll run the G script from the code area.
+        figure:
+          asset: result_transfer_practice_1
+          alt: The hat of the G script is outlined in red. Right after running it, five stars are lined up. After 1.8 seconds, there are no stars.
+          caption: "After running G in the copy: five line up, and disappear after about 1.8 seconds"
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-2
+        text: Check that there are 5 stars with a spacing of 60 that disappear after about 1.8 seconds, and check where the variables belong. Read whether the definition and the clone hat it needs are still there.
+        figure:
+          asset: blocks_transfer_check
+          alt: 'From the top: the G script, the definition "line up stars" and the "when I start as a clone" script. "line up stars 5 60", the define hat, the clone hat and "wait 1.8 seconds" are outlined in red.'
+          caption: Read whether it's all there in the copy (the call with 5 and 60, the definition, the clone hat and 1.8 seconds outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-3
+        text: I'll check that I haven't set off any other sprites in the project I copied to. Once it works the same, I'll start the next change.
+        waitFor: advance
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: question
+        text: |-
+          Which would you try here?
+          A: Copy it and change how it works at the same time
+          B: Check how it works right after the move
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: explanation
+        text: B. If you get it working the same first, it's easier to look into the effects of later changes.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: caution-0
+        text: If you press G on the keyboard, the original and the copy may both react. While you compare, click the script you want to run.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: caution-1
+        text: If there are variables, messages or costumes with the same name, I'll check that it uses the ones I meant.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          If I get it working the same first, it's easier to look into the effects of later changes.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  result_transfer_practice_1:
+    kind: image
+    file: figures/results/transfer-practice-1.svg
+    delivery: embedded
+  blocks_transfer_check:
+    kind: image
+    file: figures/blocks/transfer-check.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_remix_transfer:
+    kind: image
+    file: figures/transfer.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

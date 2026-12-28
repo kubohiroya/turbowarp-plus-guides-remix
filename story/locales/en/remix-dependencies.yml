@@ -1,0 +1,129 @@
+# remix-dependencies の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: リミックス：つながりを探す
+    en: "Remixing: Look for connections"
+  - ja: 講座：つながりを探す
+    en: "Lesson: Look for connections"
+  - ja: ブロックが参照する変数・素材・メッセージ・拡張を洗い出せます。
+    en: Find the variables, assets, messages and extensions that the blocks use.
+  - ja: 作品全体検索をクリックしよう。「星を並べる」の定義と呼び出しを探せます。
+    en: Click the search box for the whole project. You can look for the definition and the calls of "line up stars".
+lines:
+  want:
+    ja: 定義だけコピーしたら、星が消えずに残ってしまった。星が帰り道を忘れちゃったみたい。
+    en: I copied just the definition, and the stars stayed there and never disappeared. It's as if they forgot the way home.
+  clarify:
+    ja: 動きに必要な別の帽子やデータを取り落としていないか調べたいのかな？
+    en: So you want to see if you left behind another hat or some data the movement needs?
+  answer:
+    ja: うん。定義以外に必要な処理を見つけたい。
+    en: Yes. I want to find the scripts it needs besides the definition.
+  capability:
+    ja: ブロックが参照する変数・素材・メッセージ・拡張を洗い出せます。
+    en: You can find the variables, assets, messages and extensions that the blocks use.
+  feature-0:
+    ja: 処理だけ移したら星が出なくなった！
+    en: I moved just the script, and now no stars appear!
+  feature-1:
+    ja: ブロックの定義、変数、メッセージ、コスチュームを順に見よう。呼び出し側の処理だけを持っていくと、残りが必要なことがある。
+    en:
+      - "Look at these in turn: "
+      - span:
+          text: the block's definition, variables, messages and costumes
+          style: keyword
+      - . If you take only the script that makes the call, you may still need the rest.
+    figure:
+      alt:
+        ja: つながりを探すの説明図
+        en: A diagram about looking for connections
+      caption:
+        ja: つながりを探す
+        en: Look for connections
+  feature-2:
+    ja: この例なら「星を並べる」の定義と G キーからの呼び出しを組にして探せるよ。
+    en: In this example, you can look for the definition of "line up stars" and the call from the G key as a pair.
+  feature-3:
+    ja: 図をたどると、呼び出しだけでなく、定義とクローンの処理も要ると分かるね。
+    en: Following the diagram, I can see that I need not just the call, but the definition and the clone script too.
+  how:
+    ja: 「つながりを探す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Look for connections" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: Gの呼び出しから定義へ進み、個数・間隔・表示した数の変数と、星のコスチュームを確認しよう。
+    en: Go from the call in G to the definition, and check the count, the spacing, the variable "stars shown" and the star costume.
+    figure:
+      alt:
+        ja: 上はGの台本で「星を並べる 5 60」が赤い枠、下は定義「星を並べる」で、表示した数・最後の個数・最後の間隔を決める三つのブロックが赤い枠です。
+        en: The G script is at the top, with "line up stars 5 60" outlined in red. Below is the definition "line up stars", with the three blocks that set stars shown, last count and last spacing outlined in red.
+      caption:
+        ja: Gの呼び出しから定義へ（赤い枠：呼び出しと三つの変数）
+        en: From the call in G to the definition (the call and three variables outlined in red)
+  practice-1:
+    ja: 「クローンされたとき」の帽子も読むね。表示、待機、削除の処理は、定義と別のかたまりにある。
+    en: I'll read the "when I start as a clone" hat too. Showing, waiting and deleting are in a separate script from the definition.
+    figure:
+      alt:
+        ja: 「クローンされたとき」の台本。帽子と「表示する」「1.8秒待つ」「このクローンを削除する」が赤い枠で囲まれています。
+        en: The "when I start as a clone" script. The hat, "show", "wait 1.8 seconds" and "delete this clone" are outlined in red.
+      caption:
+        ja: 定義とは別のかたまり（赤い枠：帽子・表示・待機・削除）
+        en: A separate script from the definition (the hat, show, wait and delete outlined in red)
+  practice-2:
+    ja: クローンかの変数が、クローン自身による再実行を防ぐ条件に使われていることも確認しよう。
+    en: Also check that the variable "is clone" is used in the condition that stops the clones from running it again themselves.
+    figure:
+      alt:
+        ja: 上はGの台本で条件「クローンか＝0」が赤い枠、下は「クローンされたとき」の台本で「クローンかを1にする」が赤い枠です。
+        en: The G script is at the top, with the condition "is clone = 0" outlined in red. Below is the "when I start as a clone" script, with "set is clone to 1" outlined in red.
+      caption:
+        ja: 再実行を防ぐクローンか（赤い枠：条件と、1にする場所）
+        en: '"is clone" stops it running again (the condition, and where it becomes 1, outlined in red)'
+  practice-3:
+    ja: 必要なデータとスクリプトを一覧にするね。この例は標準ブロックだけだが、他の作品では専用拡張や背景も依存に含める。
+    en: I'll list the data and scripts it needs. This example uses only standard blocks, but in other projects I'd also count special extensions and backdrops as things it depends on.
+  question:
+    ja: |-
+      この場面で試すなら、どちら？
+      A：定義と入力のつながりを見る
+      B：見えた呼び出しだけ移す
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Which would you try here?
+      A: Look at how the definition and inputs connect
+      B: Move just the call you can see
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: A。移す前に、動かすために必要なものをリストにしよう。
+    en: A. Before you move something, make a list of what it needs to work.
+  caution-0:
+    ja: 同じ変数名があっても、スプライト専用と全体共有では参照範囲が違う。
+    en: Even if a variable has the same name, it can be used in different places depending on whether it's for one sprite or for all sprites.
+  caution-1:
+    ja: この教材のメッセージを使う別講座では識別子が付く。名前を削って既存作品と合流させる場合は、意図した送受信か確認する。
+    en: In other courses that use messages, their names have an identifier added. If I remove it to join up with an existing project, I'll check that the right scripts send and receive them.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      移す前に、動かすために必要なものをリストにしよう。
+    en: |-
+      I'll check for myself what I used and what happened.
+      Before I move something, I'll make a list of what it needs to work.
+figures:
+  figures/dependencies.svg:
+    - ja: つながりを探す
+      en: Look for connections
+    - ja: つながる処理も調べる
+      en: Look at connected scripts too
+    - ja: 呼び出し元
+      en: The caller
+    - ja: 星を並べる
+      en: line up stars
+    - ja: 定義で使うもの
+      en: Used in the definition
+    - ja: 個数と間隔
+      en: Count and spacing
+    - ja: 周辺の処理
+      en: Around it
+    - ja: クローンの表示と削除
+      en: Showing and deleting clones

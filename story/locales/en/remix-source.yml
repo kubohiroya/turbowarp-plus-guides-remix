@@ -1,0 +1,137 @@
+# remix-source の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: リミックス：使うものを決める
+    en: "Remixing: Decide what to use"
+  - ja: 講座：使うものを決める
+    en: "Lesson: Decide what to use"
+  - ja: 再利用したい見た目と処理を分け、取り込む範囲を決められます。
+    en: Separate the look you want to reuse from the script, and decide how much to bring in.
+lines:
+  want:
+    ja: この星を自分の作品へ使いたいけれど、全部コピーすればよいのか迷った。星だけほしいのに、家ごと引っ越してくるのは大げさだよね。
+    en: I want to use this star in my own project, but I'm not sure if I should copy everything. If all you want is the star, moving the whole house over seems a bit much.
+  clarify:
+    ja: 欲しいのは星の絵だけかな。それとも並べて消す動きも必要かな？
+    en: Do you want just the picture of the star, or the way the stars line up and disappear too?
+  answer:
+    ja: 絵と、個数を変えて横に並べる動きが欲しい。
+    en: I want the picture, and the script that lines them up in a row with a count I can change.
+  capability:
+    ja: 再利用したい見た目と処理を分け、取り込む範囲を決められます。
+    en: You can separate the look you want to reuse from the script, and decide how much to bring in.
+  feature-0:
+    ja: 星の列、気に入った！ スプライトごと使う？
+    en: I love this row of stars! Should I use the whole sprite?
+  feature-1:
+    ja: まず何が欲しいか決めよう。星の絵、星が並ぶ処理、列を置くというアイデアはそれぞれ別に扱えるよ。
+    en:
+      - "First, decide what you want. "
+      - span:
+          text: The picture of the star
+          style: keyword
+      - ", "
+      - span:
+          text: the script that lines the stars up
+          style: keyword
+      - " and "
+      - span:
+          text: the idea
+          style: keyword
+      - " of having a row can each be handled separately."
+    figure:
+      alt:
+        ja: 使うものを決めるの説明図
+        en: A diagram about deciding what to use
+      caption:
+        ja: 使うものを決める
+        en: Decide what to use
+  feature-2:
+    ja: 同じ絵で動きを試すならコスチュームも使う。自分の絵で動きだけ使うなら、処理とその入力を見よう。
+    en: To try the movement with the same picture, you use the costume too. To use only the movement with your own picture, look at the script and its inputs.
+  how:
+    ja: 「使うものを決める」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Decide what to use" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: Gのかたまりをクリックし、五つの星が並んで消える動きを確認しよう。
+    en: Click the G script, and check how five stars line up and disappear.
+    figure:
+      alt:
+        ja: Gのかたまりと、実行した後のステージ。五つの星が横に並ぶ。
+        en: The G script, and the stage after running it. Five stars are lined up in a row.
+      caption:
+        ja: Gのかたまりを実行した結果：星が五つ
+        en: "After running the G script: five stars"
+  practice-1:
+    ja: コスチュームの星の絵と、定義「星を並べる」の処理を別々に読むね。
+    en: I'll read the star picture in the costumes and the script under the definition "line up stars" separately.
+    figure:
+      alt:
+        ja: 定義「星を並べる」の台本。隠す、変数の初期化、x座標-160へ移動の後、個数だけ繰り返してクローンを作り、x座標を間隔ずつ変えます。定義の帽子が赤い枠で囲まれています。
+        en: 'The script under the definition "line up stars". After hiding, setting up the variables and going to x=-160, it repeats "count" times: create a clone and change x by "spacing". The define hat is outlined in red.'
+      caption:
+        ja: 星が並ぶ処理は定義「星を並べる」（赤い枠）
+        en: The script that lines the stars up is the definition "line up stars" (outlined in red)
+  practice-2:
+    ja: 自分の作品で必要なものを「星の画像、定義、呼び出し、クローンの表示と削除」と書き出そう。
+    en: 'Write down what your own project needs: "the star image, the definition, the call, and showing and deleting the clones".'
+  practice-3:
+    ja: Hも実行して三つになることを確認するね。同じ絵と定義に違う個数を渡せるので、必要な変更を小さくできる。
+    en: I'll run H too, and check that there are three. The same picture and definition can take a different count, so the change I need stays small.
+    figure:
+      alt:
+        ja: Hのかたまりの呼び出しの値3が赤い枠で囲まれている。ステージに星が三つ並ぶ。
+        en: The 3 in the call of the H script is outlined in red. Three stars are lined up on the stage.
+      caption:
+        ja: Hは同じ定義に3を渡す：星は三つ
+        en: "H passes 3 to the same definition: three stars"
+  question:
+    ja: |-
+      この場面で試すなら、どちら？
+      A：使いたい要素を一つ選ぶ
+      B：全部を取り込んでから考える
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Which would you try here?
+      A: Choose one thing you want to use
+      B: Bring in everything, and think later
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: A。再利用の目的が決まると、確認する範囲を絞れる。
+    en: A. Once you know why you're reusing something, you can narrow down what to check.
+  caution-0:
+    ja: 画面に見えている絵だけでは、処理の依存は分からない。変数・メッセージ・拡張も確認する。
+    en: You can't tell what a script depends on just from the pictures you see on the screen. Check the variables, messages and extensions too.
+  caution-1:
+    ja: 最初から元の作品全体を置き換えず、目的に必要な範囲を決めて複製で試す。
+    en: I won't replace a whole project from the start. I'll decide how much I need for my purpose, and try it in a copy.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      再利用の目的が決まると、確認する範囲を絞れる。
+    en: |-
+      I'll check for myself what I used and what happened.
+      Once I know why I'm reusing something, I can narrow down what to check.
+figures:
+  figures/source.svg:
+    - ja: 使うものを決める
+      en: Decide what to use
+    - ja: 持っていくものを選ぶ
+      en: Choose what to take with you
+    - ja: アイデア
+      en: Idea
+    - ja: 動きだけ参考にする
+      en: Use only how it moves as a guide
+    - ja: 素材
+      en: Assets
+    - ja: 絵や音の条件を確認
+      en: Check the terms for pictures and sounds
+    - ja: コード
+      en: Code
+    - ja: 処理と依存するものを見る
+      en: See the script and what it depends on
+resultLabels:
+  - ja: Gを実行した後
+    en: After running G
+  - ja: Hを実行した後
+    en: After running H

@@ -1,0 +1,362 @@
+# Remixing: Look for connections
+# Generated from the Japanese source story/lessons/remix-dependencies.k4.yml and story/locales/en/remix-dependencies.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: "Remixing: Look for connections"
+  summary: Find the variables, assets, messages and extensions that the blocks use.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: want
+        text: I copied just the definition, and the stars stayed there and never disappeared. It's as if they forgot the way home.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: clarify
+        text: So you want to see if you left behind another hat or some data the movement needs?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: answer
+        text: Yes. I want to find the scripts it needs besides the definition.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: capability
+        text: You can find the variables, assets, messages and extensions that the blocks use.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-0
+        text: I moved just the script, and now no stars appear!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text:
+          - "Look at these in turn: "
+          - span:
+              text: the block's definition, variables, messages and costumes
+              style: keyword
+          - . If you take only the script that makes the call, you may still need the rest.
+        figure:
+          asset: figure_remix_dependencies
+          alt: A diagram about looking for connections
+          caption: Look for connections
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-2
+        text: In this example, you can look for the definition of "line up stars" and the call from the G key as a pair.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-3
+        text: Following the diagram, I can see that I need not just the call, but the definition and the clone script too.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: how
+        text: I want to try "Look for connections" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First compare them inside the lesson sprite only. If you move something to another project, save the one you're copying to as well.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-0
+        point:
+          block: call
+        text: Go from the call in G to the definition, and check the count, the spacing, the variable "stars shown" and the star costume.
+        figure:
+          asset: blocks_dependencies_define
+          alt: The G script is at the top, with "line up stars 5 60" outlined in red. Below is the definition "line up stars", with the three blocks that set stars shown, last count and last spacing outlined in red.
+          caption: From the call in G to the definition (the call and three variables outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-1
+        text: I'll read the "when I start as a clone" hat too. Showing, waiting and deleting are in a separate script from the definition.
+        figure:
+          asset: blocks_dependencies_clone
+          alt: The "when I start as a clone" script. The hat, "show", "wait 1.8 seconds" and "delete this clone" are outlined in red.
+          caption: A separate script from the definition (the hat, show, wait and delete outlined in red)
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-2
+        text: Also check that the variable "is clone" is used in the condition that stops the clones from running it again themselves.
+        figure:
+          asset: blocks_dependencies_flag
+          alt: The G script is at the top, with the condition "is clone = 0" outlined in red. Below is the "when I start as a clone" script, with "set is clone to 1" outlined in red.
+          caption: '"is clone" stops it running again (the condition, and where it becomes 1, outlined in red)'
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-3
+        text: I'll list the data and scripts it needs. This example uses only standard blocks, but in other projects I'd also count special extensions and backdrops as things it depends on.
+        waitFor: advance
+    - broadcastMessageAndWait: check lesson action
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: question
+        text: |-
+          Which would you try here?
+          A: Look at how the definition and inputs connect
+          B: Move just the call you can see
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: explanation
+        text: A. Before you move something, make a list of what it needs to work.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: caution-0
+        text: Even if a variable has the same name, it can be used in different places depending on whether it's for one sprite or for all sprites.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: caution-1
+        text: In other courses that use messages, their names have an identifier added. If I remove it to join up with an existing project, I'll check that the right scripts send and receive them.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          Before I move something, I'll make a list of what it needs to work.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  blocks_dependencies_define:
+    kind: image
+    file: figures/blocks/dependencies-define.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_dependencies_clone:
+    kind: image
+    file: figures/blocks/dependencies-clone.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_dependencies_flag:
+    kind: image
+    file: figures/blocks/dependencies-flag.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_remix_dependencies:
+    kind: image
+    file: figures/dependencies.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene
