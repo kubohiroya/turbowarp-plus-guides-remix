@@ -1,0 +1,205 @@
+# 目次と用語索引の英訳。ja を原文（story の各台本、story/terms.tsv）と照合します。
+title:
+  ja: プラとモコのリミックス講座
+  en: Remixing with Pura and Moko
+summary:
+  ja: 素材とコードの出典・依存・変更点を確認し、小さく取り込んで再利用します。
+  en: Check where assets and code come from, what they depend on and what you changed, and bring them in little by little.
+units:
+  remix-source:
+    title:
+      ja: リミックス：使うものを決める
+      en: "Remixing: Decide what to use"
+    summary:
+      ja: 再利用したい見た目と処理を分け、取り込む範囲を決められます。
+      en: Separate the look you want to reuse from the script, and decide how much to bring in.
+  remix-permission:
+    title:
+      ja: リミックス：出典を確かめる
+      en: "Remixing: Check where it comes from"
+    summary:
+      ja: コードと画像それぞれの出典・利用条件・変更の記録を確認できます。
+      en: Check the source, the terms of use and the record of changes for the code and for each image.
+  remix-dependencies:
+    title:
+      ja: リミックス：つながりを探す
+      en: "Remixing: Look for connections"
+    summary:
+      ja: ブロックが参照する変数・素材・メッセージ・拡張を洗い出せます。
+      en: Find the variables, assets, messages and extensions that the blocks use.
+  remix-transfer:
+    title:
+      ja: リミックス：小さく移す
+      en: "Remixing: Move a little at a time"
+    summary:
+      ja: スプライトを小さな単位で複製・移動し、移動先で元の動きを確認できます。
+      en: Copy or move a sprite in small steps, and check that it works as before in its new place.
+  remix-adapt:
+    title:
+      ja: リミックス：一つ変えて試す
+      en: "Remixing: Change one thing and try it"
+    summary:
+      ja: 原案を残しながら入力を一つ変え、改造による違いを説明できます。
+      en: Keep the original, change one input, and explain the difference your change makes.
+  remix-credit:
+    title:
+      ja: リミックス：次の人へ渡す
+      en: "Remixing: Hand it to the next person"
+    summary:
+      ja: 出典・利用条件・変更点・再現方法をまとめ、次の人が確認できる形で渡せます。
+      en: Put together the source, terms of use, changes and how to reproduce it, so that the next person can check.
+terms:
+  reuse:
+    term:
+      ja: 再利用
+      en: reuse
+    definition:
+      ja: すでにある絵やコードなどを別の作品や場面でも使うこと。
+      en: To use something that already exists, such as a picture or code, in another project or place.
+  costume:
+    term:
+      ja: コスチューム
+      en: costume
+    definition:
+      ja: スプライトの見た目を決める絵。切り替えると同じスプライトの姿を変えられる。
+      en: A picture that decides how a sprite looks. Switching costumes changes how the same sprite appears.
+  sprite:
+    term:
+      ja: スプライト
+      en: sprite
+    definition:
+      ja: ステージ上で動かせるキャラクターや物。見た目や音、動きを決めるコードを持てる。
+      en: A character or thing you can move on the stage. It can have looks, sounds and code that decides how it moves.
+  original:
+    term:
+      ja: 原案
+      en: original
+    definition:
+      ja: 変更の出発点になる作品や作り方。ここでは星を五つ並べる例。
+      en: The project or method you start from when you make changes. Here, it is the example that lines up five stars.
+  asset:
+    term:
+      ja: 素材
+      en: asset
+    definition:
+      ja: 作品に組み込む絵や音などの部品。
+      en: A part, such as a picture or sound, that you put into a project.
+  source:
+    term:
+      ja: 出典
+      en: source
+    definition:
+      ja: 借りた絵やコードなどが、どの作品や資料から来たかを示す情報。
+      en: Information that shows which project or material something you borrowed, such as a picture or code, came from.
+  terms:
+    term:
+      ja: 利用条件
+      en: terms of use
+    definition:
+      ja: 素材や作品を使うときに守る決まり。作者名の表示や、変更して配れるかなどを確かめる。
+      en: Rules to follow when you use an asset or project. Check, for example, whether to name the author and whether you may change it and hand it out.
+  adapt:
+    term:
+      ja: 改変
+      en: adapt
+    definition:
+      ja: 元の作品や素材の一部を変えること。例えば絵の色を変えたり、コードを書き換えたりすること。
+      en: To change part of an original project or asset, for example by changing the colors of a picture or rewriting code.
+  redistribute:
+    term:
+      ja: 再配布
+      en: redistribute
+    definition:
+      ja: 受け取った作品や素材を、さらにほかの人へ渡すこと。
+      en: To pass on a project or asset you received to other people.
+  license:
+    term:
+      ja: ライセンス
+      en: license
+    definition:
+      ja: 作者などが、何をどんな条件で使ってよいかを示した許可。
+      en: Permission from the author or owner that says what you may use, and under what conditions.
+  notice:
+    term:
+      ja: NOTICE
+      en: NOTICE
+    definition:
+      ja: 作品に関する大切な表示やお知らせをまとめたファイル。この教材では素材の出典も確認できる。
+      en: A file that gathers important notes about a project. In this material, you can also check the sources of the assets there.
+  credit:
+    term:
+      ja: クレジット
+      en: credit
+    definition:
+      ja: 作品作りに関わった人や、使った素材の作者・出典などを示す表示。
+      en: A note that names the people who worked on a project, or the authors and sources of the assets used.
+  definition:
+    term:
+      ja: 定義
+      en: definition
+    definition:
+      ja: 自分で作ったブロックが呼び出されたときに、何をするかを書いた部分。
+      en: The part that says what a block you made does when it is called.
+  call:
+    term:
+      ja: 呼び出し
+      en: call
+    definition:
+      ja: あらかじめ定義した処理を、使いたい場所から実行すること。
+      en: To run something defined beforehand from the place where you want to use it.
+  variable:
+    term:
+      ja: 変数
+      en: variable
+    definition:
+      ja: 数や文字などの値に名前を付けて覚えておき、後から読み出したり変えたりできる仕組み。
+      en: A way to give a name to a value, such as a number or text, so that you can remember it, read it later and change it.
+  message:
+    term:
+      ja: メッセージ
+      en: message
+    definition:
+      ja: ほかの処理を始めるために送る、名前の付いた合図。
+      en: A signal with a name that you send to start other scripts.
+  clone:
+    term:
+      ja: クローン
+      en: clone
+    definition:
+      ja: 作品の実行中に作るスプライトの分身。元と同じコードを使いながら別々に動ける。
+      en: A copy of a sprite made while the project is running. It uses the same code as the original, but can move separately.
+  dependency:
+    term:
+      ja: 依存
+      en: dependency
+    definition:
+      ja: ある処理が動くために、別のコードや素材、拡張などが必要な関係。
+      en: When a script needs other code, assets, extensions or the like in order to work.
+  extension:
+    term:
+      ja: 拡張
+      en: extension
+    definition:
+      ja: エディターに新しいブロックや機能を加える仕組み。
+      en: A way to add new blocks and features to the editor.
+  duplicate:
+    term:
+      ja: 複製
+      en: duplicate
+    definition:
+      ja: 元を残して、同じ内容のものをもう一つ作ること。ここではコピーに別名を付けて試す。
+      en: To make another one with the same contents and keep the original. Here we give the copy another name and try things out in it.
+  modify:
+    term:
+      ja: 改造
+      en: modify
+    definition:
+      ja: 元の作品に手を加え、動きや見た目などを自分の目的に合わせて変えること。
+      en: To work on an original project and change how it moves or looks to suit your own purpose.
+  reproduce:
+    term:
+      ja: 再現方法
+      en: steps to reproduce
+    definition:
+      ja: ほかの人も同じ結果を確かめられるよう、使う作品や環境、操作の順番を示したもの。
+      en: The project, the environment and the order of steps to use, so that other people can check for the same result.

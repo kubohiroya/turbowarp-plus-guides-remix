@@ -1,0 +1,366 @@
+# Remixing: Change one thing and try it
+# Generated from the Japanese source story/lessons/remix-adapt.k4.yml and story/locales/en/remix-adapt.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: "Remixing: Change one thing and try it"
+  summary: Keep the original, change one input, and explain the difference your change makes.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: want
+        text: "I changed the number of stars, the spacing and the color, and now I can't tell what I learned from the original. It's like a curry with everything in it: you can't tell what it tastes of."
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: clarify
+        text: So first you want to change just the count, and check that you can use the same definition?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: answer
+        text: Yes. I want to compare the five from G with the three from H.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: capability
+        text: You can keep the original, change one input, and explain the difference your change makes.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-0
+        text: In my project, three stars would be fine.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text:
+          - "If the definition can be shared, first "
+          - span:
+              text: change only the inputs of the call
+              style: keyword
+          - . Change the number of stars from 5 to 3, and the script that lines them up works as it is.
+        figure:
+          asset: figure_remix_adapt
+          alt: A diagram about changing one thing and trying it
+          caption: Change one thing and try it
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-2
+        text: Take the copy you compared using the same inputs, and change just the count. You get three stars, and the spacing stays the same.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: how
+        text: I want to try "Change one thing and try it" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First compare them inside the lesson sprite only. If you move something to another project, save the one you're copying to as well.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-0
+        point:
+          block: key
+        text: Show five stars with the G script, and check that last count is 5 and last spacing is 60.
+        figure:
+          asset: result_adapt_practice_0
+          alt: The call in G is outlined in red. Five stars are lined up on the stage, last count is 5 and last spacing is 60.
+          caption: "G, the original: count 5, spacing 60"
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-1
+        point:
+          block: hkey
+        text: I'll run the H script once the stars are gone. Last count becomes 3, and last spacing is 60.
+        figure:
+          asset: result_adapt_practice_1
+          alt: The call in H is outlined in red. Three stars are lined up on the stage, last count is 3 and last spacing is 60.
+          caption: "H, the changed idea: count 3, spacing 60"
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-2
+        point:
+          block: def
+        text: Check that G and H call the same definition, and that only the first input is different.
+        figure:
+          asset: blocks_adapt_compare
+          alt: 'From the top: the G script, the H script and the hat of the definition "line up stars". "line up stars 5 60", "line up stars 3 60" and the define hat are outlined in red.'
+          caption: They call the same definition, and only the first number is different (the two calls and the definition outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-3
+        point:
+          block: hcall
+          input: count
+        text: If I change my idea further, I'll change only H, and keep G as the one to compare with. I'll note the reason for the change and the result.
+        figure:
+          asset: result_adapt_practice_3
+          alt: The call in G still has 5. The first value in the call in H is now 2, outlined in red. G gives five stars, and H gives two.
+          caption: "After changing only H to 2: G still has 5, so you can compare"
+        waitFor: advance
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: question
+        text: |-
+          Which would you try here?
+          A: Choose one input you want to change
+          B: Rebuild the script that lines them up as well
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: explanation
+        text: A. If you keep inputs and the script apart, it's easier to fit it to your own needs.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: caution-0
+        text: Even if you change only an input, other conditions change, such as reaching the edge of the screen or the largest number that fits. Run it again instead of relying on what you checked before.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: caution-1
+        text: I'll note the source of the original separately from the parts I added or changed.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          If I keep inputs and the script apart, it's easier to fit it to my own needs.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  result_adapt_practice_3:
+    kind: image
+    file: figures/results/adapt-practice-3.svg
+    delivery: embedded
+  result_adapt_practice_1:
+    kind: image
+    file: figures/results/adapt-practice-1.svg
+    delivery: embedded
+  result_adapt_practice_0:
+    kind: image
+    file: figures/results/adapt-practice-0.svg
+    delivery: embedded
+  blocks_adapt_compare:
+    kind: image
+    file: figures/blocks/adapt-compare.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_remix_adapt:
+    kind: image
+    file: figures/adapt.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

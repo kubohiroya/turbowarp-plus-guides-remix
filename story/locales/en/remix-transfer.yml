@@ -1,0 +1,122 @@
+# remix-transfer の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: リミックス：小さく移す
+    en: "Remixing: Move a little at a time"
+  - ja: 講座：小さく移す
+    en: "Lesson: Move a little at a time"
+  - ja: スプライトを小さな単位で複製・移動し、移動先で元の動きを確認できます。
+    en: Copy or move a sprite in small steps, and check that it works as before in its new place.
+lines:
+  want:
+    ja: 別の作品へ持っていくとき、何が変わったのか追えなくなった。引っ越しで箱に何を入れたか分からなくなるのと同じだね。
+    en: When I took it to another project, I lost track of what had changed. It's like moving house and forgetting what you put in which box.
+  clarify:
+    ja: まず動きを変えずにコピーできたことを確認してから、改造したいのかな？
+    en: So you want to check that it was copied without changing how it works, before you start changing it?
+  answer:
+    ja: そう。元の五つの星が同じように動くか見たい。
+    en: Yes. I want to see if the original five stars work the same way.
+  capability:
+    ja: スプライトを小さな単位で複製・移動し、移動先で元の動きを確認できます。
+    en: You can copy or move a sprite in small steps, and check that it works as before in its new place.
+  feature-0:
+    ja: コピーできたら、数字も色も全部変えよう！
+    en: Once it's copied, let's change all the numbers and colors!
+  feature-1:
+    ja: まず元と同じ条件で動かそう。移した直後に違いがあればコピー時の不足を調べられる。元と同じなら変更に進める。
+    en:
+      - "First, "
+      - span:
+          text: run it under the same conditions as the original
+          style: keyword
+      - . If something is different right after the move, you can look for what was missed in the copy. If it's the same, go on to your changes.
+    figure:
+      alt:
+        ja: 小さく移すの説明図
+        en: A diagram about moving a little at a time
+      caption:
+        ja: 小さく移す
+        en: Move a little at a time
+  feature-2:
+    ja: 講座用スプライトを複製して別名を付け、コピーのGのかたまりをクリックして元の動きと比べよう。
+    en: Duplicate the lesson sprite and give it another name, then click the G script in the copy and compare it with the original.
+  how:
+    ja: 「小さく移す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Move a little at a time" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: 講座用スプライトを複製するか、スプライトとして書き出して練習用の別作品へ読み込もう。元の作品とコピー先を先に保存する。
+    en: Duplicate the lesson sprite, or export it as a sprite and load it into another practice project. Save the original project and the one you're copying to first.
+  practice-1:
+    ja: コピーしたスプライトに、どの版から来たか分かる名前を付けるね。Gのかたまりをコード画面から実行する。
+    en: I'll give the copied sprite a name that shows which version it came from. Then I'll run the G script from the code area.
+    figure:
+      alt:
+        ja: Gのかたまりの帽子が赤い枠で囲まれている。実行した直後は星が五つ並び、1.8秒を過ぎると星は一つもない。
+        en: The hat of the G script is outlined in red. Right after running it, five stars are lined up. After 1.8 seconds, there are no stars.
+      caption:
+        ja: コピー先でGを実行した結果：五つ並び、約1.8秒で消える
+        en: "After running G in the copy: five line up, and disappear after about 1.8 seconds"
+  practice-2:
+    ja: 星5個・間隔60・約1.8秒で消える動きと、変数の所属を確認しよう。必要な定義やクローンの帽子が残っているかも読む。
+    en: Check that there are 5 stars with a spacing of 60 that disappear after about 1.8 seconds, and check where the variables belong. Read whether the definition and the clone hat it needs are still there.
+    figure:
+      alt:
+        ja: 上からGの台本、定義「星を並べる」、「クローンされたとき」の台本。「星を並べる 5 60」、定義の帽子、クローンの帽子、「1.8秒待つ」が赤い枠で囲まれています。
+        en: 'From the top: the G script, the definition "line up stars" and the "when I start as a clone" script. "line up stars 5 60", the define hat, the clone hat and "wait 1.8 seconds" are outlined in red.'
+      caption:
+        ja: コピー先に残っているか読む（赤い枠：5・60の呼び出し・定義・クローンの帽子・1.8秒）
+        en: Read whether it's all there in the copy (the call with 5 and 60, the definition, the clone hat and 1.8 seconds outlined in red)
+  practice-3:
+    ja: コピー先の他のスプライトを勝手に動かしていないか確認するね。動きが一致してから、次の改造を始める。
+    en: I'll check that I haven't set off any other sprites in the project I copied to. Once it works the same, I'll start the next change.
+  question:
+    ja: |-
+      この場面で試すなら、どちら？
+      A：コピーと仕様変更を同時にする
+      B：移した時点の動きを確かめる
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Which would you try here?
+      A: Copy it and change how it works at the same time
+      B: Check how it works right after the move
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: B。まず動く状態をそろえると、その後の変更の影響を調べやすい。
+    en: B. If you get it working the same first, it's easier to look into the effects of later changes.
+  caution-0:
+    ja: Gをキーで押すとコピー元とコピー先が両方反応する場合がある。比較中は対象のかたまりをクリックする。
+    en: If you press G on the keyboard, the original and the copy may both react. While you compare, click the script you want to run.
+  caution-1:
+    ja: 同名の変数・メッセージ・コスチュームがある場合は、意図したものを参照しているか確認する。
+    en: If there are variables, messages or costumes with the same name, I'll check that it uses the ones I meant.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      まず動く状態をそろえると、その後の変更の影響を調べやすい。
+    en: |-
+      I'll check for myself what I used and what happened.
+      If I get it working the same first, it's easier to look into the effects of later changes.
+figures:
+  figures/transfer.svg:
+    - ja: 小さく移す
+      en: Move a little at a time
+    - ja: 移した後の確認
+      en: What to check after moving
+    - ja: 元の作品
+      en: Original project
+    - ja: スクリプトを選ぶ
+      en: Choose the scripts
+    - ja: 移し先
+      en: New place
+    - ja: 対象と依存を確認
+      en: Check the target and what it needs
+    - ja: 動作確認
+      en: Test
+    - ja: G と H で個数・間隔を比較
+      en: Compare count and spacing with G and H
+resultLabels:
+  - ja: Gを実行した後
+    en: After running G
+  - ja: 1.8秒を過ぎた後
+    en: After 1.8 seconds

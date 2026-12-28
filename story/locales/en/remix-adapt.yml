@@ -1,0 +1,136 @@
+# remix-adapt の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: リミックス：一つ変えて試す
+    en: "Remixing: Change one thing and try it"
+  - ja: 講座：一つ変えて試す
+    en: "Lesson: Change one thing and try it"
+  - ja: 原案を残しながら入力を一つ変え、改造による違いを説明できます。
+    en: Keep the original, change one input, and explain the difference your change makes.
+lines:
+  want:
+    ja: 星の数も間隔も色も変えたら、原案から何を学んだか分からなくなった。カレーに具を全部入れたら、何の味か分からなくなったみたい。
+    en: "I changed the number of stars, the spacing and the color, and now I can't tell what I learned from the original. It's like a curry with everything in it: you can't tell what it tastes of."
+  clarify:
+    ja: 最初は個数だけ変えて、同じ定義を使えるか確かめたいのかな？
+    en: So first you want to change just the count, and check that you can use the same definition?
+  answer:
+    ja: そう。Gの五つとHの三つを比べたい。
+    en: Yes. I want to compare the five from G with the three from H.
+  capability:
+    ja: 原案を残しながら入力を一つ変え、改造による違いを説明できます。
+    en: You can keep the original, change one input, and explain the difference your change makes.
+  feature-0:
+    ja: 自分の作品では、星は三つでいいな。
+    en: In my project, three stars would be fine.
+  feature-1:
+    ja: 定義を共用できる形なら、まず呼び出しの入力だけ変えよう。星の個数を 5 から 3 にすれば、並べ方の処理はそのまま使える。
+    en:
+      - "If the definition can be shared, first "
+      - span:
+          text: change only the inputs of the call
+          style: keyword
+      - . Change the number of stars from 5 to 3, and the script that lines them up works as it is.
+    figure:
+      alt:
+        ja: 一つ変えて試すの説明図
+        en: A diagram about changing one thing and trying it
+      caption:
+        ja: 一つ変えて試す
+        en: Change one thing and try it
+  feature-2:
+    ja: 同じ入力で比べたコピーを使って、個数だけ変える。結果は星が三つになり、間隔は引き継がれる。
+    en: Take the copy you compared using the same inputs, and change just the count. You get three stars, and the spacing stays the same.
+  how:
+    ja: 「一つ変えて試す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Change one thing and try it" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: Gのかたまりで五つの星を表示し、最後の個数5・間隔60を確認しよう。
+    en: Show five stars with the G script, and check that last count is 5 and last spacing is 60.
+    figure:
+      alt:
+        ja: Gの呼び出しが赤い枠で囲まれている。ステージに星が五つ並び、最後の個数は5、最後の間隔は60。
+        en: The call in G is outlined in red. Five stars are lined up on the stage, last count is 5 and last spacing is 60.
+      caption:
+        ja: 原案のG：個数5・間隔60
+        en: "G, the original: count 5, spacing 60"
+  practice-1:
+    ja: 星が消えてからHのかたまりを実行するね。最後の個数3・間隔60になる。
+    en: I'll run the H script once the stars are gone. Last count becomes 3, and last spacing is 60.
+    figure:
+      alt:
+        ja: Hの呼び出しが赤い枠で囲まれている。ステージに星が三つ並び、最後の個数は3、最後の間隔は60。
+        en: The call in H is outlined in red. Three stars are lined up on the stage, last count is 3 and last spacing is 60.
+      caption:
+        ja: 変更案のH：個数3・間隔60
+        en: "H, the changed idea: count 3, spacing 60"
+  practice-2:
+    ja: GとHが同じ定義を呼び、最初の引数だけが違うことを確かめよう。
+    en: Check that G and H call the same definition, and that only the first input is different.
+    figure:
+      alt:
+        ja: 上からGの台本、Hの台本、定義「星を並べる」の帽子。「星を並べる 5 60」「星を並べる 3 60」と定義の帽子が赤い枠で囲まれています。
+        en: 'From the top: the G script, the H script and the hat of the definition "line up stars". "line up stars 5 60", "line up stars 3 60" and the define hat are outlined in red.'
+      caption:
+        ja: 同じ定義を呼び、違うのは最初の数だけ（赤い枠：二つの呼び出しと定義）
+        en: They call the same definition, and only the first number is different (the two calls and the definition outlined in red)
+  practice-3:
+    ja: 改造案をさらに変える場合はH側だけを変更し、Gを比較の基準として残すね。変更の理由と結果を書き添える。
+    en: If I change my idea further, I'll change only H, and keep G as the one to compare with. I'll note the reason for the change and the result.
+    figure:
+      alt:
+        ja: Gの呼び出しは5のまま。Hの呼び出しの一つ目の値が2に変わり、赤い枠で囲まれている。Gでは星が五つ、Hでは二つ並ぶ。
+        en: The call in G still has 5. The first value in the call in H is now 2, outlined in red. G gives five stars, and H gives two.
+      caption:
+        ja: H側だけを2に変えた後：Gは5のまま比べられる
+        en: "After changing only H to 2: G still has 5, so you can compare"
+  question:
+    ja: |-
+      この場面で試すなら、どちら？
+      A：変えたい入力を一つ選ぶ
+      B：並べる処理も同時に作り直す
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Which would you try here?
+      A: Choose one input you want to change
+      B: Rebuild the script that lines them up as well
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: A。入力と処理を分けておくと、自分の用途に合わせやすい。
+    en: A. If you keep inputs and the script apart, it's easier to fit it to your own needs.
+  caution-0:
+    ja: 入力を変更しただけでも、画面の端や最大数など条件が変わる。元の確認結果をそのまま使わず再実行する。
+    en: Even if you change only an input, other conditions change, such as reaching the edge of the screen or the largest number that fits. Run it again instead of relying on what you checked before.
+  caution-1:
+    ja: 原案の出典と、自分が追加・変更した部分を区別して記す。
+    en: I'll note the source of the original separately from the parts I added or changed.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      入力と処理を分けておくと、自分の用途に合わせやすい。
+    en: |-
+      I'll check for myself what I used and what happened.
+      If I keep inputs and the script apart, it's easier to fit it to my own needs.
+figures:
+  figures/adapt.svg:
+    - ja: 一つ変えて試す
+      en: Change one thing and try it
+    - ja: 最初に一つだけ変える
+      en: Change just one thing first
+    - ja: 元の呼び出し
+      en: Original call
+    - ja: 個数 5・間隔 60
+      en: Count 5, spacing 60
+    - ja: 自分の版
+      en: Your version
+    - ja: 個数 3・間隔 60
+      en: Count 3, spacing 60
+    - ja: 動かして確認
+      en: Run and check
+    - ja: G で 5 個、H で 3 個か確認
+      en: See if G gives 5 and H gives 3
+resultLabels:
+  - ja: Gを実行した後
+    en: After running G
+  - ja: Hを実行した後
+    en: After running H

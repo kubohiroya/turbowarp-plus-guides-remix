@@ -1,0 +1,107 @@
+# remix-permission の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: リミックス：出典を確かめる
+    en: "Remixing: Check where it comes from"
+  - ja: 講座：出典を確かめる
+    en: "Lesson: Check where it comes from"
+  - ja: コードと画像それぞれの出典・利用条件・変更の記録を確認できます。
+    en: Check the source, the terms of use and the record of changes for the code and for each image.
+lines:
+  want:
+    ja: 公開されている素材なら、自由に名前を変えて配ってもよいのかな。おばあちゃんのレシピを勝手に『モコ特製』って呼んだら怒られるよね。
+    en: If something is public, can I rename it and hand it out as I like? If I called Grandma's recipe "Moko's Special" without asking, she'd be cross.
+  clarify:
+    ja: 見られることと、再配布や変更の条件が分かることを区別したいのかな？
+    en: So you want to tell being able to see something from knowing the terms for changing and redistributing it?
+  answer:
+    ja: そう。星の画像とコードの情報を、別々に確認したい。
+    en: Yes. I want to check the star image and the code separately.
+  capability:
+    ja: コードと画像それぞれの出典・利用条件・変更の記録を確認できます。
+    en: You can check the source, the terms of use and the record of changes for the code and for each image.
+  feature-0:
+    ja: 借りた絵に作者名を書けば、もう配っていい？
+    en: If I put the artist's name on a picture I borrowed, can I hand it out now?
+  feature-1:
+    ja: まず元の作品と素材の利用条件を確かめよう。作者の表示と、改変・再配布が許される条件はそれぞれ確認するよ。
+    en:
+      - "First check the terms of use of the original project and its assets. "
+      - span:
+          text: Naming the author
+          style: keyword
+      - " and the terms that allow you to "
+      - span:
+          text: change or redistribute
+          style: keyword
+      - " it are separate things to check."
+    figure:
+      alt:
+        ja: 出典を確かめるの説明図
+        en: A diagram about checking where something comes from
+      caption:
+        ja: 出典を確かめる
+        en: Check where it comes from
+  feature-2:
+    ja: この講座の練習用の星は制作した素材。別の作品から音を持ってきたら、その音の条件も確かめる。
+    en: The practice star in this course was made for it. If you bring in a sound from another project, check the terms for that sound too.
+  how:
+    ja: 「出典を確かめる」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Check where it comes from" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: 教材のREADME・NOTICE・ライセンスを開き、コードと画像の出典がどこに書かれているか確認しよう。
+    en: Open the README, NOTICE and license of this material, and find where the sources of the code and images are written.
+  practice-1:
+    ja: この教材の星は、ビルドスクリプト内のSVGから生成しているね。プラとモコの画像など他の素材と同じ扱いだと決めず、それぞれの記載を読む。
+    en: The star in this material is generated from an SVG inside the build script. I won't assume that other assets, such as the pictures of Pura and Moko, are treated the same way. I'll read the note for each.
+  practice-2:
+    ja: 持ち込む素材について、作者、入手元、ライセンス、必要な表示、変更した箇所をメモしよう。
+    en: For each asset you bring in, note the author, where you got it, the license, the credits you must show, and what you changed.
+  practice-3:
+    ja: 条件が見つからない場合は、公開されているだけで許可されたと考えず、別の素材を選ぶか提供元へ確認するね。
+    en: If I can't find the terms, I won't assume it's allowed just because it's public. I'll choose another asset, or ask whoever provides it.
+  question:
+    ja: |-
+      この場面で試すなら、どちら？
+      A：作品の作者名だけ書く
+      B：素材ごとに利用条件を読む
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Which would you try here?
+      A: Write only the name of the project's author
+      B: Read the terms of use for each asset
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: B。作品に含まれる素材の条件も確認し、必要な表示を残そう。
+    en: B. Check the terms for the assets inside the project too, and keep the credits it needs.
+  caution-0:
+    ja: この教材の条件を、他の作品から持ってきた音や画像へ流用しない。素材ごとの出典を確認する。
+    en: Don't apply the terms of this material to sounds or images from other projects. Check the source of each asset.
+  caution-1:
+    ja: クレジットを書くだけで、すべての利用条件を満たせるとは限らない。配布形式や変更の条件も読む。
+    en: Writing a credit doesn't always meet all the terms of use. I'll also read the conditions about how to distribute and change it.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      作品に含まれる素材の条件も確認し、必要な表示を残そう。
+    en: |-
+      I'll check for myself what I used and what happened.
+      I'll check the terms for the assets inside the project too, and keep the credits it needs.
+figures:
+  figures/permission.svg:
+    - ja: 出典を確かめる
+      en: Check where it comes from
+    - ja: 出典の調べ方
+      en: How to look up the source
+    - ja: 作者と作品
+      en: Author and project
+    - ja: 作品ページを記録
+      en: Note the project's page
+    - ja: 利用条件
+      en: Terms of use
+    - ja: コード・絵・音を確認
+      en: Check the code, pictures and sounds
+    - ja: 自分の説明
+      en: Your own notes
+    - ja: 出典と変更箇所を書く
+      en: Write the source and what you changed

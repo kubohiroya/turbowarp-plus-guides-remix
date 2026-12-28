@@ -1,0 +1,122 @@
+# remix-credit の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: リミックス：次の人へ渡す
+    en: "Remixing: Hand it to the next person"
+  - ja: 講座：次の人へ渡す
+    en: "Lesson: Hand it to the next person"
+  - ja: 出典・利用条件・変更点・再現方法をまとめ、次の人が確認できる形で渡せます。
+    en: Put together the source, terms of use, changes and how to reproduce it, so that the next person can check.
+lines:
+  want:
+    ja: 改造した作品を渡すとき、元の作者と自分の変更が分かるようにしたい。バトンには名札をつけて渡したいな。
+    en: When I hand over a project I've changed, I want people to know who made the original and what I changed. I'd like to pass the baton with a name tag on it.
+  clarify:
+    ja: クレジットに加え、何をどう試せば差が分かるかも残したいのかな？
+    en: So besides the credits, you want to note what to try, and how, to see the difference?
+  answer:
+    ja: うん。GとHの比較手順まで書きたい。
+    en: Yes. I want to write how to compare G and H, too.
+  capability:
+    ja: 出典・利用条件・変更点・再現方法をまとめ、次の人が確認できる形で渡せます。
+    en: You can put together the source, terms of use, changes and how to reproduce it, so that the next person can check.
+  feature-0:
+    ja: 「星がきれいです」って書けば分かる？
+    en: If I write "The stars are pretty", will people understand?
+  feature-1:
+    ja: 何を借り、何を変え、どう試すかを書こう。元を探したい人も、遊びたい人も、別の場所から来られる説明にする。
+    en:
+      - "Write "
+      - span:
+          text: what you borrowed, what you changed and how to try it
+          style: keyword
+      - . Make it clear both to people looking for the original and to people who just want to play.
+    figure:
+      alt:
+        ja: 次の人へ渡すの説明図
+        en: A diagram about handing your work to the next person
+      caption:
+        ja: 次の人へ渡す
+        en: Hand it to the next person
+  feature-2:
+    ja: 「練習用の星を複製。H で三つ、G で原案の五つ。出典は同梱の NOTICE」と書けば再現できる。
+    en: If you write "Copied the practice stars. H shows three, G shows the original five. See the enclosed NOTICE for the source", others can reproduce it.
+  how:
+    ja: 「次の人へ渡す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Hand it to the next person" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: 出典とライセンス、同梱するNOTICEなどを整理し、配布物から読める場所へ置こう。
+    en: Sort out the source, the license and the NOTICE and other files to enclose, and put them where people can read them from what you distribute.
+  practice-1:
+    ja: 「元の5個をG、変更した3個をHで表示。間隔60と消える時間は同じ」と変更点を書くね。
+    en: "I'll write the changes: \"G shows the original 5, and H shows the 3 I changed it to. The spacing of 60 and the time before they disappear are the same.\""
+    figure:
+      alt:
+        ja: 上はGの台本で「星を並べる 5 60」、下はHの台本で「星を並べる 3 60」が赤い枠で囲まれています。間隔60は同じです。
+        en: The G script is at the top with "line up stars 5 60", and the H script is below with "line up stars 3 60", both outlined in red. The spacing of 60 is the same.
+      caption:
+        ja: 変更点として書く違い（赤い枠：5個のGと3個のH）
+        en: The difference to write down (G with 5 and H with 3 outlined in red)
+  practice-2:
+    ja: 新しく開いたコピーでGとHを順番に実行し、記載した結果を再確認しよう。
+    en: In a freshly opened copy, run G and H in turn, and check the results you wrote once more.
+    figure:
+      alt:
+        ja: Gを実行した後は星が五つ、Hを実行した後は星が三つ。間隔はどちらも60。
+        en: After running G there are five stars, and after running H there are three. The spacing is 60 for both.
+      caption:
+        ja: 新しく開いたコピーで確かめる結果：Gは五つ、Hは三つ
+        en: "What to check in a freshly opened copy: G gives five, H gives three"
+  practice-3:
+    ja: 受け手へ必要なEditorや拡張、最初の操作、未確認の環境を案内するね。画像とコードの出典を一括で省略しない。
+    en: I'll tell people which editor and extensions they need, what to do first, and which environments I haven't checked. I won't leave out the separate sources of the images and the code.
+  question:
+    ja: |-
+      この場面で試すなら、どちら？
+      A：見た目の感想だけを書く
+      B：出典・変更点・操作を書く
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Which would you try here?
+      A: Write only what you think of how it looks
+      B: Write the source, the changes and the steps
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: B。次の人が元を確認して、自分でも改変できる形で渡そう。
+    en: B. Hand it over so that the next person can check the original and change it themselves.
+  caution-0:
+    ja: 確認していない元作者の意図や承認を、事実として書かない。出典の記載と推薦・承認は別。
+    en: Don't write what the original author intended or approved as a fact if you haven't checked. Naming a source isn't the same as having a recommendation or approval.
+  caution-1:
+    ja: コピー先で編集を続けた場合は、改造内容と動作確認の記録も更新する。
+    en: If I keep editing the copy, I'll also update the notes on what I changed and what I tested.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      次の人が元を確認して、自分でも改変できる形で渡そう。
+    en: |-
+      I'll check for myself what I used and what happened.
+      I'll hand it over so that the next person can check the original and change it themselves.
+figures:
+  figures/credit.svg:
+    - ja: 次の人へ渡す
+      en: Hand it to the next person
+    - ja: 次の人がたどれる記録
+      en: A record others can follow
+    - ja: 元の作品
+      en: Original project
+    - ja: 作者・題名・リンク
+      en: Author, title and link
+    - ja: 受け継いだもの
+      en: What you kept
+    - ja: 星を並べる処理
+      en: The script that lines up stars
+    - ja: 自分の変更
+      en: Your changes
+    - ja: H キーで 3 個を出すと記録
+      en: Note that the H key gives 3
+resultLabels:
+  - ja: Gを実行した後
+    en: After running G
+  - ja: 星が消えてからHを実行した後
+    en: H, after the stars are gone
