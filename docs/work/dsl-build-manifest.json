@@ -2,17 +2,17 @@
   "version": 1,
   "course": "remix",
   "app": {
-    "version": "4.0.138",
-    "baseSha256": "157e8c17c685a83bcb3416f335863f3403798d1fbec85538a2b85853f86a8bd0",
-    "runtimeSha256": "61addcfea22b96ecff2b40202ed679f014a422161335705afae6c6dbfb5377a8",
-    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.138/dist/builder/generated/dsl4-playback-runtime-extension.js",
+    "version": "4.0.139",
+    "baseSha256": "741dc32828892dcb468c03ba2f79fa1fd82edc233307660e05719a4a2b8b538a",
+    "runtimeSha256": "a9d9a3165428439bf9b6ea85ef9ab901fe87a1903ca4d0c318f4d24bc91dc014",
+    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.139/dist/builder/generated/dsl4-playback-runtime-extension.js",
     "requiredCapability": "direct-story-start-v1"
   },
   "artifacts": [
     {
       "filename": "remix-source-4.0.sb3",
-      "bytes": 96396,
-      "sha256": "62e9fd2fb2131bea9abb729dffe288eab63184f484842c2e4388ca259c1bbb15",
+      "bytes": 96395,
+      "sha256": "e7f713931c427cc6071b06ef1a974dea12c057eb48b8d2fe353846d650c3184c",
       "source": "story/lessons/remix-source.k4.yml",
       "sourceSha256": "606fd4282b418a147bceed6978e62d60ae748ec85c1a9028f0a3d71d340d7ba1",
       "sections": 4,
@@ -29,7 +29,7 @@
     {
       "filename": "remix-permission-4.0.sb3",
       "bytes": 87253,
-      "sha256": "1fa6c03fe2e76f5c6efa1ca1707a283bbbb6bad68ba2e2adebcbfb5c0aeb5455",
+      "sha256": "6b00caf0b5265a55f0cf894806850196cc9c41a85f312cfd1980fa1bd0f6cecf",
       "source": "story/lessons/remix-permission.k4.yml",
       "sourceSha256": "05e9b244e22bade5052209e62de9aa20d16d5cb3bd9894f58b64c8d7b0f620e0",
       "sections": 4,
@@ -45,8 +45,8 @@
     },
     {
       "filename": "remix-dependencies-4.0.sb3",
-      "bytes": 97061,
-      "sha256": "4e88d797a08989316634f7b12e491abc1dce2e5dc9a63b8ce084de7838853fbd",
+      "bytes": 97060,
+      "sha256": "5c27658441c7ad63bca33090d9a73cd5fa5d12558aab84b17a0b151f5defae0b",
       "source": "story/lessons/remix-dependencies.k4.yml",
       "sourceSha256": "c8be528859aee25bd79ef3a780d576d743885dce33a3d63bb9f77fc58a3b83b3",
       "sections": 4,
@@ -63,7 +63,7 @@
     {
       "filename": "remix-transfer-4.0.sb3",
       "bytes": 96786,
-      "sha256": "93dd7e83e85fabee5ac47517675ef93f7e0ebe7e3b492d27d5be6aeda051f2a9",
+      "sha256": "32bf2ef02e0e83916d4375fa4e8d43f79f1e002ceddcd47907841deb6d9a3188",
       "source": "story/lessons/remix-transfer.k4.yml",
       "sourceSha256": "566df4735cb60be3ab35bc9a1a15e059ae0d724ac4c22a67f5fedf7b99260e54",
       "sections": 4,
@@ -80,7 +80,7 @@
     {
       "filename": "remix-adapt-4.0.sb3",
       "bytes": 96821,
-      "sha256": "96934a27d046a590cda27f5e2d439acfc47f7f4624f59091641e1d8a3d421819",
+      "sha256": "4d4bc1917e31690025f06c94820bba3b1f328a5fb8ec1f4cff96c9ad7047e666",
       "source": "story/lessons/remix-adapt.k4.yml",
       "sourceSha256": "de3721814043c495762467704b8d1ac6190915775b5bd33e91a257296c8c937c",
       "sections": 4,
@@ -96,8 +96,8 @@
     },
     {
       "filename": "remix-credit-4.0.sb3",
-      "bytes": 92288,
-      "sha256": "aaae57adb184cdb3ec77bbd28624c7ec0e7aeee2bf52a846e59a9de105fac882",
+      "bytes": 92289,
+      "sha256": "174891138f1eb0291a6defd0a33c11ee597b83db6b294ca5ea19bf1de0dc533c",
       "source": "story/lessons/remix-credit.k4.yml",
       "sourceSha256": "5ef91439079c7f195a2ba2c134013538a354e7aa398e57e1d1fe82aa008b71f5",
       "sections": 4,
@@ -114,7 +114,7 @@
     {
       "filename": "remix-4.0.sb3",
       "bytes": 154238,
-      "sha256": "68d5735c9c1c68909f41d0493b4b2224847510e20f88d759bba33cc28605efc6",
+      "sha256": "321c1b3dfd0d77d49afeebd041d76cb44d1f8f9623b176f4a11cef8cf716b17c",
       "source": "story/remix.k4.yml",
       "sourceSha256": "f848d4f06235148a13a1c0212acb61d426e4c8fb929a22e865315140d0940f37",
       "sections": 24,
