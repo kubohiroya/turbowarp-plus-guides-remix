@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MPL-2.0
-// 「操作した後」の図の定義。描くのは scripts/render-result-figures.mjs。
+// 「操作した後」の図の定義。描くのは `npm run figures:results`（共通テンプレート）。
 const run=(key,label)=>[['key',key],['wait',900],['snap',label]],show=['最後の個数','最後の間隔'];
 export const results={
  'remix-source':{'practice-0':{expect:{'最後の個数':5},count:5,caption:'Gのかたまりを実行した結果：星が五つ',alt:'Gのかたまりと、実行した後のステージ。五つの星が横に並ぶ。',show,stage:true,
