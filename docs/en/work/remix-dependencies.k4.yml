@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: I copied just the definition, and the stars stayed there and never disappeared. It's as if they forgot the way home.
+        text: I copied just the definition, and the stars stayed there and never disappeared. Why? Did they forget the way home?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So you want to see if you left behind another hat or some data the movement needs?
+        text: Poor lost stars. So you want to see if you left behind another hat or some data the movement needs?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want to find the scripts it needs besides the definition.
+        text: Yeah. I want to find what it needs besides the definition.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,20 +110,20 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can find the variables, assets, messages and extensions that the blocks use.
+        text: Let us look together. Here you will learn to find the variables, assets, messages and extensions that the blocks use.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: I moved just the script, and now no stars appear!
+        text: I moved just the script, and now no stars appear! It's a curry without the curry sauce.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "Look at these in turn: "
+          - "Let us check the ingredients. Please look at these in turn: "
           - span:
               text: the block's definition, variables, messages and costumes
               style: keyword
@@ -137,19 +137,19 @@ scenes:
         styles:
           - pura
         anchor: feature-2
-        text: In this example, you can look for the definition of "line up stars" and the call from the G key as a pair.
+        text: By the way, in this example, you can look for the definition of "line up stars" and the call from the G key as a pair.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-3
-        text: Following the diagram, I can see that I need not just the call, but the definition and the clone script too.
+        text: I followed the diagram. It needs not just the call, but the definition and the clone script too. That's quite a big family.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Look for connections" for myself. What do I use, and what should I check?
+        text: I want to try "Look for connections", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -185,7 +185,7 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First compare them inside the lesson sprite only. If you move something to another project, save the one you're copying to as well.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First, please compare them inside the lesson sprite only. If you move something to another project, save the one you are copying to as well.
         waitFor: advance
     - Pura.say:
         styles:
@@ -193,7 +193,7 @@ scenes:
         anchor: practice-0
         point:
           block: call
-        text: Go from the call in G to the definition, and check the count, the spacing, the variable "stars shown" and the star costume.
+        text: Please go from the call in G to the definition, and check the count, the spacing, the variable "stars shown" and the star costume.
         figure:
           asset: blocks_dependencies_define
           alt: The G script is at the top, with "line up stars 5 60" outlined in red. Below is the definition "line up stars", with the three blocks that set stars shown, last count and last spacing outlined in red.
@@ -203,7 +203,7 @@ scenes:
         styles:
           - moko
         anchor: practice-1
-        text: I'll read the "when I start as a clone" hat too. Showing, waiting and deleting are in a separate script from the definition.
+        text: I read the "when I start as a clone" hat too. Showing, waiting and deleting are in a separate script from the definition. So that's why I left them behind!
         figure:
           asset: blocks_dependencies_clone
           alt: The "when I start as a clone" script. The hat, "show", "wait 1.8 seconds" and "delete this clone" are outlined in red.
@@ -213,7 +213,7 @@ scenes:
         styles:
           - pura
         anchor: practice-2
-        text: Also check that the variable "is clone" is used in the condition that stops the clones from running it again themselves.
+        text: Please also check that the variable "is clone" is used in the condition that stops the clones from running it again themselves. Without that condition, copies would make copies and... excuse me, let us move on.
         figure:
           asset: blocks_dependencies_flag
           alt: The G script is at the top, with the condition "is clone = 0" outlined in red. Below is the "when I start as a clone" script, with "set is clone to 1" outlined in red.
@@ -223,7 +223,7 @@ scenes:
         styles:
           - moko
         anchor: practice-3
-        text: I'll list the data and scripts it needs. This example uses only standard blocks, but in other projects I'd also count special extensions and backdrops as things it depends on.
+        text: I'll list the data and scripts it needs, like a shopping list. This example uses only standard blocks. In other projects, special extensions and backdrops count as things it depends on, too.
         waitFor: advance
     - broadcastMessageAndWait: check lesson action
     - goto: more
@@ -263,25 +263,25 @@ scenes:
           Which would you try here?
           A: Look at how the definition and inputs connect
           B: Move just the call you can see
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: A. Before you move something, make a list of what it needs to work.
-        waitFor: advance
-    - Pura.say:
-        styles:
-          - pura
-        anchor: caution-0
-        text: Even if a variable has the same name, it can be used in different places depending on whether it's for one sprite or for all sprites.
+        text: The answer is A. Before you move something, please make a list of what it needs to work.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
+        anchor: caution-0
+        text: If a variable has the same name, I can use it anywhere, right? ...Oh, it depends on whether it's for one sprite or for all sprites.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
         anchor: caution-1
-        text: In other courses that use messages, their names have an identifier added. If I remove it to join up with an existing project, I'll check that the right scripts send and receive them.
+        text: Exactly. Please also note that in other courses that use messages, their names have an identifier added. If you remove it to join up with an existing project, please check that the right scripts send and receive them.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -289,8 +289,8 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Before I move something, I'll make a list of what it needs to work.
+          I'll check for myself what I touched and what happened.
+          Before I move something, I list what it needs. Going back for forgotten things is a pain.
         waitFor: advance
 bubbleStyles:
   pura:

@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "星の数も間隔も色も変えたら、原案から何を学んだか分からなくなった。カレーに具を全部入れたら、何の味か分からなくなったみたい。"
+        text: "星の数も間隔も色も変えたら、原案から何を学んだか分かんなくなった。カレーに具を全部入れたら、何の味か分かんなくなったみたい。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 最初は個数だけ変えて、同じ定義を使えるか確かめたいのかな？
+        text: "全部のせは、むずかしいですね。最初は個数だけ変えて、同じ定義を使えるか確かめたい、ということでしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: そう。Gの五つとHの三つを比べたい。
+        text: "そうそう。Gの五つとHの三つを比べたい。"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,20 +58,20 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 原案を残しながら入力を一つ変え、改造による違いを説明できます。
+        text: "分かりました。ここでは、原案を残しながら入力を一つ変え、改造による違いを説明できるようになります。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: 自分の作品では、星は三つでいいな。
+        text: "ぼくの作品、星は三つでいいや。並べ方から作り直すのは、めんどくさい。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
-          - "定義を共用できる形なら、まず"
-          - span: {text: "呼び出しの入力だけ変えよう", style: keyword}
-          - "。星の個数を 5 から 3 にすれば、並べ方の処理はそのまま使える。"
+          - "作り直さなくて大丈夫です。定義を共用できる形なら、まず"
+          - span: {text: "呼び出しの入力だけ変えましょう", style: keyword}
+          - "。星の個数を 5 から 3 にすれば、並べ方の処理はそのまま使えます。"
         figure:
           asset: figure_remix_adapt
           alt: "一つ変えて試すの説明図"
@@ -80,12 +80,12 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-2
-        text: 同じ入力で比べたコピーを使って、個数だけ変える。結果は星が三つになり、間隔は引き継がれる。
+        text: "同じ入力で比べたコピーを使って、個数だけ変えてください。結果は星が三つになり、ちなみに間隔は引き継がれますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「一つ変えて試す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「一つ変えて試す」、ぼくもやってみたい。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -99,13 +99,13 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。Gは原案の五つ、Hは変更案の三つの星を並べます。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておいてくださいね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
         point: {block: key}
-        text: Gのかたまりで五つの星を表示し、最後の個数5・間隔60を確認しよう。
+        text: "Gのかたまりで五つの星を表示し、最後の個数5・間隔60を確認してください。"
         figure:
           asset: result_adapt_practice_0
           alt: "Gの呼び出しが赤い枠で囲まれている。ステージに星が五つ並び、最後の個数は5、最後の間隔は60。"
@@ -115,7 +115,7 @@ scenes:
         styles: [moko]
         anchor: practice-1
         point: {block: hkey}
-        text: 星が消えてからHのかたまりを実行するね。最後の個数3・間隔60になる。
+        text: "星が消えるまで待って……Hのかたまりを実行！ 最後の個数3・間隔60になったよ。"
         figure:
           asset: result_adapt_practice_1
           alt: "Hの呼び出しが赤い枠で囲まれている。ステージに星が三つ並び、最後の個数は3、最後の間隔は60。"
@@ -125,7 +125,7 @@ scenes:
         styles: [pura]
         anchor: practice-2
         point: {block: def}
-        text: GとHが同じ定義を呼び、最初の引数だけが違うことを確かめよう。
+        text: "GとHが同じ定義を呼び、最初の引数だけが違うことを確かめてください。定義を使い回せるこの形は、実に合理的で……はい、ご自分の目でどうぞ。"
         figure:
           asset: blocks_adapt_compare
           alt: "上からGの台本、Hの台本、定義「星を並べる」の帽子。「星を並べる 5 60」「星を並べる 3 60」と定義の帽子が赤い枠で囲まれています。"
@@ -135,7 +135,7 @@ scenes:
         styles: [moko]
         anchor: practice-3
         point: {block: hcall, input: count}
-        text: 改造案をさらに変える場合はH側だけを変更し、Gを比較の基準として残すね。変更の理由と結果を書き添える。
+        text: "もっと改造したくなったら、H側だけ変えるね。Gは比べる基準だから触らない。なんで変えたかと結果も書いとく。"
         figure:
           asset: result_adapt_practice_3
           alt: "Gの呼び出しは5のまま。Hの呼び出しの一つ目の値が2に変わり、赤い枠で囲まれている。Gでは星が五つ、Hでは二つ並ぶ。"
@@ -153,33 +153,33 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          この場面で試すなら、どちら？
+          この場面で試すなら、どちらでしょうか？
           A：変えたい入力を一つ選ぶ
           B：並べる処理も同時に作り直す
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: A。入力と処理を分けておくと、自分の用途に合わせやすい。
+        text: "答えはAです。入力と処理を分けておくと、自分の用途に合わせやすくなります。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: 入力を変更しただけでも、画面の端や最大数など条件が変わる。元の確認結果をそのまま使わず再実行する。
+        text: "念のため、入力を変更しただけでも、画面の端や最大数など条件が変わります。元の確認結果をそのまま使わず、再実行してください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: 原案の出典と、自分が追加・変更した部分を区別して記す。
+        text: "どこから借りたか、原案の出典も書いとくね。ぼくが足したり変えたりしたとこは、ちゃんと分けて書く。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          入力と処理を分けておくと、自分の用途に合わせやすい。
+          触った場所と結果は、自分で確かめるね。
+          入力と処理が分かれてると、ちょっと変えるだけで自分用になる！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

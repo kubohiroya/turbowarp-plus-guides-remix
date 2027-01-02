@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: When I hand over a project I've changed, I want people to know who made the original and what I changed. I'd like to pass the baton with a name tag on it.
+        text: When I hand over a project I've changed, I want people to know who made the original and what I changed. Like passing the baton with a name tag on it.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So besides the credits, you want to note what to try, and how, to see the difference?
+        text: That is a lovely idea. So besides the credits, you want to note what to try, and how, to see the difference?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want to write how to compare G and H, too.
+        text: Yeah. I want to write how to compare G and H, too. Answering questions later would be a pain.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,20 +110,20 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can put together the source, terms of use, changes and how to reproduce it, so that the next person can check.
+        text: That will help the next person. Here you will learn to put together the source, terms of use, changes and how to reproduce it, so that the next person can check.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: If I write "The stars are pretty", will people understand?
+        text: If I write "The stars are pretty", will people understand? It's nice and short.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "Write "
+          - "It is short, but it needs a little more. Please write "
           - span:
               text: what you borrowed, what you changed and how to try it
               style: keyword
@@ -137,13 +137,13 @@ scenes:
         styles:
           - pura
         anchor: feature-2
-        text: If you write "Copied the practice stars. H shows three, G shows the original five. See the enclosed NOTICE for the source", others can reproduce it.
+        text: For example, if you write "Copied the practice stars. H shows three, G shows the original five. See the enclosed NOTICE for the source", others can reproduce it.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Hand it to the next person" for myself. What do I use, and what should I check?
+        text: Oh, that's still short. I want to try "Hand it to the next person", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -179,19 +179,19 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First compare them inside the lesson sprite only. If you move something to another project, save the one you're copying to as well.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First, please compare them inside the lesson sprite only. If you move something to another project, save the one you are copying to as well.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: Sort out the source, the license and the NOTICE and other files to enclose, and put them where people can read them from what you distribute.
+        text: Please sort out the source, the license and the NOTICE and other files to enclose, and put them where people can read them from what you distribute.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-1
-        text: "I'll write the changes: \"G shows the original 5, and H shows the 3 I changed it to. The spacing of 60 and the time before they disappear are the same.\""
+        text: "Here's how I'll write the changes: \"G shows the original 5, and H shows the 3 I changed it to. The spacing of 60 and the time before they disappear are the same.\" How's that?"
         figure:
           asset: blocks_credit_gh
           alt: The G script is at the top with "line up stars 5 60", and the H script is below with "line up stars 3 60", both outlined in red. The spacing of 60 is the same.
@@ -201,7 +201,7 @@ scenes:
         styles:
           - pura
         anchor: practice-2
-        text: In a freshly opened copy, run G and H in turn, and check the results you wrote once more.
+        text: That is very clear. Now, in a freshly opened copy, please run G and H in turn, and check the results you wrote once more.
         figure:
           asset: result_credit_practice_2
           alt: After running G there are five stars, and after running H there are three. The spacing is 60 for both.
@@ -211,7 +211,7 @@ scenes:
         styles:
           - moko
         anchor: practice-3
-        text: I'll tell people which editor and extensions they need, what to do first, and which environments I haven't checked. I won't leave out the separate sources of the images and the code.
+        text: I'll also write which editor and extensions people need, what to do first, and which environments I haven't checked. The images and the code have separate sources, so I won't leave them out.
         waitFor: advance
     - goto: more
   more:
@@ -250,25 +250,25 @@ scenes:
           Which would you try here?
           A: Write only what you think of how it looks
           B: Write the source, the changes and the steps
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: B. Hand it over so that the next person can check the original and change it themselves.
+        text: The answer is B. Please hand it over so that the next person can check the original and change it themselves.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: Don't write what the original author intended or approved as a fact if you haven't checked. Naming a source isn't the same as having a recommendation or approval.
+        text: One more important thing. Please do not write what the original author intended or approved as a fact if you have not checked. Naming a source is not the same as having a recommendation or approval.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: If I keep editing the copy, I'll also update the notes on what I changed and what I tested.
+        text: If I keep editing the copy, I need to update the notes on what I changed and what I tested, too. Old notes would only confuse the next person.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -276,8 +276,8 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          I'll hand it over so that the next person can check the original and change it themselves.
+          I'll check for myself what I touched and what happened.
+          The next person can find the original and change it too. Anyone would be happy to get that!
         waitFor: advance
 bubbleStyles:
   pura:

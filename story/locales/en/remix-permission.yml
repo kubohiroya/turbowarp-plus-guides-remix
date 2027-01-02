@@ -9,24 +9,24 @@ strings:
     en: Check the source, the terms of use and the record of changes for the code and for each image.
 lines:
   want:
-    ja: 公開されている素材なら、自由に名前を変えて配ってもよいのかな。おばあちゃんのレシピを勝手に『モコ特製』って呼んだら怒られるよね。
-    en: If something is public, can I rename it and hand it out as I like? If I called Grandma's recipe "Moko's Special" without asking, she'd be cross.
+    ja: 公開されてる素材なら、勝手に名前を変えて配ってもいいの？ おばあちゃんのレシピを『モコ特製』って呼んだら、怒られるよね。
+    en: If something is public, can I just rename it and hand it out? If I called Grandma's recipe "Moko's Special", she'd be cross.
   clarify:
-    ja: 見られることと、再配布や変更の条件が分かることを区別したいのかな？
-    en: So you want to tell being able to see something from knowing the terms for changing and redistributing it?
+    ja: よいところに気づきましたね。見られることと、再配布や変更の条件が分かることを区別したい、ということでしょうか？
+    en: You noticed something important. So you want to tell being able to see something from knowing the terms for changing and redistributing it?
   answer:
-    ja: そう。星の画像とコードの情報を、別々に確認したい。
-    en: Yes. I want to check the star image and the code separately.
+    ja: そう。星の画像とコードは、別々に確認したい。
+    en: Yeah. I want to check the star image and the code separately.
   capability:
-    ja: コードと画像それぞれの出典・利用条件・変更の記録を確認できます。
-    en: You can check the source, the terms of use and the record of changes for the code and for each image.
+    ja: 大切なことです。ここでは、コードと画像それぞれの出典・利用条件・変更の記録を確認できるようになります。
+    en: That matters. Here you will learn to check the source, the terms of use and the record of changes for the code and for each image.
   feature-0:
-    ja: 借りた絵に作者名を書けば、もう配っていい？
+    ja: 借りた絵に作者名を書いとけば、もう配っていいの？
     en: If I put the artist's name on a picture I borrowed, can I hand it out now?
   feature-1:
-    ja: まず元の作品と素材の利用条件を確かめよう。作者の表示と、改変・再配布が許される条件はそれぞれ確認するよ。
+    ja: それだけでは決められません。まず元の作品と素材の利用条件を確かめましょう。作者の表示と、改変・再配布が許される条件は、それぞれ確認してください。
     en:
-      - "First check the terms of use of the original project and its assets. "
+      - "That alone does not settle it. First, please check the terms of use of the original project and its assets. "
       - span:
           text: Naming the author
           style: keyword
@@ -43,50 +43,50 @@ lines:
         ja: 出典を確かめる
         en: Check where it comes from
   feature-2:
-    ja: この講座の練習用の星は制作した素材。別の作品から音を持ってきたら、その音の条件も確かめる。
-    en: The practice star in this course was made for it. If you bring in a sound from another project, check the terms for that sound too.
+    ja: この講座の練習用の星は制作した素材です。別の作品から音を持ってきたら、その音の条件も確かめてください。
+    en: The practice star in this course was made for it. If you bring in a sound from another project, please check the terms for that sound too.
   how:
-    ja: 「出典を確かめる」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Check where it comes from" for myself. What do I use, and what should I check?
+    ja: 「出典を確かめる」、ぼくもちゃんとやる。どこを触って、何を見ればいいの？
+    en: I'll do "Check where it comes from" properly, too. What do I touch, and what do I look at?
   practice-0:
-    ja: 教材のREADME・NOTICE・ライセンスを開き、コードと画像の出典がどこに書かれているか確認しよう。
-    en: Open the README, NOTICE and license of this material, and find where the sources of the code and images are written.
+    ja: 教材のREADME・NOTICE・ライセンスを開き、コードと画像の出典がどこに書かれているか確認してください。
+    en: Please open the README, NOTICE and license of this material, and find where the sources of the code and images are written.
   practice-1:
-    ja: この教材の星は、ビルドスクリプト内のSVGから生成しているね。プラとモコの画像など他の素材と同じ扱いだと決めず、それぞれの記載を読む。
-    en: The star in this material is generated from an SVG inside the build script. I won't assume that other assets, such as the pictures of Pura and Moko, are treated the same way. I'll read the note for each.
+    ja: この教材の星は、ビルドスクリプト内のSVGから生成してるって。でも、プラとモコの画像とかも同じ扱いだって決めつけないで、一つずつ書いてあることを読むね。
+    en: It says the star in this material is generated from an SVG inside the build script. But I won't assume the pictures of Pura and Moko and the rest are treated the same way. I'll read the note for each.
   practice-2:
-    ja: 持ち込む素材について、作者、入手元、ライセンス、必要な表示、変更した箇所をメモしよう。
-    en: For each asset you bring in, note the author, where you got it, the license, the credits you must show, and what you changed.
+    ja: 持ち込む素材については、作者、入手元、ライセンス、必要な表示、変更した箇所をメモしてください。
+    en: For each asset you bring in, please note the author, where you got it, the license, the credits you must show, and what you changed.
   practice-3:
-    ja: 条件が見つからない場合は、公開されているだけで許可されたと考えず、別の素材を選ぶか提供元へ確認するね。
-    en: If I can't find the terms, I won't assume it's allowed just because it's public. I'll choose another asset, or ask whoever provides it.
+    ja: 条件が見つからなかったら？ 公開されてるだけじゃ、許可されたことにはならないよね。別の素材を選ぶか、提供元に確認する。
+    en: What if I can't find the terms? Being public doesn't mean it's allowed. I'll choose another asset, or ask whoever provides it.
   question:
     ja: |-
-      この場面で試すなら、どちら？
+      この場面で試すなら、どちらでしょうか？
       A：作品の作者名だけ書く
       B：素材ごとに利用条件を読む
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       Which would you try here?
       A: Write only the name of the project's author
       B: Read the terms of use for each asset
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: B。作品に含まれる素材の条件も確認し、必要な表示を残そう。
-    en: B. Check the terms for the assets inside the project too, and keep the credits it needs.
+    ja: 答えはBです。作品に含まれる素材の条件も確認し、必要な表示を残しましょう。
+    en: The answer is B. Please check the terms for the assets inside the project too, and keep the credits it needs.
   caution-0:
-    ja: この教材の条件を、他の作品から持ってきた音や画像へ流用しない。素材ごとの出典を確認する。
-    en: Don't apply the terms of this material to sounds or images from other projects. Check the source of each asset.
+    ja: 大事なことなので、もう一つ。この教材の条件を、他の作品から持ってきた音や画像へ流用しないでください。素材ごとの出典を確認しましょう。
+    en: One more important thing. Please do not apply the terms of this material to sounds or images from other projects. Check the source of each asset.
   caution-1:
-    ja: クレジットを書くだけで、すべての利用条件を満たせるとは限らない。配布形式や変更の条件も読む。
-    en: Writing a credit doesn't always meet all the terms of use. I'll also read the conditions about how to distribute and change it.
+    ja: クレジットを書いただけで、利用条件を全部満たせるとは限らないんだね。どんな形で配るか、変えていいか、その条件も読む。
+    en: Writing a credit doesn't always meet all the terms of use. I'll also read the conditions about how to distribute it and whether I can change it.
   takeaway:
     ja: |-
-      操作した場所と結果を自分で確かめるね。
-      作品に含まれる素材の条件も確認し、必要な表示を残そう。
+      触った場所と結果は、自分で確かめるね。
+      作品の中の素材も、一つずつ条件を見る。必要な表示は、消さないで残す。
     en: |-
-      I'll check for myself what I used and what happened.
-      I'll check the terms for the assets inside the project too, and keep the credits it needs.
+      I'll check for myself what I touched and what happened.
+      I check the terms for each asset inside the project, too. The credits it needs stay in.
 figures:
   figures/permission.svg:
     - ja: 出典を確かめる

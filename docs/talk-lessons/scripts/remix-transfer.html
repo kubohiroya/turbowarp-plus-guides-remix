@@ -35,17 +35,17 @@
 <div class="action" id="want"><a class="say" href="../../talk-lessons/index.html#remix-transfer--want">会話で読む</a><span class="ln" id="L35">35</span>    - Moko.say:
 <span class="ln" id="L36">36</span>        styles: [moko]
 <span class="ln" id="L37">37</span>        anchor: want
-<span class="ln" id="L38">38</span>        text: &quot;別の作品へ持っていくとき、何が変わったのか追えなくなった。引っ越しで箱に何を入れたか分からなくなるのと同じだね。&quot;
+<span class="ln" id="L38">38</span>        text: &quot;別の作品へ持ってったら、何が変わったのか分かんなくなった。引っ越しの箱に、何を入れたか忘れるのと同じだ。&quot;
 <span class="ln" id="L39">39</span>        waitFor: advance
 </div><div class="action" id="clarify"><a class="say" href="../../talk-lessons/index.html#remix-transfer--clarify">会話で読む</a><span class="ln" id="L40">40</span>    - Pura.say:
 <span class="ln" id="L41">41</span>        styles: [pura]
 <span class="ln" id="L42">42</span>        anchor: clarify
-<span class="ln" id="L43">43</span>        text: まず動きを変えずにコピーできたことを確認してから、改造したいのかな？
+<span class="ln" id="L43">43</span>        text: &quot;箱に中身を書いておきたいですね。まず動きを変えずにコピーできたことを確認してから、改造したい、ということでしょうか？&quot;
 <span class="ln" id="L44">44</span>        waitFor: advance
 </div><div class="action" id="answer"><a class="say" href="../../talk-lessons/index.html#remix-transfer--answer">会話で読む</a><span class="ln" id="L45">45</span>    - Moko.say:
 <span class="ln" id="L46">46</span>        styles: [moko]
 <span class="ln" id="L47">47</span>        anchor: answer
-<span class="ln" id="L48">48</span>        text: そう。元の五つの星が同じように動くか見たい。
+<span class="ln" id="L48">48</span>        text: &quot;そう。元の五つの星が、引っ越し先でも同じように動くか見たい。&quot;
 <span class="ln" id="L49">49</span>        waitFor: advance
 </div><span class="ln" id="L50">50</span>    - goto: feature
 <span class="ln" id="L51">51</span><span id="scene-feature"></span>  feature:
@@ -58,20 +58,20 @@
 <div class="action" id="capability"><a class="say" href="../../talk-lessons/index.html#remix-transfer--capability">会話で読む</a><span class="ln" id="L58">58</span>    - Pura.say:
 <span class="ln" id="L59">59</span>        styles: [pura]
 <span class="ln" id="L60">60</span>        anchor: capability
-<span class="ln" id="L61">61</span>        text: スプライトを小さな単位で複製・移動し、移動先で元の動きを確認できます。
+<span class="ln" id="L61">61</span>        text: &quot;承知しました。ここでは、スプライトを小さな単位で複製・移動し、移動先で元の動きを確認できるようになります。&quot;
 <span class="ln" id="L62">62</span>        waitFor: advance
 </div><div class="action" id="feature-0"><a class="say" href="../../talk-lessons/index.html#remix-transfer--feature-0">会話で読む</a><span class="ln" id="L63">63</span>    - Moko.say:
 <span class="ln" id="L64">64</span>        styles: [moko]
 <span class="ln" id="L65">65</span>        anchor: feature-0
-<span class="ln" id="L66">66</span>        text: コピーできたら、数字も色も全部変えよう！
+<span class="ln" id="L66">66</span>        text: &quot;コピーできた！ よし、数字も色も全部いっぺんに変えちゃおう！&quot;
 <span class="ln" id="L67">67</span>        waitFor: advance
 </div><div class="action" id="feature-1"><a class="say" href="../../talk-lessons/index.html#remix-transfer--feature-1">会話で読む</a><span class="ln" id="L68">68</span>    - Pura.say:
 <span class="ln" id="L69">69</span>        styles: [pura]
 <span class="ln" id="L70">70</span>        anchor: feature-1
 <span class="ln" id="L71">71</span>        text:
-<span class="ln" id="L72">72</span>          - &quot;まず&quot;
-<span class="ln" id="L73">73</span>          - span: {text: &quot;元と同じ条件で動かそう&quot;, style: keyword}
-<span class="ln" id="L74">74</span>          - &quot;。移した直後に違いがあればコピー時の不足を調べられる。元と同じなら変更に進める。&quot;
+<span class="ln" id="L72">72</span>          - &quot;もう少しだけお待ちください。まず&quot;
+<span class="ln" id="L73">73</span>          - span: {text: &quot;元と同じ条件で動かしましょう&quot;, style: keyword}
+<span class="ln" id="L74">74</span>          - &quot;。移した直後に違いがあれば、コピー時の不足を調べられます。元と同じなら変更に進めますよ。&quot;
 <span class="ln" id="L75">75</span>        figure:
 <span class="ln" id="L76">76</span>          asset: figure_remix_transfer
 <span class="ln" id="L77">77</span>          alt: &quot;小さく移すの説明図&quot;
@@ -80,12 +80,12 @@
 </div><div class="action" id="feature-2"><a class="say" href="../../talk-lessons/index.html#remix-transfer--feature-2">会話で読む</a><span class="ln" id="L80">80</span>    - Pura.say:
 <span class="ln" id="L81">81</span>        styles: [pura]
 <span class="ln" id="L82">82</span>        anchor: feature-2
-<span class="ln" id="L83">83</span>        text: 講座用スプライトを複製して別名を付け、コピーのGのかたまりをクリックして元の動きと比べよう。
+<span class="ln" id="L83">83</span>        text: &quot;講座用スプライトを複製して別名を付け、コピーのGのかたまりをクリックして、元の動きと比べてください。&quot;
 <span class="ln" id="L84">84</span>        waitFor: advance
 </div><div class="action" id="how"><a class="say" href="../../talk-lessons/index.html#remix-transfer--how">会話で読む</a><span class="ln" id="L85">85</span>    - Moko.say:
 <span class="ln" id="L86">86</span>        styles: [moko]
 <span class="ln" id="L87">87</span>        anchor: how
-<span class="ln" id="L88">88</span>        text: 「小さく移す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+<span class="ln" id="L88">88</span>        text: &quot;はーい。「小さく移す」、ぼくもやってみる。どこを触って、何を見ればいいの？&quot;
 <span class="ln" id="L89">89</span>        waitFor: advance
 </div><span class="ln" id="L90">90</span>    - goto: practice
 <span class="ln" id="L91">91</span><span id="scene-practice"></span>  practice:
@@ -99,18 +99,18 @@
 <span class="ln" id="L99">99</span>        styles: [pura]
 <span class="ln" id="L100">100</span>        anchor: prepare
 <span class="ln" id="L101">101</span>        point: code.workspace
-<span class="ln" id="L102">102</span>        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
+<span class="ln" id="L102">102</span>        text: &quot;講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。Gは原案の五つ、Hは変更案の三つの星を並べます。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておいてくださいね。&quot;
 <span class="ln" id="L103">103</span>        waitFor: advance
 </div><div class="action" id="practice-0"><a class="say" href="../../talk-lessons/index.html#remix-transfer--practice-0">会話で読む</a><span class="ln" id="L104">104</span>    - Pura.say:
 <span class="ln" id="L105">105</span>        styles: [pura]
 <span class="ln" id="L106">106</span>        anchor: practice-0
 <span class="ln" id="L107">107</span>        point: sprite.list
-<span class="ln" id="L108">108</span>        text: 講座用スプライトを複製するか、スプライトとして書き出して練習用の別作品へ読み込もう。元の作品とコピー先を先に保存する。
+<span class="ln" id="L108">108</span>        text: &quot;元の作品とコピー先を、先に保存してください。それから、講座用スプライトを複製するか、スプライトとして書き出して練習用の別作品へ読み込みましょう。&quot;
 <span class="ln" id="L109">109</span>        waitFor: advance
 </div><div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#remix-transfer--practice-1">会話で読む</a><span class="ln" id="L110">110</span>    - Moko.say:
 <span class="ln" id="L111">111</span>        styles: [moko]
 <span class="ln" id="L112">112</span>        anchor: practice-1
-<span class="ln" id="L113">113</span>        text: コピーしたスプライトに、どの版から来たか分かる名前を付けるね。Gのかたまりをコード画面から実行する。
+<span class="ln" id="L113">113</span>        text: &quot;コピーしたスプライトに、どの版から来たか分かる名前を付けるね。箱のラベルだ。で、Gのかたまりをコード画面から実行！&quot;
 <span class="ln" id="L114">114</span>        figure:
 <span class="ln" id="L115">115</span>          asset: result_transfer_practice_1
 <span class="ln" id="L116">116</span>          alt: &quot;Gのかたまりの帽子が赤い枠で囲まれている。実行した直後は星が五つ並び、1.8秒を過ぎると星は一つもない。&quot;
@@ -119,7 +119,7 @@
 </div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#remix-transfer--practice-2">会話で読む</a><span class="ln" id="L119">119</span>    - Pura.say:
 <span class="ln" id="L120">120</span>        styles: [pura]
 <span class="ln" id="L121">121</span>        anchor: practice-2
-<span class="ln" id="L122">122</span>        text: 星5個・間隔60・約1.8秒で消える動きと、変数の所属を確認しよう。必要な定義やクローンの帽子が残っているかも読む。
+<span class="ln" id="L122">122</span>        text: &quot;星5個・間隔60・約1.8秒で消える動きと、変数の所属を確認してください。必要な定義やクローンの帽子が残っているかも読みましょう。&quot;
 <span class="ln" id="L123">123</span>        figure:
 <span class="ln" id="L124">124</span>          asset: blocks_transfer_check
 <span class="ln" id="L125">125</span>          alt: &quot;上からGの台本、定義「星を並べる」、「クローンされたとき」の台本。「星を並べる 5 60」、定義の帽子、クローンの帽子、「1.8秒待つ」が赤い枠で囲まれています。&quot;
@@ -128,7 +128,7 @@
 </div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#remix-transfer--practice-3">会話で読む</a><span class="ln" id="L128">128</span>    - Moko.say:
 <span class="ln" id="L129">129</span>        styles: [moko]
 <span class="ln" id="L130">130</span>        anchor: practice-3
-<span class="ln" id="L131">131</span>        text: コピー先の他のスプライトを勝手に動かしていないか確認するね。動きが一致してから、次の改造を始める。
+<span class="ln" id="L131">131</span>        text: &quot;コピー先のほかのスプライトを、勝手に動かしちゃってないかも見るね。動きがそろったら、やっと次の改造だ！&quot;
 <span class="ln" id="L132">132</span>        waitFor: advance
 </div><span class="ln" id="L133">133</span>    - goto: more
 <span class="ln" id="L134">134</span><span id="scene-more"></span>  more:
@@ -142,33 +142,33 @@
 <span class="ln" id="L142">142</span>        styles: [pura]
 <span class="ln" id="L143">143</span>        anchor: question
 <span class="ln" id="L144">144</span>        text: |-
-<span class="ln" id="L145">145</span>          この場面で試すなら、どちら？
+<span class="ln" id="L145">145</span>          この場面で試すなら、どちらでしょうか？
 <span class="ln" id="L146">146</span>          A：コピーと仕様変更を同時にする
 <span class="ln" id="L147">147</span>          B：移した時点の動きを確かめる
-<span class="ln" id="L148">148</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L148">148</span>          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
 <span class="ln" id="L149">149</span>        waitFor: advance
 </div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#remix-transfer--explanation">会話で読む</a><span class="ln" id="L150">150</span>    - Pura.say:
 <span class="ln" id="L151">151</span>        styles: [pura]
 <span class="ln" id="L152">152</span>        anchor: explanation
-<span class="ln" id="L153">153</span>        text: B。まず動く状態をそろえると、その後の変更の影響を調べやすい。
+<span class="ln" id="L153">153</span>        text: &quot;答えはBです。まず動く状態をそろえると、その後の変更の影響を調べやすくなります。&quot;
 <span class="ln" id="L154">154</span>        waitFor: advance
 </div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#remix-transfer--caution-0">会話で読む</a><span class="ln" id="L155">155</span>    - Pura.say:
 <span class="ln" id="L156">156</span>        styles: [pura]
 <span class="ln" id="L157">157</span>        anchor: caution-0
-<span class="ln" id="L158">158</span>        text: Gをキーで押すとコピー元とコピー先が両方反応する場合がある。比較中は対象のかたまりをクリックする。
+<span class="ln" id="L158">158</span>        text: &quot;念のため、Gをキーで押すと、コピー元とコピー先が両方反応する場合があります。比較中は対象のかたまりをクリックしてください。&quot;
 <span class="ln" id="L159">159</span>        waitFor: advance
 </div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#remix-transfer--caution-1">会話で読む</a><span class="ln" id="L160">160</span>    - Moko.say:
 <span class="ln" id="L161">161</span>        styles: [moko]
 <span class="ln" id="L162">162</span>        anchor: caution-1
-<span class="ln" id="L163">163</span>        text: 同名の変数・メッセージ・コスチュームがある場合は、意図したものを参照しているか確認する。
+<span class="ln" id="L163">163</span>        text: &quot;同じ名前の変数やメッセージやコスチュームがあったら？ どっちを使ってるのか、ぼくの思ってたほうか確認するね。&quot;
 <span class="ln" id="L164">164</span>        waitFor: advance
 </div><span class="ln" id="L165">165</span>    - Moko.setSkin: MokoCelebrate
 <div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#remix-transfer--takeaway">会話で読む</a><span class="ln" id="L166">166</span>    - Moko.say:
 <span class="ln" id="L167">167</span>        styles: [moko]
 <span class="ln" id="L168">168</span>        anchor: takeaway
 <span class="ln" id="L169">169</span>        text: |-
-<span class="ln" id="L170">170</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L171">171</span>          まず動く状態をそろえると、その後の変更の影響を調べやすい。
+<span class="ln" id="L170">170</span>          触った場所と結果は、自分で確かめるね。
+<span class="ln" id="L171">171</span>          まず同じ動きにしとく。そしたら、あとで変えたときに何が効いたか分かる！
 <span class="ln" id="L172">172</span>        waitFor: advance
 </div><span class="ln" id="L173">173</span>bubbleStyles:
 <span class="ln" id="L174">174</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

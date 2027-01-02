@@ -11,10 +11,10 @@
   "artifacts": [
     {
       "filename": "remix-source-4.0.sb3",
-      "bytes": 94892,
-      "sha256": "037dce4f7a948e6764320ddc3f567b21fa05c08e0466218050b363b70ca49884",
+      "bytes": 95152,
+      "sha256": "ffd2a3a725c105f22a2c29c72edf29c7ccaa2c0f4bb10942e36b5983b4e9ee4f",
       "source": "docs/en/work/remix-source.k4.yml",
-      "sourceSha256": "9edf9fd32ef7f2a624c3c55e22019892448b8c73b41386e55ab0b5fee6f282b1",
+      "sourceSha256": "a2376e819e99eeee7a1280dfbacbb13584a55775a98b2fd1a7aa431df038f9b9",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -28,10 +28,10 @@
     },
     {
       "filename": "remix-permission-4.0.sb3",
-      "bytes": 86087,
-      "sha256": "0e24c436a0f3daacb54449599aac250c1657c856c3994eeb22d863b607bd9af8",
+      "bytes": 86273,
+      "sha256": "cbb2b039b160840c84910f6b19c4e5bd55bcb429c6e4d8606262f5ca0a4b8ab7",
       "source": "docs/en/work/remix-permission.k4.yml",
-      "sourceSha256": "88d512974ba989a83a6b372e6e86db1e184847eedc5bdaa7578349b2006fd15d",
+      "sourceSha256": "f1434c7efc231955bf89d8a5c6343fe978e570c43c9a5d5db8c2b2e5959734ee",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -45,10 +45,10 @@
     },
     {
       "filename": "remix-dependencies-4.0.sb3",
-      "bytes": 95177,
-      "sha256": "46484e17e769a677198adaa47c0afd02114a978b2a6e032f503d95efa14937d4",
+      "bytes": 95591,
+      "sha256": "ffc73c03b8c5898ac4cd63fd664b1991daa0ca2a905318fa704c8d81a463d0b6",
       "source": "docs/en/work/remix-dependencies.k4.yml",
-      "sourceSha256": "2ad387dc5b9145774f71062fc5f373202a0a0a1751d43636ea77489f5b65fab9",
+      "sourceSha256": "d09913916d8240c03592bee702fb36dd968c7faa3ad3008e1ca925b708bf94af",
       "sections": 4,
       "speeches": 19,
       "targets": [
@@ -62,10 +62,10 @@
     },
     {
       "filename": "remix-transfer-4.0.sb3",
-      "bytes": 95293,
-      "sha256": "cfee4aabbd0880049873d4723436af57f3f7ea45ca5f3079b8593d0af82bcc43",
+      "bytes": 95567,
+      "sha256": "86aa2dea2b5eab73bcc3eee3c84cbccc365f08d95ef0f155817bf2dd94c1a958",
       "source": "docs/en/work/remix-transfer.k4.yml",
-      "sourceSha256": "9016030393d4c640e0739e5cf7674203dcbaa4c73de4f0a37206a337586ad7a4",
+      "sourceSha256": "ec1e73c71eb9a916ae5d36355311259d68ddda03e53ae5974a468281a92a8185",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -79,10 +79,10 @@
     },
     {
       "filename": "remix-adapt-4.0.sb3",
-      "bytes": 95519,
-      "sha256": "46e0b1c18398dd93487cb6a222871d01836dce3288ba870a1a9867809332d472",
+      "bytes": 95895,
+      "sha256": "bd91d8cf117ed7925b8faecd5e01e71ed6c090f07e3bb7fd0d7e1d17912f6c1a",
       "source": "docs/en/work/remix-adapt.k4.yml",
-      "sourceSha256": "1b0db0b457daf2ed854a7c9a83fce2fa62cc6c9a65fea3ddfeceb9cb0ff77ab1",
+      "sourceSha256": "a379bb5258075aaa9355deb183bba4583f1f61d8f37b6e67578a90744ee83bd3",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -96,10 +96,10 @@
     },
     {
       "filename": "remix-credit-4.0.sb3",
-      "bytes": 92027,
-      "sha256": "1e9e181b70fa9e423efab4efde618dae58b582fa80cdb1d8e625a92ccac4f3f6",
+      "bytes": 92493,
+      "sha256": "492bdd16bd9a785e21441c89b0020cf734986edb88c997c2fa0d3d24987720e8",
       "source": "docs/en/work/remix-credit.k4.yml",
-      "sourceSha256": "57c67848e59634b786a107830439c4bb45a740b84e3225d22e0a1b10b2853367",
+      "sourceSha256": "808f8ad4802ba414e184b8e91018421a165e2ea9206cff015fdcba6484f40d1c",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -113,10 +113,10 @@
     },
     {
       "filename": "remix-4.0.sb3",
-      "bytes": 154050,
-      "sha256": "d0beb99866ad7b4fd71e8219878aa68b5db92ba393f6b09908cd08e70ff20454",
+      "bytes": 155784,
+      "sha256": "9a8a66ab84f65b4bf448e4de40d63093e274a6b65fd8d571572d0b7c97bbf90d",
       "source": "docs/en/work/remix.k4.yml",
-      "sourceSha256": "38613d67a4f6ead81d2084ed62b56e2f0122d297d191ab95c9c72879c5adb60b",
+      "sourceSha256": "79aabee12e55548d3c1bbcf0bbde989c03198e3e537c1625f34104590990ad67",
       "sections": 24,
       "speeches": 109,
       "targets": [

@@ -60,5 +60,5 @@ strings:
     en: NOTICE of this material (Japanese)
 lines:
   prepare:
-    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
-    en: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First compare them inside the lesson sprite only. If you move something to another project, save the one you're copying to as well.
+    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。Gは原案の五つ、Hは変更案の三つの星を並べます。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておいてくださいね。
+    en: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First, please compare them inside the lesson sprite only. If you move something to another project, save the one you are copying to as well.

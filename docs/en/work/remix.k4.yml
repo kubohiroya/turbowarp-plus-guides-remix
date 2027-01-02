@@ -46,19 +46,19 @@ scenes:
         styles:
           - moko
         anchor: remix-source__want
-        text: I want to use this star in my own project, but I'm not sure if I should copy everything. If all you want is the star, moving the whole house over seems a bit much.
+        text: I want to use this star in my own project. Do I copy everything? But if all I want is the star, moving the whole house over seems a bit much.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-source__clarify
-        text: Do you want just the picture of the star, or the way the stars line up and disappear too?
+        text: Let us travel light. Do you want just the picture of the star, or the way the stars line up and disappear too?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-source__answer
-        text: I want the picture, and the script that lines them up in a row with a count I can change.
+        text: The picture, and the script that lines them up in a row with a count I can change. Both!
         waitFor: advance
     - goto: remix-source__feature
   remix-source__feature:
@@ -87,20 +87,20 @@ scenes:
         styles:
           - pura
         anchor: remix-source__capability
-        text: You can separate the look you want to reuse from the script, and decide how much to bring in.
+        text: Certainly. Here you will learn to separate the look you want to reuse from the script, and decide how much to bring in.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-source__feature-0
-        text: I love this row of stars! Should I use the whole sprite?
+        text: I love this row of stars! Like dumplings on a stick. Choosing is a pain, so should I use the whole sprite?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-source__feature-1
         text:
-          - "First, decide what you want. "
+          - "First, please decide what you want. "
           - span:
               text: The picture of the star
               style: keyword
@@ -122,13 +122,13 @@ scenes:
         styles:
           - pura
         anchor: remix-source__feature-2
-        text: To try the movement with the same picture, you use the costume too. To use only the movement with your own picture, look at the script and its inputs.
+        text: To try the movement with the same picture, you use the costume too. To use only the movement with your own picture, please look at the script and its inputs.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-source__how
-        text: I want to try "Decide what to use" for myself. What do I use, and what should I check?
+        text: I want to try "Decide what to use", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: remix-source__practice
   remix-source__practice:
@@ -158,7 +158,7 @@ scenes:
           - pura
         anchor: remix-source__prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First compare them inside the lesson sprite only. If you move something to another project, save the one you're copying to as well.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First, please compare them inside the lesson sprite only. If you move something to another project, save the one you are copying to as well.
         waitFor: advance
     - Pura.say:
         styles:
@@ -166,7 +166,7 @@ scenes:
         anchor: remix-source__practice-0
         point:
           block: key
-        text: Click the G script, and check how five stars line up and disappear.
+        text: Please click the G script, and check how five stars line up and disappear.
         figure:
           asset: result_source_practice_0
           alt: The G script, and the stage after running it. Five stars are lined up in a row.
@@ -178,7 +178,7 @@ scenes:
         anchor: remix-source__practice-1
         point:
           block: def
-        text: I'll read the star picture in the costumes and the script under the definition "line up stars" separately.
+        text: I'll read the star picture in the costumes and the script under the definition "line up stars" separately. ...Yep, they're in different places.
         figure:
           asset: blocks_source_define
           alt: 'The script under the definition "line up stars". After hiding, setting up the variables and going to x=-160, it repeats "count" times: create a clone and change x by "spacing". The define hat is outlined in red.'
@@ -188,7 +188,7 @@ scenes:
         styles:
           - pura
         anchor: remix-source__practice-2
-        text: 'Write down what your own project needs: "the star image, the definition, the call, and showing and deleting the clones".'
+        text: 'Please write down what your own project needs: "the star image, the definition, the call, and showing and deleting the clones".'
         waitFor: advance
     - Moko.say:
         styles:
@@ -196,7 +196,7 @@ scenes:
         anchor: remix-source__practice-3
         point:
           block: hkey
-        text: I'll run H too, and check that there are three. The same picture and definition can take a different count, so the change I need stays small.
+        text: I ran H too, and there are three! The same picture and definition can take a different count. Only a tiny change needed. Phew.
         figure:
           asset: result_source_practice_3
           alt: The 3 in the call of the H script is outlined in red. Three stars are lined up on the stage.
@@ -233,25 +233,25 @@ scenes:
           Which would you try here?
           A: Choose one thing you want to use
           B: Bring in everything, and think later
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-source__explanation
-        text: A. Once you know why you're reusing something, you can narrow down what to check.
+        text: The answer is A. Once you know why you are reusing something, you can narrow down what to check.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-source__caution-0
-        text: You can't tell what a script depends on just from the pictures you see on the screen. Check the variables, messages and extensions too.
+        text: Please note that you cannot tell what a script depends on just from the pictures you see on the screen. Check the variables, messages and extensions too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-source__caution-1
-        text: I won't replace a whole project from the start. I'll decide how much I need for my purpose, and try it in a copy.
+        text: I won't swap out a whole project right away. I'll decide how much I need for what I want to do, and try it in a copy.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -259,8 +259,8 @@ scenes:
           - moko
         anchor: remix-source__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Once I know why I'm reusing something, I can narrow down what to check.
+          I'll check for myself what I touched and what happened.
+          If I know why I'm reusing something, there's less to check. So easy!
         waitFor: advance
     - goto: remix-permission__motivation
   remix-permission__motivation:
@@ -289,19 +289,19 @@ scenes:
         styles:
           - moko
         anchor: remix-permission__want
-        text: If something is public, can I rename it and hand it out as I like? If I called Grandma's recipe "Moko's Special" without asking, she'd be cross.
+        text: If something is public, can I just rename it and hand it out? If I called Grandma's recipe "Moko's Special", she'd be cross.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-permission__clarify
-        text: So you want to tell being able to see something from knowing the terms for changing and redistributing it?
+        text: You noticed something important. So you want to tell being able to see something from knowing the terms for changing and redistributing it?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-permission__answer
-        text: Yes. I want to check the star image and the code separately.
+        text: Yeah. I want to check the star image and the code separately.
         waitFor: advance
     - goto: remix-permission__feature
   remix-permission__feature:
@@ -330,7 +330,7 @@ scenes:
         styles:
           - pura
         anchor: remix-permission__capability
-        text: You can check the source, the terms of use and the record of changes for the code and for each image.
+        text: That matters. Here you will learn to check the source, the terms of use and the record of changes for the code and for each image.
         waitFor: advance
     - Moko.say:
         styles:
@@ -343,7 +343,7 @@ scenes:
           - pura
         anchor: remix-permission__feature-1
         text:
-          - "First check the terms of use of the original project and its assets. "
+          - "That alone does not settle it. First, please check the terms of use of the original project and its assets. "
           - span:
               text: Naming the author
               style: keyword
@@ -361,13 +361,13 @@ scenes:
         styles:
           - pura
         anchor: remix-permission__feature-2
-        text: The practice star in this course was made for it. If you bring in a sound from another project, check the terms for that sound too.
+        text: The practice star in this course was made for it. If you bring in a sound from another project, please check the terms for that sound too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-permission__how
-        text: I want to try "Check where it comes from" for myself. What do I use, and what should I check?
+        text: I'll do "Check where it comes from" properly, too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: remix-permission__practice
   remix-permission__practice:
@@ -397,31 +397,31 @@ scenes:
           - pura
         anchor: remix-permission__prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First compare them inside the lesson sprite only. If you move something to another project, save the one you're copying to as well.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First, please compare them inside the lesson sprite only. If you move something to another project, save the one you are copying to as well.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-permission__practice-0
-        text: Open the README, NOTICE and license of this material, and find where the sources of the code and images are written.
+        text: Please open the README, NOTICE and license of this material, and find where the sources of the code and images are written.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-permission__practice-1
-        text: The star in this material is generated from an SVG inside the build script. I won't assume that other assets, such as the pictures of Pura and Moko, are treated the same way. I'll read the note for each.
+        text: It says the star in this material is generated from an SVG inside the build script. But I won't assume the pictures of Pura and Moko and the rest are treated the same way. I'll read the note for each.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-permission__practice-2
-        text: For each asset you bring in, note the author, where you got it, the license, the credits you must show, and what you changed.
+        text: For each asset you bring in, please note the author, where you got it, the license, the credits you must show, and what you changed.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-permission__practice-3
-        text: If I can't find the terms, I won't assume it's allowed just because it's public. I'll choose another asset, or ask whoever provides it.
+        text: What if I can't find the terms? Being public doesn't mean it's allowed. I'll choose another asset, or ask whoever provides it.
         waitFor: advance
     - goto: remix-permission__more
   remix-permission__more:
@@ -454,25 +454,25 @@ scenes:
           Which would you try here?
           A: Write only the name of the project's author
           B: Read the terms of use for each asset
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-permission__explanation
-        text: B. Check the terms for the assets inside the project too, and keep the credits it needs.
+        text: The answer is B. Please check the terms for the assets inside the project too, and keep the credits it needs.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-permission__caution-0
-        text: Don't apply the terms of this material to sounds or images from other projects. Check the source of each asset.
+        text: One more important thing. Please do not apply the terms of this material to sounds or images from other projects. Check the source of each asset.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-permission__caution-1
-        text: Writing a credit doesn't always meet all the terms of use. I'll also read the conditions about how to distribute and change it.
+        text: Writing a credit doesn't always meet all the terms of use. I'll also read the conditions about how to distribute it and whether I can change it.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -480,8 +480,8 @@ scenes:
           - moko
         anchor: remix-permission__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          I'll check the terms for the assets inside the project too, and keep the credits it needs.
+          I'll check for myself what I touched and what happened.
+          I check the terms for each asset inside the project, too. The credits it needs stay in.
         waitFor: advance
     - goto: remix-dependencies__motivation
   remix-dependencies__motivation:
@@ -510,19 +510,19 @@ scenes:
         styles:
           - moko
         anchor: remix-dependencies__want
-        text: I copied just the definition, and the stars stayed there and never disappeared. It's as if they forgot the way home.
+        text: I copied just the definition, and the stars stayed there and never disappeared. Why? Did they forget the way home?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-dependencies__clarify
-        text: So you want to see if you left behind another hat or some data the movement needs?
+        text: Poor lost stars. So you want to see if you left behind another hat or some data the movement needs?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-dependencies__answer
-        text: Yes. I want to find the scripts it needs besides the definition.
+        text: Yeah. I want to find what it needs besides the definition.
         waitFor: advance
     - goto: remix-dependencies__feature
   remix-dependencies__feature:
@@ -551,20 +551,20 @@ scenes:
         styles:
           - pura
         anchor: remix-dependencies__capability
-        text: You can find the variables, assets, messages and extensions that the blocks use.
+        text: Let us look together. Here you will learn to find the variables, assets, messages and extensions that the blocks use.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-dependencies__feature-0
-        text: I moved just the script, and now no stars appear!
+        text: I moved just the script, and now no stars appear! It's a curry without the curry sauce.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-dependencies__feature-1
         text:
-          - "Look at these in turn: "
+          - "Let us check the ingredients. Please look at these in turn: "
           - span:
               text: the block's definition, variables, messages and costumes
               style: keyword
@@ -578,19 +578,19 @@ scenes:
         styles:
           - pura
         anchor: remix-dependencies__feature-2
-        text: In this example, you can look for the definition of "line up stars" and the call from the G key as a pair.
+        text: By the way, in this example, you can look for the definition of "line up stars" and the call from the G key as a pair.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-dependencies__feature-3
-        text: Following the diagram, I can see that I need not just the call, but the definition and the clone script too.
+        text: I followed the diagram. It needs not just the call, but the definition and the clone script too. That's quite a big family.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-dependencies__how
-        text: I want to try "Look for connections" for myself. What do I use, and what should I check?
+        text: I want to try "Look for connections", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: remix-dependencies__practice
   remix-dependencies__practice:
@@ -620,7 +620,7 @@ scenes:
           - pura
         anchor: remix-dependencies__prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First compare them inside the lesson sprite only. If you move something to another project, save the one you're copying to as well.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First, please compare them inside the lesson sprite only. If you move something to another project, save the one you are copying to as well.
         waitFor: advance
     - Pura.say:
         styles:
@@ -628,7 +628,7 @@ scenes:
         anchor: remix-dependencies__practice-0
         point:
           block: call
-        text: Go from the call in G to the definition, and check the count, the spacing, the variable "stars shown" and the star costume.
+        text: Please go from the call in G to the definition, and check the count, the spacing, the variable "stars shown" and the star costume.
         figure:
           asset: blocks_dependencies_define
           alt: The G script is at the top, with "line up stars 5 60" outlined in red. Below is the definition "line up stars", with the three blocks that set stars shown, last count and last spacing outlined in red.
@@ -638,7 +638,7 @@ scenes:
         styles:
           - moko
         anchor: remix-dependencies__practice-1
-        text: I'll read the "when I start as a clone" hat too. Showing, waiting and deleting are in a separate script from the definition.
+        text: I read the "when I start as a clone" hat too. Showing, waiting and deleting are in a separate script from the definition. So that's why I left them behind!
         figure:
           asset: blocks_dependencies_clone
           alt: The "when I start as a clone" script. The hat, "show", "wait 1.8 seconds" and "delete this clone" are outlined in red.
@@ -648,7 +648,7 @@ scenes:
         styles:
           - pura
         anchor: remix-dependencies__practice-2
-        text: Also check that the variable "is clone" is used in the condition that stops the clones from running it again themselves.
+        text: Please also check that the variable "is clone" is used in the condition that stops the clones from running it again themselves. Without that condition, copies would make copies and... excuse me, let us move on.
         figure:
           asset: blocks_dependencies_flag
           alt: The G script is at the top, with the condition "is clone = 0" outlined in red. Below is the "when I start as a clone" script, with "set is clone to 1" outlined in red.
@@ -658,7 +658,7 @@ scenes:
         styles:
           - moko
         anchor: remix-dependencies__practice-3
-        text: I'll list the data and scripts it needs. This example uses only standard blocks, but in other projects I'd also count special extensions and backdrops as things it depends on.
+        text: I'll list the data and scripts it needs, like a shopping list. This example uses only standard blocks. In other projects, special extensions and backdrops count as things it depends on, too.
         waitFor: advance
     - broadcastMessageAndWait: remix-dependencies__check lesson action
     - goto: remix-dependencies__more
@@ -692,25 +692,25 @@ scenes:
           Which would you try here?
           A: Look at how the definition and inputs connect
           B: Move just the call you can see
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-dependencies__explanation
-        text: A. Before you move something, make a list of what it needs to work.
-        waitFor: advance
-    - Pura.say:
-        styles:
-          - pura
-        anchor: remix-dependencies__caution-0
-        text: Even if a variable has the same name, it can be used in different places depending on whether it's for one sprite or for all sprites.
+        text: The answer is A. Before you move something, please make a list of what it needs to work.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
+        anchor: remix-dependencies__caution-0
+        text: If a variable has the same name, I can use it anywhere, right? ...Oh, it depends on whether it's for one sprite or for all sprites.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
         anchor: remix-dependencies__caution-1
-        text: In other courses that use messages, their names have an identifier added. If I remove it to join up with an existing project, I'll check that the right scripts send and receive them.
+        text: Exactly. Please also note that in other courses that use messages, their names have an identifier added. If you remove it to join up with an existing project, please check that the right scripts send and receive them.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -718,8 +718,8 @@ scenes:
           - moko
         anchor: remix-dependencies__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Before I move something, I'll make a list of what it needs to work.
+          I'll check for myself what I touched and what happened.
+          Before I move something, I list what it needs. Going back for forgotten things is a pain.
         waitFor: advance
     - goto: remix-transfer__motivation
   remix-transfer__motivation:
@@ -748,19 +748,19 @@ scenes:
         styles:
           - moko
         anchor: remix-transfer__want
-        text: When I took it to another project, I lost track of what had changed. It's like moving house and forgetting what you put in which box.
+        text: I took it to another project, and lost track of what had changed. It's like moving house and forgetting what you put in which box.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-transfer__clarify
-        text: So you want to check that it was copied without changing how it works, before you start changing it?
+        text: Labels on the boxes would help. So you want to check that it was copied without changing how it works, before you start changing it?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-transfer__answer
-        text: Yes. I want to see if the original five stars work the same way.
+        text: Yeah. I want to see if the original five stars work the same way in their new home.
         waitFor: advance
     - goto: remix-transfer__feature
   remix-transfer__feature:
@@ -789,24 +789,24 @@ scenes:
         styles:
           - pura
         anchor: remix-transfer__capability
-        text: You can copy or move a sprite in small steps, and check that it works as before in its new place.
+        text: Certainly. Here you will learn to copy or move a sprite in small steps, and check that it works as before in its new place.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-transfer__feature-0
-        text: Once it's copied, let's change all the numbers and colors!
+        text: It's copied! Right, let's change all the numbers and colors in one go!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-transfer__feature-1
         text:
-          - "First, "
+          - "Please wait just a little. First, "
           - span:
               text: run it under the same conditions as the original
               style: keyword
-          - . If something is different right after the move, you can look for what was missed in the copy. If it's the same, go on to your changes.
+          - . If something is different right after the move, you can look for what was missed in the copy. If it is the same, you can go on to your changes.
         figure:
           asset: figure_remix_transfer
           alt: A diagram about moving a little at a time
@@ -816,13 +816,13 @@ scenes:
         styles:
           - pura
         anchor: remix-transfer__feature-2
-        text: Duplicate the lesson sprite and give it another name, then click the G script in the copy and compare it with the original.
+        text: Please duplicate the lesson sprite and give it another name, then click the G script in the copy and compare it with the original.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-transfer__how
-        text: I want to try "Move a little at a time" for myself. What do I use, and what should I check?
+        text: OK. I'll try "Move a little at a time", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: remix-transfer__practice
   remix-transfer__practice:
@@ -852,20 +852,20 @@ scenes:
           - pura
         anchor: remix-transfer__prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First compare them inside the lesson sprite only. If you move something to another project, save the one you're copying to as well.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First, please compare them inside the lesson sprite only. If you move something to another project, save the one you are copying to as well.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-transfer__practice-0
         point: sprite.list
-        text: Duplicate the lesson sprite, or export it as a sprite and load it into another practice project. Save the original project and the one you're copying to first.
+        text: Please save the original project and the one you are copying to first. Then duplicate the lesson sprite, or export it as a sprite and load it into another practice project.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-transfer__practice-1
-        text: I'll give the copied sprite a name that shows which version it came from. Then I'll run the G script from the code area.
+        text: I'll give the copied sprite a name that shows which version it came from. That's the label on the box. Then I run the G script from the code area!
         figure:
           asset: result_transfer_practice_1
           alt: The hat of the G script is outlined in red. Right after running it, five stars are lined up. After 1.8 seconds, there are no stars.
@@ -875,7 +875,7 @@ scenes:
         styles:
           - pura
         anchor: remix-transfer__practice-2
-        text: Check that there are 5 stars with a spacing of 60 that disappear after about 1.8 seconds, and check where the variables belong. Read whether the definition and the clone hat it needs are still there.
+        text: Please check that there are 5 stars with a spacing of 60 that disappear after about 1.8 seconds, and check where the variables belong. Please also read whether the definition and the clone hat it needs are still there.
         figure:
           asset: blocks_transfer_check
           alt: 'From the top: the G script, the definition "line up stars" and the "when I start as a clone" script. "line up stars 5 60", the define hat, the clone hat and "wait 1.8 seconds" are outlined in red.'
@@ -885,7 +885,7 @@ scenes:
         styles:
           - moko
         anchor: remix-transfer__practice-3
-        text: I'll check that I haven't set off any other sprites in the project I copied to. Once it works the same, I'll start the next change.
+        text: I'll check that I haven't set off any other sprites in the project I copied to, too. Once it works the same, I can finally start the next change!
         waitFor: advance
     - goto: remix-transfer__more
   remix-transfer__more:
@@ -918,25 +918,25 @@ scenes:
           Which would you try here?
           A: Copy it and change how it works at the same time
           B: Check how it works right after the move
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-transfer__explanation
-        text: B. If you get it working the same first, it's easier to look into the effects of later changes.
+        text: The answer is B. If you get it working the same first, it is easier to look into the effects of later changes.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-transfer__caution-0
-        text: If you press G on the keyboard, the original and the copy may both react. While you compare, click the script you want to run.
+        text: Please note that if you press G on the keyboard, the original and the copy may both react. While you compare, please click the script you want to run.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-transfer__caution-1
-        text: If there are variables, messages or costumes with the same name, I'll check that it uses the ones I meant.
+        text: What if there are variables, messages or costumes with the same name? I'll check which one it uses, and that it's the one I meant.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -944,8 +944,8 @@ scenes:
           - moko
         anchor: remix-transfer__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          If I get it working the same first, it's easier to look into the effects of later changes.
+          I'll check for myself what I touched and what happened.
+          Get it working the same first. Then when I change something, I can tell what it did!
         waitFor: advance
     - goto: remix-adapt__motivation
   remix-adapt__motivation:
@@ -974,19 +974,19 @@ scenes:
         styles:
           - moko
         anchor: remix-adapt__want
-        text: "I changed the number of stars, the spacing and the color, and now I can't tell what I learned from the original. It's like a curry with everything in it: you can't tell what it tastes of."
+        text: "I changed the number of stars, the spacing and the color, and now I can't tell what I learned from the original. It's like a curry with everything in it: what's it even supposed to taste of?"
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-adapt__clarify
-        text: So first you want to change just the count, and check that you can use the same definition?
+        text: Putting everything in makes it hard. So first you want to change just the count, and check that you can use the same definition?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-adapt__answer
-        text: Yes. I want to compare the five from G with the three from H.
+        text: Yeah, that. I want to compare the five from G with the three from H.
         waitFor: advance
     - goto: remix-adapt__feature
   remix-adapt__feature:
@@ -1015,20 +1015,20 @@ scenes:
         styles:
           - pura
         anchor: remix-adapt__capability
-        text: You can keep the original, change one input, and explain the difference your change makes.
+        text: Certainly. Here you will learn to keep the original, change one input, and explain the difference your change makes.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-adapt__feature-0
-        text: In my project, three stars would be fine.
+        text: Three stars will do for my project. Rebuilding the script that lines them up sounds like a pain.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-adapt__feature-1
         text:
-          - "If the definition can be shared, first "
+          - "You do not have to rebuild it. If the definition can be shared, first "
           - span:
               text: change only the inputs of the call
               style: keyword
@@ -1042,13 +1042,13 @@ scenes:
         styles:
           - pura
         anchor: remix-adapt__feature-2
-        text: Take the copy you compared using the same inputs, and change just the count. You get three stars, and the spacing stays the same.
+        text: Please take the copy you compared using the same inputs, and change just the count. You get three stars, and the spacing stays the same.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-adapt__how
-        text: I want to try "Change one thing and try it" for myself. What do I use, and what should I check?
+        text: I want to try "Change one thing and try it", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: remix-adapt__practice
   remix-adapt__practice:
@@ -1078,7 +1078,7 @@ scenes:
           - pura
         anchor: remix-adapt__prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First compare them inside the lesson sprite only. If you move something to another project, save the one you're copying to as well.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First, please compare them inside the lesson sprite only. If you move something to another project, save the one you are copying to as well.
         waitFor: advance
     - Pura.say:
         styles:
@@ -1086,7 +1086,7 @@ scenes:
         anchor: remix-adapt__practice-0
         point:
           block: key
-        text: Show five stars with the G script, and check that last count is 5 and last spacing is 60.
+        text: Please show five stars with the G script, and check that last count is 5 and last spacing is 60.
         figure:
           asset: result_adapt_practice_0
           alt: The call in G is outlined in red. Five stars are lined up on the stage, last count is 5 and last spacing is 60.
@@ -1098,7 +1098,7 @@ scenes:
         anchor: remix-adapt__practice-1
         point:
           block: hkey
-        text: I'll run the H script once the stars are gone. Last count becomes 3, and last spacing is 60.
+        text: I wait until the stars are gone... then run the H script! Last count became 3, and last spacing is 60.
         figure:
           asset: result_adapt_practice_1
           alt: The call in H is outlined in red. Three stars are lined up on the stage, last count is 3 and last spacing is 60.
@@ -1110,7 +1110,7 @@ scenes:
         anchor: remix-adapt__practice-2
         point:
           block: def
-        text: Check that G and H call the same definition, and that only the first input is different.
+        text: Please check that G and H call the same definition, and that only the first input is different. Sharing one definition like this is so neat that... yes, please see for yourself.
         figure:
           asset: blocks_adapt_compare
           alt: 'From the top: the G script, the H script and the hat of the definition "line up stars". "line up stars 5 60", "line up stars 3 60" and the define hat are outlined in red.'
@@ -1123,7 +1123,7 @@ scenes:
         point:
           block: hcall
           input: count
-        text: If I change my idea further, I'll change only H, and keep G as the one to compare with. I'll note the reason for the change and the result.
+        text: If I want to change my idea further, I'll change only H. G is the one to compare with, so hands off. I'll note why I changed it and the result, too.
         figure:
           asset: result_adapt_practice_3
           alt: The call in G still has 5. The first value in the call in H is now 2, outlined in red. G gives five stars, and H gives two.
@@ -1160,25 +1160,25 @@ scenes:
           Which would you try here?
           A: Choose one input you want to change
           B: Rebuild the script that lines them up as well
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-adapt__explanation
-        text: A. If you keep inputs and the script apart, it's easier to fit it to your own needs.
+        text: The answer is A. If you keep inputs and the script apart, it is easier to fit it to your own needs.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-adapt__caution-0
-        text: Even if you change only an input, other conditions change, such as reaching the edge of the screen or the largest number that fits. Run it again instead of relying on what you checked before.
+        text: Please note that even if you change only an input, other conditions change, such as reaching the edge of the screen or the largest number that fits. Run it again instead of relying on what you checked before.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-adapt__caution-1
-        text: I'll note the source of the original separately from the parts I added or changed.
+        text: I'll write down the source of the original, too. The parts I added or changed go in a separate note.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -1186,8 +1186,8 @@ scenes:
           - moko
         anchor: remix-adapt__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          If I keep inputs and the script apart, it's easier to fit it to my own needs.
+          I'll check for myself what I touched and what happened.
+          With inputs and the script apart, one small change makes it mine!
         waitFor: advance
     - goto: remix-credit__motivation
   remix-credit__motivation:
@@ -1216,19 +1216,19 @@ scenes:
         styles:
           - moko
         anchor: remix-credit__want
-        text: When I hand over a project I've changed, I want people to know who made the original and what I changed. I'd like to pass the baton with a name tag on it.
+        text: When I hand over a project I've changed, I want people to know who made the original and what I changed. Like passing the baton with a name tag on it.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-credit__clarify
-        text: So besides the credits, you want to note what to try, and how, to see the difference?
+        text: That is a lovely idea. So besides the credits, you want to note what to try, and how, to see the difference?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-credit__answer
-        text: Yes. I want to write how to compare G and H, too.
+        text: Yeah. I want to write how to compare G and H, too. Answering questions later would be a pain.
         waitFor: advance
     - goto: remix-credit__feature
   remix-credit__feature:
@@ -1257,20 +1257,20 @@ scenes:
         styles:
           - pura
         anchor: remix-credit__capability
-        text: You can put together the source, terms of use, changes and how to reproduce it, so that the next person can check.
+        text: That will help the next person. Here you will learn to put together the source, terms of use, changes and how to reproduce it, so that the next person can check.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-credit__feature-0
-        text: If I write "The stars are pretty", will people understand?
+        text: If I write "The stars are pretty", will people understand? It's nice and short.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-credit__feature-1
         text:
-          - "Write "
+          - "It is short, but it needs a little more. Please write "
           - span:
               text: what you borrowed, what you changed and how to try it
               style: keyword
@@ -1284,13 +1284,13 @@ scenes:
         styles:
           - pura
         anchor: remix-credit__feature-2
-        text: If you write "Copied the practice stars. H shows three, G shows the original five. See the enclosed NOTICE for the source", others can reproduce it.
+        text: For example, if you write "Copied the practice stars. H shows three, G shows the original five. See the enclosed NOTICE for the source", others can reproduce it.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-credit__how
-        text: I want to try "Hand it to the next person" for myself. What do I use, and what should I check?
+        text: Oh, that's still short. I want to try "Hand it to the next person", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: remix-credit__practice
   remix-credit__practice:
@@ -1320,19 +1320,19 @@ scenes:
           - pura
         anchor: remix-credit__prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First compare them inside the lesson sprite only. If you move something to another project, save the one you're copying to as well.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First, please compare them inside the lesson sprite only. If you move something to another project, save the one you are copying to as well.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-credit__practice-0
-        text: Sort out the source, the license and the NOTICE and other files to enclose, and put them where people can read them from what you distribute.
+        text: Please sort out the source, the license and the NOTICE and other files to enclose, and put them where people can read them from what you distribute.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-credit__practice-1
-        text: "I'll write the changes: \"G shows the original 5, and H shows the 3 I changed it to. The spacing of 60 and the time before they disappear are the same.\""
+        text: "Here's how I'll write the changes: \"G shows the original 5, and H shows the 3 I changed it to. The spacing of 60 and the time before they disappear are the same.\" How's that?"
         figure:
           asset: blocks_credit_gh
           alt: The G script is at the top with "line up stars 5 60", and the H script is below with "line up stars 3 60", both outlined in red. The spacing of 60 is the same.
@@ -1342,7 +1342,7 @@ scenes:
         styles:
           - pura
         anchor: remix-credit__practice-2
-        text: In a freshly opened copy, run G and H in turn, and check the results you wrote once more.
+        text: That is very clear. Now, in a freshly opened copy, please run G and H in turn, and check the results you wrote once more.
         figure:
           asset: result_credit_practice_2
           alt: After running G there are five stars, and after running H there are three. The spacing is 60 for both.
@@ -1352,7 +1352,7 @@ scenes:
         styles:
           - moko
         anchor: remix-credit__practice-3
-        text: I'll tell people which editor and extensions they need, what to do first, and which environments I haven't checked. I won't leave out the separate sources of the images and the code.
+        text: I'll also write which editor and extensions people need, what to do first, and which environments I haven't checked. The images and the code have separate sources, so I won't leave them out.
         waitFor: advance
     - goto: remix-credit__more
   remix-credit__more:
@@ -1385,25 +1385,25 @@ scenes:
           Which would you try here?
           A: Write only what you think of how it looks
           B: Write the source, the changes and the steps
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-credit__explanation
-        text: B. Hand it over so that the next person can check the original and change it themselves.
+        text: The answer is B. Please hand it over so that the next person can check the original and change it themselves.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: remix-credit__caution-0
-        text: Don't write what the original author intended or approved as a fact if you haven't checked. Naming a source isn't the same as having a recommendation or approval.
+        text: One more important thing. Please do not write what the original author intended or approved as a fact if you have not checked. Naming a source is not the same as having a recommendation or approval.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: remix-credit__caution-1
-        text: If I keep editing the copy, I'll also update the notes on what I changed and what I tested.
+        text: If I keep editing the copy, I need to update the notes on what I changed and what I tested, too. Old notes would only confuse the next person.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -1411,8 +1411,8 @@ scenes:
           - moko
         anchor: remix-credit__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          I'll hand it over so that the next person can check the original and change it themselves.
+          I'll check for myself what I touched and what happened.
+          The next person can find the original and change it too. Anyone would be happy to get that!
         waitFor: advance
 bubbleStyles:
   pura:

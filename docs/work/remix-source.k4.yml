@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "この星を自分の作品へ使いたいけれど、全部コピーすればよいのか迷った。星だけほしいのに、家ごと引っ越してくるのは大げさだよね。"
+        text: "この星、ぼくの作品で使いたい。全部コピーすればいいの？ でも、星だけほしいのに家ごと引っ越してくるのは、大げさだよね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 欲しいのは星の絵だけかな。それとも並べて消す動きも必要かな？
+        text: "身軽にいきましょう。欲しいのは星の絵だけですか。それとも、並べて消す動きも必要でしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: 絵と、個数を変えて横に並べる動きが欲しい。
+        text: "絵と、個数を変えて横に並べる動き。両方ほしい！"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,24 +58,24 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 再利用したい見た目と処理を分け、取り込む範囲を決められます。
+        text: "分かりました。ここでは、再利用したい見た目と処理を分け、取り込む範囲を決められるようになります。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: 星の列、気に入った！ スプライトごと使う？
+        text: "星の列、気に入った！ おだんごみたい。選ぶのめんどくさいから、スプライトごと使う？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
-          - "まず何が欲しいか決めよう。"
+          - "まず何が欲しいか決めましょう。"
           - span: {text: "星の絵", style: keyword}
           - "、"
           - span: {text: "星が並ぶ処理", style: keyword}
           - "、列を置くという"
           - span: {text: "アイデア", style: keyword}
-          - "はそれぞれ別に扱えるよ。"
+          - "は、それぞれ別に扱えますよ。"
         figure:
           asset: figure_remix_source
           alt: "使うものを決めるの説明図"
@@ -84,12 +84,12 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-2
-        text: 同じ絵で動きを試すならコスチュームも使う。自分の絵で動きだけ使うなら、処理とその入力を見よう。
+        text: "同じ絵で動きを試すなら、コスチュームも使います。自分の絵で動きだけ使うなら、処理とその入力を見てください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「使うものを決める」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「使うものを決める」、ぼくもやってみたい。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -103,13 +103,13 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。Gは原案の五つ、Hは変更案の三つの星を並べます。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておいてくださいね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
         point: {block: key}
-        text: Gのかたまりをクリックし、五つの星が並んで消える動きを確認しよう。
+        text: "Gのかたまりをクリックし、五つの星が並んで消える動きを確認してください。"
         figure:
           asset: result_source_practice_0
           alt: "Gのかたまりと、実行した後のステージ。五つの星が横に並ぶ。"
@@ -119,7 +119,7 @@ scenes:
         styles: [moko]
         anchor: practice-1
         point: {block: def}
-        text: コスチュームの星の絵と、定義「星を並べる」の処理を別々に読むね。
+        text: "コスチュームの星の絵と、定義「星を並べる」の処理は、別々に読むね。……ほんとだ、別の場所に入ってる。"
         figure:
           asset: blocks_source_define
           alt: "定義「星を並べる」の台本。隠す、変数の初期化、x座標-160へ移動の後、個数だけ繰り返してクローンを作り、x座標を間隔ずつ変えます。定義の帽子が赤い枠で囲まれています。"
@@ -128,13 +128,13 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: practice-2
-        text: 自分の作品で必要なものを「星の画像、定義、呼び出し、クローンの表示と削除」と書き出そう。
+        text: "自分の作品で必要なものを、「星の画像、定義、呼び出し、クローンの表示と削除」と書き出してください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-3
         point: {block: hkey}
-        text: Hも実行して三つになることを確認するね。同じ絵と定義に違う個数を渡せるので、必要な変更を小さくできる。
+        text: "Hも実行したら、ちゃんと三つ！ 同じ絵と定義に、違う個数を渡せるんだ。変えるとこがちょっとで済むの、助かる。"
         figure:
           asset: result_source_practice_3
           alt: "Hのかたまりの呼び出しの値3が赤い枠で囲まれている。ステージに星が三つ並ぶ。"
@@ -152,33 +152,33 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          この場面で試すなら、どちら？
+          この場面で試すなら、どちらでしょうか？
           A：使いたい要素を一つ選ぶ
           B：全部を取り込んでから考える
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: A。再利用の目的が決まると、確認する範囲を絞れる。
+        text: "答えはAです。再利用の目的が決まると、確認する範囲を絞れます。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: 画面に見えている絵だけでは、処理の依存は分からない。変数・メッセージ・拡張も確認する。
+        text: "念のため、画面に見えている絵だけでは、処理の依存は分かりません。変数・メッセージ・拡張も確認してくださいね。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: 最初から元の作品全体を置き換えず、目的に必要な範囲を決めて複製で試す。
+        text: "いきなり元の作品を丸ごと置き換えたりしないよ。要る分だけ決めて、複製のほうで試す。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          再利用の目的が決まると、確認する範囲を絞れる。
+          触った場所と結果は、自分で確かめるね。
+          何のために使うか決めとけば、調べるとこが減る。楽ちん！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

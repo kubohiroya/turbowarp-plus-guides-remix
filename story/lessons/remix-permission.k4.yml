@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "公開されている素材なら、自由に名前を変えて配ってもよいのかな。おばあちゃんのレシピを勝手に『モコ特製』って呼んだら怒られるよね。"
+        text: "公開されてる素材なら、勝手に名前を変えて配ってもいいの？ おばあちゃんのレシピを『モコ特製』って呼んだら、怒られるよね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 見られることと、再配布や変更の条件が分かることを区別したいのかな？
+        text: "よいところに気づきましたね。見られることと、再配布や変更の条件が分かることを区別したい、ということでしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: そう。星の画像とコードの情報を、別々に確認したい。
+        text: "そう。星の画像とコードは、別々に確認したい。"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,22 +58,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: コードと画像それぞれの出典・利用条件・変更の記録を確認できます。
+        text: "大切なことです。ここでは、コードと画像それぞれの出典・利用条件・変更の記録を確認できるようになります。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: 借りた絵に作者名を書けば、もう配っていい？
+        text: "借りた絵に作者名を書いとけば、もう配っていいの？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
-          - "まず元の作品と素材の利用条件を確かめよう。"
+          - "それだけでは決められません。まず元の作品と素材の利用条件を確かめましょう。"
           - span: {text: "作者の表示", style: keyword}
           - "と、"
           - span: {text: "改変・再配布", style: keyword}
-          - "が許される条件はそれぞれ確認するよ。"
+          - "が許される条件は、それぞれ確認してください。"
         figure:
           asset: figure_remix_permission
           alt: "出典を確かめるの説明図"
@@ -82,12 +82,12 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-2
-        text: この講座の練習用の星は制作した素材。別の作品から音を持ってきたら、その音の条件も確かめる。
+        text: "この講座の練習用の星は制作した素材です。別の作品から音を持ってきたら、その音の条件も確かめてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「出典を確かめる」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「出典を確かめる」、ぼくもちゃんとやる。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -101,27 +101,27 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。Gは原案の五つ、Hは変更案の三つの星を並べます。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておいてくださいね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
-        text: 教材のREADME・NOTICE・ライセンスを開き、コードと画像の出典がどこに書かれているか確認しよう。
+        text: "教材のREADME・NOTICE・ライセンスを開き、コードと画像の出典がどこに書かれているか確認してください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
-        text: この教材の星は、ビルドスクリプト内のSVGから生成しているね。プラとモコの画像など他の素材と同じ扱いだと決めず、それぞれの記載を読む。
+        text: "この教材の星は、ビルドスクリプト内のSVGから生成してるって。でも、プラとモコの画像とかも同じ扱いだって決めつけないで、一つずつ書いてあることを読むね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
-        text: 持ち込む素材について、作者、入手元、ライセンス、必要な表示、変更した箇所をメモしよう。
+        text: "持ち込む素材については、作者、入手元、ライセンス、必要な表示、変更した箇所をメモしてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: 条件が見つからない場合は、公開されているだけで許可されたと考えず、別の素材を選ぶか提供元へ確認するね。
+        text: "条件が見つからなかったら？ 公開されてるだけじゃ、許可されたことにはならないよね。別の素材を選ぶか、提供元に確認する。"
         waitFor: advance
     - goto: more
   more:
@@ -135,33 +135,33 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          この場面で試すなら、どちら？
+          この場面で試すなら、どちらでしょうか？
           A：作品の作者名だけ書く
           B：素材ごとに利用条件を読む
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: B。作品に含まれる素材の条件も確認し、必要な表示を残そう。
+        text: "答えはBです。作品に含まれる素材の条件も確認し、必要な表示を残しましょう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: この教材の条件を、他の作品から持ってきた音や画像へ流用しない。素材ごとの出典を確認する。
+        text: "大事なことなので、もう一つ。この教材の条件を、他の作品から持ってきた音や画像へ流用しないでください。素材ごとの出典を確認しましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: クレジットを書くだけで、すべての利用条件を満たせるとは限らない。配布形式や変更の条件も読む。
+        text: "クレジットを書いただけで、利用条件を全部満たせるとは限らないんだね。どんな形で配るか、変えていいか、その条件も読む。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          作品に含まれる素材の条件も確認し、必要な表示を残そう。
+          触った場所と結果は、自分で確かめるね。
+          作品の中の素材も、一つずつ条件を見る。必要な表示は、消さないで残す。
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

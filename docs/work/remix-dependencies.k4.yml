@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "定義だけコピーしたら、星が消えずに残ってしまった。星が帰り道を忘れちゃったみたい。"
+        text: "定義だけコピーしたら、星が消えずに残っちゃった。なんで？ 帰り道を忘れちゃったのかな。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 動きに必要な別の帽子やデータを取り落としていないか調べたいのかな？
+        text: "迷子の星ですね。動きに必要な別の帽子やデータを取り落としていないか、調べたいということでしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: うん。定義以外に必要な処理を見つけたい。
+        text: "うん。定義のほかに何が要るのか、見つけたい。"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,19 +58,20 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: ブロックが参照する変数・素材・メッセージ・拡張を洗い出せます。
+        text: "ご一緒に探しましょう。ここでは、ブロックが参照する変数・素材・メッセージ・拡張を洗い出せるようになります。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: 処理だけ移したら星が出なくなった！
+        text: "処理だけ移したら、今度は星が出なくなった！ ルウを入れ忘れたカレーだ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
+          - "材料を確かめましょう。"
           - span: {text: "ブロックの定義、変数、メッセージ、コスチューム", style: keyword}
-          - "を順に見よう。呼び出し側の処理だけを持っていくと、残りが必要なことがある。"
+          - "を順に見てください。呼び出し側の処理だけを持っていくと、残りが必要なことがあります。"
         figure:
           asset: figure_remix_dependencies
           alt: "つながりを探すの説明図"
@@ -79,17 +80,17 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-2
-        text: この例なら「星を並べる」の定義と G キーからの呼び出しを組にして探せるよ。
+        text: "ちなみに、この例なら「星を並べる」の定義と G キーからの呼び出しを、組にして探せますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-3
-        text: 図をたどると、呼び出しだけでなく、定義とクローンの処理も要ると分かるね。
+        text: "図をたどってみたよ。呼び出しだけじゃなくて、定義とクローンの処理も要るんだ。けっこう大家族だね。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「つながりを探す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「つながりを探す」、ぼくもやってみたい。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -103,13 +104,13 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。Gは原案の五つ、Hは変更案の三つの星を並べます。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておいてくださいね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
         point: {block: call}
-        text: Gの呼び出しから定義へ進み、個数・間隔・表示した数の変数と、星のコスチュームを確認しよう。
+        text: "Gの呼び出しから定義へ進み、個数・間隔・表示した数の変数と、星のコスチュームを確認してください。"
         figure:
           asset: blocks_dependencies_define
           alt: "上はGの台本で「星を並べる 5 60」が赤い枠、下は定義「星を並べる」で、表示した数・最後の個数・最後の間隔を決める三つのブロックが赤い枠です。"
@@ -118,7 +119,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-1
-        text: 「クローンされたとき」の帽子も読むね。表示、待機、削除の処理は、定義と別のかたまりにある。
+        text: "「クローンされたとき」の帽子も読んだよ。表示、待機、削除の処理は、定義と別のかたまりにいた。だから置いてきちゃったのか！"
         figure:
           asset: blocks_dependencies_clone
           alt: "「クローンされたとき」の台本。帽子と「表示する」「1.8秒待つ」「このクローンを削除する」が赤い枠で囲まれています。"
@@ -127,7 +128,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: practice-2
-        text: クローンかの変数が、クローン自身による再実行を防ぐ条件に使われていることも確認しよう。
+        text: "クローンかの変数が、クローン自身による再実行を防ぐ条件に使われていることも確認してください。この条件がないと分身が分身を……失礼、先へ進みましょう。"
         figure:
           asset: blocks_dependencies_flag
           alt: "上はGの台本で条件「クローンか＝0」が赤い枠、下は「クローンされたとき」の台本で「クローンかを1にする」が赤い枠です。"
@@ -136,7 +137,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: 必要なデータとスクリプトを一覧にするね。この例は標準ブロックだけだが、他の作品では専用拡張や背景も依存に含める。
+        text: "要るデータとスクリプト、買い物メモみたいに一覧にするね。この例は標準ブロックだけ。でもほかの作品なら、専用拡張や背景も依存に入れる。"
         waitFor: advance
     - broadcastMessageAndWait: 講座の操作を確かめる
     - goto: more
@@ -151,33 +152,33 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          この場面で試すなら、どちら？
+          この場面で試すなら、どちらでしょうか？
           A：定義と入力のつながりを見る
           B：見えた呼び出しだけ移す
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: A。移す前に、動かすために必要なものをリストにしよう。
-        waitFor: advance
-    - Pura.say:
-        styles: [pura]
-        anchor: caution-0
-        text: 同じ変数名があっても、スプライト専用と全体共有では参照範囲が違う。
+        text: "答えはAです。移す前に、動かすために必要なものをリストにしましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
+        anchor: caution-0
+        text: "変数の名前が同じなら、どこでも使えるんでしょ？ ……あ、スプライト専用と全体共有だと、参照範囲が違うのか。"
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
         anchor: caution-1
-        text: この教材のメッセージを使う別講座では識別子が付く。名前を削って既存作品と合流させる場合は、意図した送受信か確認する。
+        text: "そうなんです。念のため、この教材のメッセージを使う別講座では識別子が付きます。名前を削って既存作品と合流させる場合は、意図した送受信か確認してください。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          移す前に、動かすために必要なものをリストにしよう。
+          触った場所と結果は、自分で確かめるね。
+          移す前に、要るものをリストにする。忘れ物すると、取りに戻るのめんどくさいもん。
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

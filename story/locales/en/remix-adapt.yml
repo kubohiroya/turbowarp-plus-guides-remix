@@ -9,24 +9,24 @@ strings:
     en: Keep the original, change one input, and explain the difference your change makes.
 lines:
   want:
-    ja: 星の数も間隔も色も変えたら、原案から何を学んだか分からなくなった。カレーに具を全部入れたら、何の味か分からなくなったみたい。
-    en: "I changed the number of stars, the spacing and the color, and now I can't tell what I learned from the original. It's like a curry with everything in it: you can't tell what it tastes of."
+    ja: 星の数も間隔も色も変えたら、原案から何を学んだか分かんなくなった。カレーに具を全部入れたら、何の味か分かんなくなったみたい。
+    en: "I changed the number of stars, the spacing and the color, and now I can't tell what I learned from the original. It's like a curry with everything in it: what's it even supposed to taste of?"
   clarify:
-    ja: 最初は個数だけ変えて、同じ定義を使えるか確かめたいのかな？
-    en: So first you want to change just the count, and check that you can use the same definition?
+    ja: 全部のせは、むずかしいですね。最初は個数だけ変えて、同じ定義を使えるか確かめたい、ということでしょうか？
+    en: Putting everything in makes it hard. So first you want to change just the count, and check that you can use the same definition?
   answer:
-    ja: そう。Gの五つとHの三つを比べたい。
-    en: Yes. I want to compare the five from G with the three from H.
+    ja: そうそう。Gの五つとHの三つを比べたい。
+    en: Yeah, that. I want to compare the five from G with the three from H.
   capability:
-    ja: 原案を残しながら入力を一つ変え、改造による違いを説明できます。
-    en: You can keep the original, change one input, and explain the difference your change makes.
+    ja: 分かりました。ここでは、原案を残しながら入力を一つ変え、改造による違いを説明できるようになります。
+    en: Certainly. Here you will learn to keep the original, change one input, and explain the difference your change makes.
   feature-0:
-    ja: 自分の作品では、星は三つでいいな。
-    en: In my project, three stars would be fine.
+    ja: ぼくの作品、星は三つでいいや。並べ方から作り直すのは、めんどくさい。
+    en: Three stars will do for my project. Rebuilding the script that lines them up sounds like a pain.
   feature-1:
-    ja: 定義を共用できる形なら、まず呼び出しの入力だけ変えよう。星の個数を 5 から 3 にすれば、並べ方の処理はそのまま使える。
+    ja: 作り直さなくて大丈夫です。定義を共用できる形なら、まず呼び出しの入力だけ変えましょう。星の個数を 5 から 3 にすれば、並べ方の処理はそのまま使えます。
     en:
-      - "If the definition can be shared, first "
+      - "You do not have to rebuild it. If the definition can be shared, first "
       - span:
           text: change only the inputs of the call
           style: keyword
@@ -39,14 +39,14 @@ lines:
         ja: 一つ変えて試す
         en: Change one thing and try it
   feature-2:
-    ja: 同じ入力で比べたコピーを使って、個数だけ変える。結果は星が三つになり、間隔は引き継がれる。
-    en: Take the copy you compared using the same inputs, and change just the count. You get three stars, and the spacing stays the same.
+    ja: 同じ入力で比べたコピーを使って、個数だけ変えてください。結果は星が三つになり、ちなみに間隔は引き継がれますよ。
+    en: Please take the copy you compared using the same inputs, and change just the count. You get three stars, and the spacing stays the same.
   how:
-    ja: 「一つ変えて試す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Change one thing and try it" for myself. What do I use, and what should I check?
+    ja: 「一つ変えて試す」、ぼくもやってみたい。どこを触って、何を見ればいいの？
+    en: I want to try "Change one thing and try it", too. What do I touch, and what do I look at?
   practice-0:
-    ja: Gのかたまりで五つの星を表示し、最後の個数5・間隔60を確認しよう。
-    en: Show five stars with the G script, and check that last count is 5 and last spacing is 60.
+    ja: Gのかたまりで五つの星を表示し、最後の個数5・間隔60を確認してください。
+    en: Please show five stars with the G script, and check that last count is 5 and last spacing is 60.
     figure:
       alt:
         ja: Gの呼び出しが赤い枠で囲まれている。ステージに星が五つ並び、最後の個数は5、最後の間隔は60。
@@ -55,8 +55,8 @@ lines:
         ja: 原案のG：個数5・間隔60
         en: "G, the original: count 5, spacing 60"
   practice-1:
-    ja: 星が消えてからHのかたまりを実行するね。最後の個数3・間隔60になる。
-    en: I'll run the H script once the stars are gone. Last count becomes 3, and last spacing is 60.
+    ja: 星が消えるまで待って……Hのかたまりを実行！ 最後の個数3・間隔60になったよ。
+    en: I wait until the stars are gone... then run the H script! Last count became 3, and last spacing is 60.
     figure:
       alt:
         ja: Hの呼び出しが赤い枠で囲まれている。ステージに星が三つ並び、最後の個数は3、最後の間隔は60。
@@ -65,8 +65,8 @@ lines:
         ja: 変更案のH：個数3・間隔60
         en: "H, the changed idea: count 3, spacing 60"
   practice-2:
-    ja: GとHが同じ定義を呼び、最初の引数だけが違うことを確かめよう。
-    en: Check that G and H call the same definition, and that only the first input is different.
+    ja: GとHが同じ定義を呼び、最初の引数だけが違うことを確かめてください。定義を使い回せるこの形は、実に合理的で……はい、ご自分の目でどうぞ。
+    en: Please check that G and H call the same definition, and that only the first input is different. Sharing one definition like this is so neat that... yes, please see for yourself.
     figure:
       alt:
         ja: 上からGの台本、Hの台本、定義「星を並べる」の帽子。「星を並べる 5 60」「星を並べる 3 60」と定義の帽子が赤い枠で囲まれています。
@@ -75,8 +75,8 @@ lines:
         ja: 同じ定義を呼び、違うのは最初の数だけ（赤い枠：二つの呼び出しと定義）
         en: They call the same definition, and only the first number is different (the two calls and the definition outlined in red)
   practice-3:
-    ja: 改造案をさらに変える場合はH側だけを変更し、Gを比較の基準として残すね。変更の理由と結果を書き添える。
-    en: If I change my idea further, I'll change only H, and keep G as the one to compare with. I'll note the reason for the change and the result.
+    ja: もっと改造したくなったら、H側だけ変えるね。Gは比べる基準だから触らない。なんで変えたかと結果も書いとく。
+    en: If I want to change my idea further, I'll change only H. G is the one to compare with, so hands off. I'll note why I changed it and the result, too.
     figure:
       alt:
         ja: Gの呼び出しは5のまま。Hの呼び出しの一つ目の値が2に変わり、赤い枠で囲まれている。Gでは星が五つ、Hでは二つ並ぶ。
@@ -86,31 +86,31 @@ lines:
         en: "After changing only H to 2: G still has 5, so you can compare"
   question:
     ja: |-
-      この場面で試すなら、どちら？
+      この場面で試すなら、どちらでしょうか？
       A：変えたい入力を一つ選ぶ
       B：並べる処理も同時に作り直す
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       Which would you try here?
       A: Choose one input you want to change
       B: Rebuild the script that lines them up as well
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: A。入力と処理を分けておくと、自分の用途に合わせやすい。
-    en: A. If you keep inputs and the script apart, it's easier to fit it to your own needs.
+    ja: 答えはAです。入力と処理を分けておくと、自分の用途に合わせやすくなります。
+    en: The answer is A. If you keep inputs and the script apart, it is easier to fit it to your own needs.
   caution-0:
-    ja: 入力を変更しただけでも、画面の端や最大数など条件が変わる。元の確認結果をそのまま使わず再実行する。
-    en: Even if you change only an input, other conditions change, such as reaching the edge of the screen or the largest number that fits. Run it again instead of relying on what you checked before.
+    ja: 念のため、入力を変更しただけでも、画面の端や最大数など条件が変わります。元の確認結果をそのまま使わず、再実行してください。
+    en: Please note that even if you change only an input, other conditions change, such as reaching the edge of the screen or the largest number that fits. Run it again instead of relying on what you checked before.
   caution-1:
-    ja: 原案の出典と、自分が追加・変更した部分を区別して記す。
-    en: I'll note the source of the original separately from the parts I added or changed.
+    ja: どこから借りたか、原案の出典も書いとくね。ぼくが足したり変えたりしたとこは、ちゃんと分けて書く。
+    en: I'll write down the source of the original, too. The parts I added or changed go in a separate note.
   takeaway:
     ja: |-
-      操作した場所と結果を自分で確かめるね。
-      入力と処理を分けておくと、自分の用途に合わせやすい。
+      触った場所と結果は、自分で確かめるね。
+      入力と処理が分かれてると、ちょっと変えるだけで自分用になる！
     en: |-
-      I'll check for myself what I used and what happened.
-      If I keep inputs and the script apart, it's easier to fit it to my own needs.
+      I'll check for myself what I touched and what happened.
+      With inputs and the script apart, one small change makes it mine!
 figures:
   figures/adapt.svg:
     - ja: 一つ変えて試す
