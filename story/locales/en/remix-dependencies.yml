@@ -11,24 +11,24 @@ strings:
     en: Click the search box for the whole project. You can look for the definition and the calls of "line up stars".
 lines:
   want:
-    ja: 定義だけコピーしたら、星が消えずに残ってしまった。星が帰り道を忘れちゃったみたい。
-    en: I copied just the definition, and the stars stayed there and never disappeared. It's as if they forgot the way home.
+    ja: 定義だけコピーしたら、星が消えずに残っちゃった。なんで？ 帰り道を忘れちゃったのかな。
+    en: I copied just the definition, and the stars stayed there and never disappeared. Why? Did they forget the way home?
   clarify:
-    ja: 動きに必要な別の帽子やデータを取り落としていないか調べたいのかな？
-    en: So you want to see if you left behind another hat or some data the movement needs?
+    ja: 迷子の星ですね。動きに必要な別の帽子やデータを取り落としていないか、調べたいということでしょうか？
+    en: Poor lost stars. So you want to see if you left behind another hat or some data the movement needs?
   answer:
-    ja: うん。定義以外に必要な処理を見つけたい。
-    en: Yes. I want to find the scripts it needs besides the definition.
+    ja: うん。定義のほかに何が要るのか、見つけたい。
+    en: Yeah. I want to find what it needs besides the definition.
   capability:
-    ja: ブロックが参照する変数・素材・メッセージ・拡張を洗い出せます。
-    en: You can find the variables, assets, messages and extensions that the blocks use.
+    ja: ご一緒に探しましょう。ここでは、ブロックが参照する変数・素材・メッセージ・拡張を洗い出せるようになります。
+    en: Let us look together. Here you will learn to find the variables, assets, messages and extensions that the blocks use.
   feature-0:
-    ja: 処理だけ移したら星が出なくなった！
-    en: I moved just the script, and now no stars appear!
+    ja: 処理だけ移したら、今度は星が出なくなった！ ルウを入れ忘れたカレーだ。
+    en: I moved just the script, and now no stars appear! It's a curry without the curry sauce.
   feature-1:
-    ja: ブロックの定義、変数、メッセージ、コスチュームを順に見よう。呼び出し側の処理だけを持っていくと、残りが必要なことがある。
+    ja: 材料を確かめましょう。ブロックの定義、変数、メッセージ、コスチュームを順に見てください。呼び出し側の処理だけを持っていくと、残りが必要なことがあります。
     en:
-      - "Look at these in turn: "
+      - "Let us check the ingredients. Please look at these in turn: "
       - span:
           text: the block's definition, variables, messages and costumes
           style: keyword
@@ -41,17 +41,17 @@ lines:
         ja: つながりを探す
         en: Look for connections
   feature-2:
-    ja: この例なら「星を並べる」の定義と G キーからの呼び出しを組にして探せるよ。
-    en: In this example, you can look for the definition of "line up stars" and the call from the G key as a pair.
+    ja: ちなみに、この例なら「星を並べる」の定義と G キーからの呼び出しを、組にして探せますよ。
+    en: By the way, in this example, you can look for the definition of "line up stars" and the call from the G key as a pair.
   feature-3:
-    ja: 図をたどると、呼び出しだけでなく、定義とクローンの処理も要ると分かるね。
-    en: Following the diagram, I can see that I need not just the call, but the definition and the clone script too.
+    ja: 図をたどってみたよ。呼び出しだけじゃなくて、定義とクローンの処理も要るんだ。けっこう大家族だね。
+    en: I followed the diagram. It needs not just the call, but the definition and the clone script too. That's quite a big family.
   how:
-    ja: 「つながりを探す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Look for connections" for myself. What do I use, and what should I check?
+    ja: 「つながりを探す」、ぼくもやってみたい。どこを触って、何を見ればいいの？
+    en: I want to try "Look for connections", too. What do I touch, and what do I look at?
   practice-0:
-    ja: Gの呼び出しから定義へ進み、個数・間隔・表示した数の変数と、星のコスチュームを確認しよう。
-    en: Go from the call in G to the definition, and check the count, the spacing, the variable "stars shown" and the star costume.
+    ja: Gの呼び出しから定義へ進み、個数・間隔・表示した数の変数と、星のコスチュームを確認してください。
+    en: Please go from the call in G to the definition, and check the count, the spacing, the variable "stars shown" and the star costume.
     figure:
       alt:
         ja: 上はGの台本で「星を並べる 5 60」が赤い枠、下は定義「星を並べる」で、表示した数・最後の個数・最後の間隔を決める三つのブロックが赤い枠です。
@@ -60,8 +60,8 @@ lines:
         ja: Gの呼び出しから定義へ（赤い枠：呼び出しと三つの変数）
         en: From the call in G to the definition (the call and three variables outlined in red)
   practice-1:
-    ja: 「クローンされたとき」の帽子も読むね。表示、待機、削除の処理は、定義と別のかたまりにある。
-    en: I'll read the "when I start as a clone" hat too. Showing, waiting and deleting are in a separate script from the definition.
+    ja: 「クローンされたとき」の帽子も読んだよ。表示、待機、削除の処理は、定義と別のかたまりにいた。だから置いてきちゃったのか！
+    en: I read the "when I start as a clone" hat too. Showing, waiting and deleting are in a separate script from the definition. So that's why I left them behind!
     figure:
       alt:
         ja: 「クローンされたとき」の台本。帽子と「表示する」「1.8秒待つ」「このクローンを削除する」が赤い枠で囲まれています。
@@ -70,8 +70,8 @@ lines:
         ja: 定義とは別のかたまり（赤い枠：帽子・表示・待機・削除）
         en: A separate script from the definition (the hat, show, wait and delete outlined in red)
   practice-2:
-    ja: クローンかの変数が、クローン自身による再実行を防ぐ条件に使われていることも確認しよう。
-    en: Also check that the variable "is clone" is used in the condition that stops the clones from running it again themselves.
+    ja: クローンかの変数が、クローン自身による再実行を防ぐ条件に使われていることも確認してください。この条件がないと分身が分身を……失礼、先へ進みましょう。
+    en: Please also check that the variable "is clone" is used in the condition that stops the clones from running it again themselves. Without that condition, copies would make copies and... excuse me, let us move on.
     figure:
       alt:
         ja: 上はGの台本で条件「クローンか＝0」が赤い枠、下は「クローンされたとき」の台本で「クローンかを1にする」が赤い枠です。
@@ -80,35 +80,35 @@ lines:
         ja: 再実行を防ぐクローンか（赤い枠：条件と、1にする場所）
         en: '"is clone" stops it running again (the condition, and where it becomes 1, outlined in red)'
   practice-3:
-    ja: 必要なデータとスクリプトを一覧にするね。この例は標準ブロックだけだが、他の作品では専用拡張や背景も依存に含める。
-    en: I'll list the data and scripts it needs. This example uses only standard blocks, but in other projects I'd also count special extensions and backdrops as things it depends on.
+    ja: 要るデータとスクリプト、買い物メモみたいに一覧にするね。この例は標準ブロックだけ。でもほかの作品なら、専用拡張や背景も依存に入れる。
+    en: I'll list the data and scripts it needs, like a shopping list. This example uses only standard blocks. In other projects, special extensions and backdrops count as things it depends on, too.
   question:
     ja: |-
-      この場面で試すなら、どちら？
+      この場面で試すなら、どちらでしょうか？
       A：定義と入力のつながりを見る
       B：見えた呼び出しだけ移す
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       Which would you try here?
       A: Look at how the definition and inputs connect
       B: Move just the call you can see
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: A。移す前に、動かすために必要なものをリストにしよう。
-    en: A. Before you move something, make a list of what it needs to work.
+    ja: 答えはAです。移す前に、動かすために必要なものをリストにしましょう。
+    en: The answer is A. Before you move something, please make a list of what it needs to work.
   caution-0:
-    ja: 同じ変数名があっても、スプライト専用と全体共有では参照範囲が違う。
-    en: Even if a variable has the same name, it can be used in different places depending on whether it's for one sprite or for all sprites.
+    ja: 変数の名前が同じなら、どこでも使えるんでしょ？ ……あ、スプライト専用と全体共有だと、参照範囲が違うのか。
+    en: If a variable has the same name, I can use it anywhere, right? ...Oh, it depends on whether it's for one sprite or for all sprites.
   caution-1:
-    ja: この教材のメッセージを使う別講座では識別子が付く。名前を削って既存作品と合流させる場合は、意図した送受信か確認する。
-    en: In other courses that use messages, their names have an identifier added. If I remove it to join up with an existing project, I'll check that the right scripts send and receive them.
+    ja: そうなんです。念のため、この教材のメッセージを使う別講座では識別子が付きます。名前を削って既存作品と合流させる場合は、意図した送受信か確認してください。
+    en: Exactly. Please also note that in other courses that use messages, their names have an identifier added. If you remove it to join up with an existing project, please check that the right scripts send and receive them.
   takeaway:
     ja: |-
-      操作した場所と結果を自分で確かめるね。
-      移す前に、動かすために必要なものをリストにしよう。
+      触った場所と結果は、自分で確かめるね。
+      移す前に、要るものをリストにする。忘れ物すると、取りに戻るのめんどくさいもん。
     en: |-
-      I'll check for myself what I used and what happened.
-      Before I move something, I'll make a list of what it needs to work.
+      I'll check for myself what I touched and what happened.
+      Before I move something, I list what it needs. Going back for forgotten things is a pain.
 figures:
   figures/dependencies.svg:
     - ja: つながりを探す

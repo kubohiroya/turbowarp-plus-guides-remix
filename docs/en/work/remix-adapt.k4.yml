@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: "I changed the number of stars, the spacing and the color, and now I can't tell what I learned from the original. It's like a curry with everything in it: you can't tell what it tastes of."
+        text: "I changed the number of stars, the spacing and the color, and now I can't tell what I learned from the original. It's like a curry with everything in it: what's it even supposed to taste of?"
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So first you want to change just the count, and check that you can use the same definition?
+        text: Putting everything in makes it hard. So first you want to change just the count, and check that you can use the same definition?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want to compare the five from G with the three from H.
+        text: Yeah, that. I want to compare the five from G with the three from H.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,20 +110,20 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can keep the original, change one input, and explain the difference your change makes.
+        text: Certainly. Here you will learn to keep the original, change one input, and explain the difference your change makes.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: In my project, three stars would be fine.
+        text: Three stars will do for my project. Rebuilding the script that lines them up sounds like a pain.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "If the definition can be shared, first "
+          - "You do not have to rebuild it. If the definition can be shared, first "
           - span:
               text: change only the inputs of the call
               style: keyword
@@ -137,13 +137,13 @@ scenes:
         styles:
           - pura
         anchor: feature-2
-        text: Take the copy you compared using the same inputs, and change just the count. You get three stars, and the spacing stays the same.
+        text: Please take the copy you compared using the same inputs, and change just the count. You get three stars, and the spacing stays the same.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Change one thing and try it" for myself. What do I use, and what should I check?
+        text: I want to try "Change one thing and try it", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -179,7 +179,7 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First compare them inside the lesson sprite only. If you move something to another project, save the one you're copying to as well.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First, please compare them inside the lesson sprite only. If you move something to another project, save the one you are copying to as well.
         waitFor: advance
     - Pura.say:
         styles:
@@ -187,7 +187,7 @@ scenes:
         anchor: practice-0
         point:
           block: key
-        text: Show five stars with the G script, and check that last count is 5 and last spacing is 60.
+        text: Please show five stars with the G script, and check that last count is 5 and last spacing is 60.
         figure:
           asset: result_adapt_practice_0
           alt: The call in G is outlined in red. Five stars are lined up on the stage, last count is 5 and last spacing is 60.
@@ -199,7 +199,7 @@ scenes:
         anchor: practice-1
         point:
           block: hkey
-        text: I'll run the H script once the stars are gone. Last count becomes 3, and last spacing is 60.
+        text: I wait until the stars are gone... then run the H script! Last count became 3, and last spacing is 60.
         figure:
           asset: result_adapt_practice_1
           alt: The call in H is outlined in red. Three stars are lined up on the stage, last count is 3 and last spacing is 60.
@@ -211,7 +211,7 @@ scenes:
         anchor: practice-2
         point:
           block: def
-        text: Check that G and H call the same definition, and that only the first input is different.
+        text: Please check that G and H call the same definition, and that only the first input is different. Sharing one definition like this is so neat that... yes, please see for yourself.
         figure:
           asset: blocks_adapt_compare
           alt: 'From the top: the G script, the H script and the hat of the definition "line up stars". "line up stars 5 60", "line up stars 3 60" and the define hat are outlined in red.'
@@ -224,7 +224,7 @@ scenes:
         point:
           block: hcall
           input: count
-        text: If I change my idea further, I'll change only H, and keep G as the one to compare with. I'll note the reason for the change and the result.
+        text: If I want to change my idea further, I'll change only H. G is the one to compare with, so hands off. I'll note why I changed it and the result, too.
         figure:
           asset: result_adapt_practice_3
           alt: The call in G still has 5. The first value in the call in H is now 2, outlined in red. G gives five stars, and H gives two.
@@ -267,25 +267,25 @@ scenes:
           Which would you try here?
           A: Choose one input you want to change
           B: Rebuild the script that lines them up as well
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: A. If you keep inputs and the script apart, it's easier to fit it to your own needs.
+        text: The answer is A. If you keep inputs and the script apart, it is easier to fit it to your own needs.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: Even if you change only an input, other conditions change, such as reaching the edge of the screen or the largest number that fits. Run it again instead of relying on what you checked before.
+        text: Please note that even if you change only an input, other conditions change, such as reaching the edge of the screen or the largest number that fits. Run it again instead of relying on what you checked before.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: I'll note the source of the original separately from the parts I added or changed.
+        text: I'll write down the source of the original, too. The parts I added or changed go in a separate note.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -293,8 +293,8 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          If I keep inputs and the script apart, it's easier to fit it to my own needs.
+          I'll check for myself what I touched and what happened.
+          With inputs and the script apart, one small change makes it mine!
         waitFor: advance
 bubbleStyles:
   pura:

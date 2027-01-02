@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: I want to use this star in my own project, but I'm not sure if I should copy everything. If all you want is the star, moving the whole house over seems a bit much.
+        text: I want to use this star in my own project. Do I copy everything? But if all I want is the star, moving the whole house over seems a bit much.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: Do you want just the picture of the star, or the way the stars line up and disappear too?
+        text: Let us travel light. Do you want just the picture of the star, or the way the stars line up and disappear too?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: I want the picture, and the script that lines them up in a row with a count I can change.
+        text: The picture, and the script that lines them up in a row with a count I can change. Both!
         waitFor: advance
     - goto: feature
   feature:
@@ -110,20 +110,20 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can separate the look you want to reuse from the script, and decide how much to bring in.
+        text: Certainly. Here you will learn to separate the look you want to reuse from the script, and decide how much to bring in.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: I love this row of stars! Should I use the whole sprite?
+        text: I love this row of stars! Like dumplings on a stick. Choosing is a pain, so should I use the whole sprite?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "First, decide what you want. "
+          - "First, please decide what you want. "
           - span:
               text: The picture of the star
               style: keyword
@@ -145,13 +145,13 @@ scenes:
         styles:
           - pura
         anchor: feature-2
-        text: To try the movement with the same picture, you use the costume too. To use only the movement with your own picture, look at the script and its inputs.
+        text: To try the movement with the same picture, you use the costume too. To use only the movement with your own picture, please look at the script and its inputs.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Decide what to use" for myself. What do I use, and what should I check?
+        text: I want to try "Decide what to use", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -187,7 +187,7 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First compare them inside the lesson sprite only. If you move something to another project, save the one you're copying to as well.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First, please compare them inside the lesson sprite only. If you move something to another project, save the one you are copying to as well.
         waitFor: advance
     - Pura.say:
         styles:
@@ -195,7 +195,7 @@ scenes:
         anchor: practice-0
         point:
           block: key
-        text: Click the G script, and check how five stars line up and disappear.
+        text: Please click the G script, and check how five stars line up and disappear.
         figure:
           asset: result_source_practice_0
           alt: The G script, and the stage after running it. Five stars are lined up in a row.
@@ -207,7 +207,7 @@ scenes:
         anchor: practice-1
         point:
           block: def
-        text: I'll read the star picture in the costumes and the script under the definition "line up stars" separately.
+        text: I'll read the star picture in the costumes and the script under the definition "line up stars" separately. ...Yep, they're in different places.
         figure:
           asset: blocks_source_define
           alt: 'The script under the definition "line up stars". After hiding, setting up the variables and going to x=-160, it repeats "count" times: create a clone and change x by "spacing". The define hat is outlined in red.'
@@ -217,7 +217,7 @@ scenes:
         styles:
           - pura
         anchor: practice-2
-        text: 'Write down what your own project needs: "the star image, the definition, the call, and showing and deleting the clones".'
+        text: 'Please write down what your own project needs: "the star image, the definition, the call, and showing and deleting the clones".'
         waitFor: advance
     - Moko.say:
         styles:
@@ -225,7 +225,7 @@ scenes:
         anchor: practice-3
         point:
           block: hkey
-        text: I'll run H too, and check that there are three. The same picture and definition can take a different count, so the change I need stays small.
+        text: I ran H too, and there are three! The same picture and definition can take a different count. Only a tiny change needed. Phew.
         figure:
           asset: result_source_practice_3
           alt: The 3 in the call of the H script is outlined in red. Three stars are lined up on the stage.
@@ -268,25 +268,25 @@ scenes:
           Which would you try here?
           A: Choose one thing you want to use
           B: Bring in everything, and think later
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: A. Once you know why you're reusing something, you can narrow down what to check.
+        text: The answer is A. Once you know why you are reusing something, you can narrow down what to check.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: You can't tell what a script depends on just from the pictures you see on the screen. Check the variables, messages and extensions too.
+        text: Please note that you cannot tell what a script depends on just from the pictures you see on the screen. Check the variables, messages and extensions too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: I won't replace a whole project from the start. I'll decide how much I need for my purpose, and try it in a copy.
+        text: I won't swap out a whole project right away. I'll decide how much I need for what I want to do, and try it in a copy.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -294,8 +294,8 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Once I know why I'm reusing something, I can narrow down what to check.
+          I'll check for myself what I touched and what happened.
+          If I know why I'm reusing something, there's less to check. So easy!
         waitFor: advance
 bubbleStyles:
   pura:

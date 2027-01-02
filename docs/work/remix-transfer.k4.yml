@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "別の作品へ持っていくとき、何が変わったのか追えなくなった。引っ越しで箱に何を入れたか分からなくなるのと同じだね。"
+        text: "別の作品へ持ってったら、何が変わったのか分かんなくなった。引っ越しの箱に、何を入れたか忘れるのと同じだ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: まず動きを変えずにコピーできたことを確認してから、改造したいのかな？
+        text: "箱に中身を書いておきたいですね。まず動きを変えずにコピーできたことを確認してから、改造したい、ということでしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: そう。元の五つの星が同じように動くか見たい。
+        text: "そう。元の五つの星が、引っ越し先でも同じように動くか見たい。"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,20 +58,20 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: スプライトを小さな単位で複製・移動し、移動先で元の動きを確認できます。
+        text: "承知しました。ここでは、スプライトを小さな単位で複製・移動し、移動先で元の動きを確認できるようになります。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: コピーできたら、数字も色も全部変えよう！
+        text: "コピーできた！ よし、数字も色も全部いっぺんに変えちゃおう！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
-          - "まず"
-          - span: {text: "元と同じ条件で動かそう", style: keyword}
-          - "。移した直後に違いがあればコピー時の不足を調べられる。元と同じなら変更に進める。"
+          - "もう少しだけお待ちください。まず"
+          - span: {text: "元と同じ条件で動かしましょう", style: keyword}
+          - "。移した直後に違いがあれば、コピー時の不足を調べられます。元と同じなら変更に進めますよ。"
         figure:
           asset: figure_remix_transfer
           alt: "小さく移すの説明図"
@@ -80,12 +80,12 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-2
-        text: 講座用スプライトを複製して別名を付け、コピーのGのかたまりをクリックして元の動きと比べよう。
+        text: "講座用スプライトを複製して別名を付け、コピーのGのかたまりをクリックして、元の動きと比べてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「小さく移す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "はーい。「小さく移す」、ぼくもやってみる。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -99,18 +99,18 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。Gは原案の五つ、Hは変更案の三つの星を並べます。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておいてくださいね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
         point: sprite.list
-        text: 講座用スプライトを複製するか、スプライトとして書き出して練習用の別作品へ読み込もう。元の作品とコピー先を先に保存する。
+        text: "元の作品とコピー先を、先に保存してください。それから、講座用スプライトを複製するか、スプライトとして書き出して練習用の別作品へ読み込みましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
-        text: コピーしたスプライトに、どの版から来たか分かる名前を付けるね。Gのかたまりをコード画面から実行する。
+        text: "コピーしたスプライトに、どの版から来たか分かる名前を付けるね。箱のラベルだ。で、Gのかたまりをコード画面から実行！"
         figure:
           asset: result_transfer_practice_1
           alt: "Gのかたまりの帽子が赤い枠で囲まれている。実行した直後は星が五つ並び、1.8秒を過ぎると星は一つもない。"
@@ -119,7 +119,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: practice-2
-        text: 星5個・間隔60・約1.8秒で消える動きと、変数の所属を確認しよう。必要な定義やクローンの帽子が残っているかも読む。
+        text: "星5個・間隔60・約1.8秒で消える動きと、変数の所属を確認してください。必要な定義やクローンの帽子が残っているかも読みましょう。"
         figure:
           asset: blocks_transfer_check
           alt: "上からGの台本、定義「星を並べる」、「クローンされたとき」の台本。「星を並べる 5 60」、定義の帽子、クローンの帽子、「1.8秒待つ」が赤い枠で囲まれています。"
@@ -128,7 +128,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: コピー先の他のスプライトを勝手に動かしていないか確認するね。動きが一致してから、次の改造を始める。
+        text: "コピー先のほかのスプライトを、勝手に動かしちゃってないかも見るね。動きがそろったら、やっと次の改造だ！"
         waitFor: advance
     - goto: more
   more:
@@ -142,33 +142,33 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          この場面で試すなら、どちら？
+          この場面で試すなら、どちらでしょうか？
           A：コピーと仕様変更を同時にする
           B：移した時点の動きを確かめる
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: B。まず動く状態をそろえると、その後の変更の影響を調べやすい。
+        text: "答えはBです。まず動く状態をそろえると、その後の変更の影響を調べやすくなります。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: Gをキーで押すとコピー元とコピー先が両方反応する場合がある。比較中は対象のかたまりをクリックする。
+        text: "念のため、Gをキーで押すと、コピー元とコピー先が両方反応する場合があります。比較中は対象のかたまりをクリックしてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: 同名の変数・メッセージ・コスチュームがある場合は、意図したものを参照しているか確認する。
+        text: "同じ名前の変数やメッセージやコスチュームがあったら？ どっちを使ってるのか、ぼくの思ってたほうか確認するね。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          まず動く状態をそろえると、その後の変更の影響を調べやすい。
+          触った場所と結果は、自分で確かめるね。
+          まず同じ動きにしとく。そしたら、あとで変えたときに何が効いたか分かる！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

@@ -9,24 +9,24 @@ strings:
     en: Put together the source, terms of use, changes and how to reproduce it, so that the next person can check.
 lines:
   want:
-    ja: 改造した作品を渡すとき、元の作者と自分の変更が分かるようにしたい。バトンには名札をつけて渡したいな。
-    en: When I hand over a project I've changed, I want people to know who made the original and what I changed. I'd like to pass the baton with a name tag on it.
+    ja: 改造した作品を渡すとき、元の作者とぼくの変更が分かるようにしたい。バトンに名札をつけて渡す感じ。
+    en: When I hand over a project I've changed, I want people to know who made the original and what I changed. Like passing the baton with a name tag on it.
   clarify:
-    ja: クレジットに加え、何をどう試せば差が分かるかも残したいのかな？
-    en: So besides the credits, you want to note what to try, and how, to see the difference?
+    ja: すてきな心がけですね。クレジットに加え、何をどう試せば差が分かるかも残したい、ということでしょうか？
+    en: That is a lovely idea. So besides the credits, you want to note what to try, and how, to see the difference?
   answer:
-    ja: うん。GとHの比較手順まで書きたい。
-    en: Yes. I want to write how to compare G and H, too.
+    ja: うん。GとHの比べ方まで書いときたい。あとで聞かれたら、答えるのめんどくさいし。
+    en: Yeah. I want to write how to compare G and H, too. Answering questions later would be a pain.
   capability:
-    ja: 出典・利用条件・変更点・再現方法をまとめ、次の人が確認できる形で渡せます。
-    en: You can put together the source, terms of use, changes and how to reproduce it, so that the next person can check.
+    ja: それが次の人の助けになります。ここでは、出典・利用条件・変更点・再現方法をまとめ、次の人が確認できる形で渡せるようになります。
+    en: That will help the next person. Here you will learn to put together the source, terms of use, changes and how to reproduce it, so that the next person can check.
   feature-0:
-    ja: 「星がきれいです」って書けば分かる？
-    en: If I write "The stars are pretty", will people understand?
+    ja: 「星がきれいです」って書いとけば分かる？ 短くていいでしょ。
+    en: If I write "The stars are pretty", will people understand? It's nice and short.
   feature-1:
-    ja: 何を借り、何を変え、どう試すかを書こう。元を探したい人も、遊びたい人も、別の場所から来られる説明にする。
+    ja: 短いのですが、もう少し。何を借り、何を変え、どう試すかを書きましょう。元を探したい人も、遊びたい人も、別の場所から来られる説明にします。
     en:
-      - "Write "
+      - "It is short, but it needs a little more. Please write "
       - span:
           text: what you borrowed, what you changed and how to try it
           style: keyword
@@ -39,17 +39,17 @@ lines:
         ja: 次の人へ渡す
         en: Hand it to the next person
   feature-2:
-    ja: 「練習用の星を複製。H で三つ、G で原案の五つ。出典は同梱の NOTICE」と書けば再現できる。
-    en: If you write "Copied the practice stars. H shows three, G shows the original five. See the enclosed NOTICE for the source", others can reproduce it.
+    ja: たとえば、「練習用の星を複製。H で三つ、G で原案の五つ。出典は同梱の NOTICE」と書けば再現できますよ。
+    en: For example, if you write "Copied the practice stars. H shows three, G shows the original five. See the enclosed NOTICE for the source", others can reproduce it.
   how:
-    ja: 「次の人へ渡す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Hand it to the next person" for myself. What do I use, and what should I check?
+    ja: なんだ、それでも短いじゃん。「次の人へ渡す」、ぼくもやる。どこを触って、何を見ればいいの？
+    en: Oh, that's still short. I want to try "Hand it to the next person", too. What do I touch, and what do I look at?
   practice-0:
-    ja: 出典とライセンス、同梱するNOTICEなどを整理し、配布物から読める場所へ置こう。
-    en: Sort out the source, the license and the NOTICE and other files to enclose, and put them where people can read them from what you distribute.
+    ja: 出典とライセンス、同梱するNOTICEなどを整理し、配布物から読める場所へ置いてください。
+    en: Please sort out the source, the license and the NOTICE and other files to enclose, and put them where people can read them from what you distribute.
   practice-1:
-    ja: 「元の5個をG、変更した3個をHで表示。間隔60と消える時間は同じ」と変更点を書くね。
-    en: "I'll write the changes: \"G shows the original 5, and H shows the 3 I changed it to. The spacing of 60 and the time before they disappear are the same.\""
+    ja: 変更点はこう書くね。「元の5個をG、変更した3個をHで表示。間隔60と消える時間は同じ」。どう？
+    en: "Here's how I'll write the changes: \"G shows the original 5, and H shows the 3 I changed it to. The spacing of 60 and the time before they disappear are the same.\" How's that?"
     figure:
       alt:
         ja: 上はGの台本で「星を並べる 5 60」、下はHの台本で「星を並べる 3 60」が赤い枠で囲まれています。間隔60は同じです。
@@ -58,8 +58,8 @@ lines:
         ja: 変更点として書く違い（赤い枠：5個のGと3個のH）
         en: The difference to write down (G with 5 and H with 3 outlined in red)
   practice-2:
-    ja: 新しく開いたコピーでGとHを順番に実行し、記載した結果を再確認しよう。
-    en: In a freshly opened copy, run G and H in turn, and check the results you wrote once more.
+    ja: とても分かりやすいです。では、新しく開いたコピーでGとHを順番に実行し、記載した結果を再確認しましょう。
+    en: That is very clear. Now, in a freshly opened copy, please run G and H in turn, and check the results you wrote once more.
     figure:
       alt:
         ja: Gを実行した後は星が五つ、Hを実行した後は星が三つ。間隔はどちらも60。
@@ -68,35 +68,35 @@ lines:
         ja: 新しく開いたコピーで確かめる結果：Gは五つ、Hは三つ
         en: "What to check in a freshly opened copy: G gives five, H gives three"
   practice-3:
-    ja: 受け手へ必要なEditorや拡張、最初の操作、未確認の環境を案内するね。画像とコードの出典を一括で省略しない。
-    en: I'll tell people which editor and extensions they need, what to do first, and which environments I haven't checked. I won't leave out the separate sources of the images and the code.
+    ja: 必要なEditorや拡張、最初の操作、まだ確認してない環境も書くね。画像とコードの出典は別々だから、まとめて省略しないよ。
+    en: I'll also write which editor and extensions people need, what to do first, and which environments I haven't checked. The images and the code have separate sources, so I won't leave them out.
   question:
     ja: |-
-      この場面で試すなら、どちら？
+      この場面で試すなら、どちらでしょうか？
       A：見た目の感想だけを書く
       B：出典・変更点・操作を書く
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       Which would you try here?
       A: Write only what you think of how it looks
       B: Write the source, the changes and the steps
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: B。次の人が元を確認して、自分でも改変できる形で渡そう。
-    en: B. Hand it over so that the next person can check the original and change it themselves.
+    ja: 答えはBです。次の人が元を確認して、自分でも改変できる形で渡しましょう。
+    en: The answer is B. Please hand it over so that the next person can check the original and change it themselves.
   caution-0:
-    ja: 確認していない元作者の意図や承認を、事実として書かない。出典の記載と推薦・承認は別。
-    en: Don't write what the original author intended or approved as a fact if you haven't checked. Naming a source isn't the same as having a recommendation or approval.
+    ja: 大事なことなので、もう一つ。確認していない元作者の意図や承認を、事実として書かないでください。出典の記載と、推薦・承認は別のものです。
+    en: One more important thing. Please do not write what the original author intended or approved as a fact if you have not checked. Naming a source is not the same as having a recommendation or approval.
   caution-1:
-    ja: コピー先で編集を続けた場合は、改造内容と動作確認の記録も更新する。
-    en: If I keep editing the copy, I'll also update the notes on what I changed and what I tested.
+    ja: コピー先でまだ編集を続けたら、改造内容と動作確認の記録も更新しないとね。古いメモじゃ、次の人が困っちゃう。
+    en: If I keep editing the copy, I need to update the notes on what I changed and what I tested, too. Old notes would only confuse the next person.
   takeaway:
     ja: |-
-      操作した場所と結果を自分で確かめるね。
-      次の人が元を確認して、自分でも改変できる形で渡そう。
+      触った場所と結果は、自分で確かめるね。
+      元が分かって、次の人も改変できる。そういう渡し方なら、もらった人もうれしい！
     en: |-
-      I'll check for myself what I used and what happened.
-      I'll hand it over so that the next person can check the original and change it themselves.
+      I'll check for myself what I touched and what happened.
+      The next person can find the original and change it too. Anyone would be happy to get that!
 figures:
   figures/credit.svg:
     - ja: 次の人へ渡す

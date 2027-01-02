@@ -35,17 +35,17 @@
 <div class="action" id="want"><a class="say" href="../../talk-lessons/index.html#remix-permission--want">会話で読む</a><span class="ln" id="L35">35</span>    - Moko.say:
 <span class="ln" id="L36">36</span>        styles: [moko]
 <span class="ln" id="L37">37</span>        anchor: want
-<span class="ln" id="L38">38</span>        text: &quot;公開されている素材なら、自由に名前を変えて配ってもよいのかな。おばあちゃんのレシピを勝手に『モコ特製』って呼んだら怒られるよね。&quot;
+<span class="ln" id="L38">38</span>        text: &quot;公開されてる素材なら、勝手に名前を変えて配ってもいいの？ おばあちゃんのレシピを『モコ特製』って呼んだら、怒られるよね。&quot;
 <span class="ln" id="L39">39</span>        waitFor: advance
 </div><div class="action" id="clarify"><a class="say" href="../../talk-lessons/index.html#remix-permission--clarify">会話で読む</a><span class="ln" id="L40">40</span>    - Pura.say:
 <span class="ln" id="L41">41</span>        styles: [pura]
 <span class="ln" id="L42">42</span>        anchor: clarify
-<span class="ln" id="L43">43</span>        text: 見られることと、再配布や変更の条件が分かることを区別したいのかな？
+<span class="ln" id="L43">43</span>        text: &quot;よいところに気づきましたね。見られることと、再配布や変更の条件が分かることを区別したい、ということでしょうか？&quot;
 <span class="ln" id="L44">44</span>        waitFor: advance
 </div><div class="action" id="answer"><a class="say" href="../../talk-lessons/index.html#remix-permission--answer">会話で読む</a><span class="ln" id="L45">45</span>    - Moko.say:
 <span class="ln" id="L46">46</span>        styles: [moko]
 <span class="ln" id="L47">47</span>        anchor: answer
-<span class="ln" id="L48">48</span>        text: そう。星の画像とコードの情報を、別々に確認したい。
+<span class="ln" id="L48">48</span>        text: &quot;そう。星の画像とコードは、別々に確認したい。&quot;
 <span class="ln" id="L49">49</span>        waitFor: advance
 </div><span class="ln" id="L50">50</span>    - goto: feature
 <span class="ln" id="L51">51</span><span id="scene-feature"></span>  feature:
@@ -58,22 +58,22 @@
 <div class="action" id="capability"><a class="say" href="../../talk-lessons/index.html#remix-permission--capability">会話で読む</a><span class="ln" id="L58">58</span>    - Pura.say:
 <span class="ln" id="L59">59</span>        styles: [pura]
 <span class="ln" id="L60">60</span>        anchor: capability
-<span class="ln" id="L61">61</span>        text: コードと画像それぞれの出典・利用条件・変更の記録を確認できます。
+<span class="ln" id="L61">61</span>        text: &quot;大切なことです。ここでは、コードと画像それぞれの出典・利用条件・変更の記録を確認できるようになります。&quot;
 <span class="ln" id="L62">62</span>        waitFor: advance
 </div><div class="action" id="feature-0"><a class="say" href="../../talk-lessons/index.html#remix-permission--feature-0">会話で読む</a><span class="ln" id="L63">63</span>    - Moko.say:
 <span class="ln" id="L64">64</span>        styles: [moko]
 <span class="ln" id="L65">65</span>        anchor: feature-0
-<span class="ln" id="L66">66</span>        text: 借りた絵に作者名を書けば、もう配っていい？
+<span class="ln" id="L66">66</span>        text: &quot;借りた絵に作者名を書いとけば、もう配っていいの？&quot;
 <span class="ln" id="L67">67</span>        waitFor: advance
 </div><div class="action" id="feature-1"><a class="say" href="../../talk-lessons/index.html#remix-permission--feature-1">会話で読む</a><span class="ln" id="L68">68</span>    - Pura.say:
 <span class="ln" id="L69">69</span>        styles: [pura]
 <span class="ln" id="L70">70</span>        anchor: feature-1
 <span class="ln" id="L71">71</span>        text:
-<span class="ln" id="L72">72</span>          - &quot;まず元の作品と素材の利用条件を確かめよう。&quot;
+<span class="ln" id="L72">72</span>          - &quot;それだけでは決められません。まず元の作品と素材の利用条件を確かめましょう。&quot;
 <span class="ln" id="L73">73</span>          - span: {text: &quot;作者の表示&quot;, style: keyword}
 <span class="ln" id="L74">74</span>          - &quot;と、&quot;
 <span class="ln" id="L75">75</span>          - span: {text: &quot;改変・再配布&quot;, style: keyword}
-<span class="ln" id="L76">76</span>          - &quot;が許される条件はそれぞれ確認するよ。&quot;
+<span class="ln" id="L76">76</span>          - &quot;が許される条件は、それぞれ確認してください。&quot;
 <span class="ln" id="L77">77</span>        figure:
 <span class="ln" id="L78">78</span>          asset: figure_remix_permission
 <span class="ln" id="L79">79</span>          alt: &quot;出典を確かめるの説明図&quot;
@@ -82,12 +82,12 @@
 </div><div class="action" id="feature-2"><a class="say" href="../../talk-lessons/index.html#remix-permission--feature-2">会話で読む</a><span class="ln" id="L82">82</span>    - Pura.say:
 <span class="ln" id="L83">83</span>        styles: [pura]
 <span class="ln" id="L84">84</span>        anchor: feature-2
-<span class="ln" id="L85">85</span>        text: この講座の練習用の星は制作した素材。別の作品から音を持ってきたら、その音の条件も確かめる。
+<span class="ln" id="L85">85</span>        text: &quot;この講座の練習用の星は制作した素材です。別の作品から音を持ってきたら、その音の条件も確かめてください。&quot;
 <span class="ln" id="L86">86</span>        waitFor: advance
 </div><div class="action" id="how"><a class="say" href="../../talk-lessons/index.html#remix-permission--how">会話で読む</a><span class="ln" id="L87">87</span>    - Moko.say:
 <span class="ln" id="L88">88</span>        styles: [moko]
 <span class="ln" id="L89">89</span>        anchor: how
-<span class="ln" id="L90">90</span>        text: 「出典を確かめる」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+<span class="ln" id="L90">90</span>        text: &quot;「出典を確かめる」、ぼくもちゃんとやる。どこを触って、何を見ればいいの？&quot;
 <span class="ln" id="L91">91</span>        waitFor: advance
 </div><span class="ln" id="L92">92</span>    - goto: practice
 <span class="ln" id="L93">93</span><span id="scene-practice"></span>  practice:
@@ -101,27 +101,27 @@
 <span class="ln" id="L101">101</span>        styles: [pura]
 <span class="ln" id="L102">102</span>        anchor: prepare
 <span class="ln" id="L103">103</span>        point: code.workspace
-<span class="ln" id="L104">104</span>        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは原案の五つ、Hは変更案の三つの星を並べる。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておこう。
+<span class="ln" id="L104">104</span>        text: &quot;講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。Gは原案の五つ、Hは変更案の三つの星を並べます。まず講座用スプライトの中だけで比較し、別作品へ移す場合はコピー先の作品も保存しておいてくださいね。&quot;
 <span class="ln" id="L105">105</span>        waitFor: advance
 </div><div class="action" id="practice-0"><a class="say" href="../../talk-lessons/index.html#remix-permission--practice-0">会話で読む</a><span class="ln" id="L106">106</span>    - Pura.say:
 <span class="ln" id="L107">107</span>        styles: [pura]
 <span class="ln" id="L108">108</span>        anchor: practice-0
-<span class="ln" id="L109">109</span>        text: 教材のREADME・NOTICE・ライセンスを開き、コードと画像の出典がどこに書かれているか確認しよう。
+<span class="ln" id="L109">109</span>        text: &quot;教材のREADME・NOTICE・ライセンスを開き、コードと画像の出典がどこに書かれているか確認してください。&quot;
 <span class="ln" id="L110">110</span>        waitFor: advance
 </div><div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#remix-permission--practice-1">会話で読む</a><span class="ln" id="L111">111</span>    - Moko.say:
 <span class="ln" id="L112">112</span>        styles: [moko]
 <span class="ln" id="L113">113</span>        anchor: practice-1
-<span class="ln" id="L114">114</span>        text: この教材の星は、ビルドスクリプト内のSVGから生成しているね。プラとモコの画像など他の素材と同じ扱いだと決めず、それぞれの記載を読む。
+<span class="ln" id="L114">114</span>        text: &quot;この教材の星は、ビルドスクリプト内のSVGから生成してるって。でも、プラとモコの画像とかも同じ扱いだって決めつけないで、一つずつ書いてあることを読むね。&quot;
 <span class="ln" id="L115">115</span>        waitFor: advance
 </div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#remix-permission--practice-2">会話で読む</a><span class="ln" id="L116">116</span>    - Pura.say:
 <span class="ln" id="L117">117</span>        styles: [pura]
 <span class="ln" id="L118">118</span>        anchor: practice-2
-<span class="ln" id="L119">119</span>        text: 持ち込む素材について、作者、入手元、ライセンス、必要な表示、変更した箇所をメモしよう。
+<span class="ln" id="L119">119</span>        text: &quot;持ち込む素材については、作者、入手元、ライセンス、必要な表示、変更した箇所をメモしてください。&quot;
 <span class="ln" id="L120">120</span>        waitFor: advance
 </div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#remix-permission--practice-3">会話で読む</a><span class="ln" id="L121">121</span>    - Moko.say:
 <span class="ln" id="L122">122</span>        styles: [moko]
 <span class="ln" id="L123">123</span>        anchor: practice-3
-<span class="ln" id="L124">124</span>        text: 条件が見つからない場合は、公開されているだけで許可されたと考えず、別の素材を選ぶか提供元へ確認するね。
+<span class="ln" id="L124">124</span>        text: &quot;条件が見つからなかったら？ 公開されてるだけじゃ、許可されたことにはならないよね。別の素材を選ぶか、提供元に確認する。&quot;
 <span class="ln" id="L125">125</span>        waitFor: advance
 </div><span class="ln" id="L126">126</span>    - goto: more
 <span class="ln" id="L127">127</span><span id="scene-more"></span>  more:
@@ -135,33 +135,33 @@
 <span class="ln" id="L135">135</span>        styles: [pura]
 <span class="ln" id="L136">136</span>        anchor: question
 <span class="ln" id="L137">137</span>        text: |-
-<span class="ln" id="L138">138</span>          この場面で試すなら、どちら？
+<span class="ln" id="L138">138</span>          この場面で試すなら、どちらでしょうか？
 <span class="ln" id="L139">139</span>          A：作品の作者名だけ書く
 <span class="ln" id="L140">140</span>          B：素材ごとに利用条件を読む
-<span class="ln" id="L141">141</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L141">141</span>          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
 <span class="ln" id="L142">142</span>        waitFor: advance
 </div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#remix-permission--explanation">会話で読む</a><span class="ln" id="L143">143</span>    - Pura.say:
 <span class="ln" id="L144">144</span>        styles: [pura]
 <span class="ln" id="L145">145</span>        anchor: explanation
-<span class="ln" id="L146">146</span>        text: B。作品に含まれる素材の条件も確認し、必要な表示を残そう。
+<span class="ln" id="L146">146</span>        text: &quot;答えはBです。作品に含まれる素材の条件も確認し、必要な表示を残しましょう。&quot;
 <span class="ln" id="L147">147</span>        waitFor: advance
 </div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#remix-permission--caution-0">会話で読む</a><span class="ln" id="L148">148</span>    - Pura.say:
 <span class="ln" id="L149">149</span>        styles: [pura]
 <span class="ln" id="L150">150</span>        anchor: caution-0
-<span class="ln" id="L151">151</span>        text: この教材の条件を、他の作品から持ってきた音や画像へ流用しない。素材ごとの出典を確認する。
+<span class="ln" id="L151">151</span>        text: &quot;大事なことなので、もう一つ。この教材の条件を、他の作品から持ってきた音や画像へ流用しないでください。素材ごとの出典を確認しましょう。&quot;
 <span class="ln" id="L152">152</span>        waitFor: advance
 </div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#remix-permission--caution-1">会話で読む</a><span class="ln" id="L153">153</span>    - Moko.say:
 <span class="ln" id="L154">154</span>        styles: [moko]
 <span class="ln" id="L155">155</span>        anchor: caution-1
-<span class="ln" id="L156">156</span>        text: クレジットを書くだけで、すべての利用条件を満たせるとは限らない。配布形式や変更の条件も読む。
+<span class="ln" id="L156">156</span>        text: &quot;クレジットを書いただけで、利用条件を全部満たせるとは限らないんだね。どんな形で配るか、変えていいか、その条件も読む。&quot;
 <span class="ln" id="L157">157</span>        waitFor: advance
 </div><span class="ln" id="L158">158</span>    - Moko.setSkin: MokoCelebrate
 <div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#remix-permission--takeaway">会話で読む</a><span class="ln" id="L159">159</span>    - Moko.say:
 <span class="ln" id="L160">160</span>        styles: [moko]
 <span class="ln" id="L161">161</span>        anchor: takeaway
 <span class="ln" id="L162">162</span>        text: |-
-<span class="ln" id="L163">163</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L164">164</span>          作品に含まれる素材の条件も確認し、必要な表示を残そう。
+<span class="ln" id="L163">163</span>          触った場所と結果は、自分で確かめるね。
+<span class="ln" id="L164">164</span>          作品の中の素材も、一つずつ条件を見る。必要な表示は、消さないで残す。
 <span class="ln" id="L165">165</span>        waitFor: advance
 </div><span class="ln" id="L166">166</span>bubbleStyles:
 <span class="ln" id="L167">167</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

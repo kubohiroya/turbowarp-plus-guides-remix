@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: If something is public, can I rename it and hand it out as I like? If I called Grandma's recipe "Moko's Special" without asking, she'd be cross.
+        text: If something is public, can I just rename it and hand it out? If I called Grandma's recipe "Moko's Special", she'd be cross.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So you want to tell being able to see something from knowing the terms for changing and redistributing it?
+        text: You noticed something important. So you want to tell being able to see something from knowing the terms for changing and redistributing it?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want to check the star image and the code separately.
+        text: Yeah. I want to check the star image and the code separately.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,7 +110,7 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can check the source, the terms of use and the record of changes for the code and for each image.
+        text: That matters. Here you will learn to check the source, the terms of use and the record of changes for the code and for each image.
         waitFor: advance
     - Moko.say:
         styles:
@@ -123,7 +123,7 @@ scenes:
           - pura
         anchor: feature-1
         text:
-          - "First check the terms of use of the original project and its assets. "
+          - "That alone does not settle it. First, please check the terms of use of the original project and its assets. "
           - span:
               text: Naming the author
               style: keyword
@@ -141,13 +141,13 @@ scenes:
         styles:
           - pura
         anchor: feature-2
-        text: The practice star in this course was made for it. If you bring in a sound from another project, check the terms for that sound too.
+        text: The practice star in this course was made for it. If you bring in a sound from another project, please check the terms for that sound too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Check where it comes from" for myself. What do I use, and what should I check?
+        text: I'll do "Check where it comes from" properly, too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -183,31 +183,31 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First compare them inside the lesson sprite only. If you move something to another project, save the one you're copying to as well.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First, please compare them inside the lesson sprite only. If you move something to another project, save the one you are copying to as well.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: Open the README, NOTICE and license of this material, and find where the sources of the code and images are written.
+        text: Please open the README, NOTICE and license of this material, and find where the sources of the code and images are written.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-1
-        text: The star in this material is generated from an SVG inside the build script. I won't assume that other assets, such as the pictures of Pura and Moko, are treated the same way. I'll read the note for each.
+        text: It says the star in this material is generated from an SVG inside the build script. But I won't assume the pictures of Pura and Moko and the rest are treated the same way. I'll read the note for each.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-2
-        text: For each asset you bring in, note the author, where you got it, the license, the credits you must show, and what you changed.
+        text: For each asset you bring in, please note the author, where you got it, the license, the credits you must show, and what you changed.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-3
-        text: If I can't find the terms, I won't assume it's allowed just because it's public. I'll choose another asset, or ask whoever provides it.
+        text: What if I can't find the terms? Being public doesn't mean it's allowed. I'll choose another asset, or ask whoever provides it.
         waitFor: advance
     - goto: more
   more:
@@ -246,25 +246,25 @@ scenes:
           Which would you try here?
           A: Write only the name of the project's author
           B: Read the terms of use for each asset
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: B. Check the terms for the assets inside the project too, and keep the credits it needs.
+        text: The answer is B. Please check the terms for the assets inside the project too, and keep the credits it needs.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: Don't apply the terms of this material to sounds or images from other projects. Check the source of each asset.
+        text: One more important thing. Please do not apply the terms of this material to sounds or images from other projects. Check the source of each asset.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: Writing a credit doesn't always meet all the terms of use. I'll also read the conditions about how to distribute and change it.
+        text: Writing a credit doesn't always meet all the terms of use. I'll also read the conditions about how to distribute it and whether I can change it.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -272,8 +272,8 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          I'll check the terms for the assets inside the project too, and keep the credits it needs.
+          I'll check for myself what I touched and what happened.
+          I check the terms for each asset inside the project, too. The credits it needs stay in.
         waitFor: advance
 bubbleStyles:
   pura:

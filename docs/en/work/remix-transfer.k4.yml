@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: When I took it to another project, I lost track of what had changed. It's like moving house and forgetting what you put in which box.
+        text: I took it to another project, and lost track of what had changed. It's like moving house and forgetting what you put in which box.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So you want to check that it was copied without changing how it works, before you start changing it?
+        text: Labels on the boxes would help. So you want to check that it was copied without changing how it works, before you start changing it?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want to see if the original five stars work the same way.
+        text: Yeah. I want to see if the original five stars work the same way in their new home.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,24 +110,24 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can copy or move a sprite in small steps, and check that it works as before in its new place.
+        text: Certainly. Here you will learn to copy or move a sprite in small steps, and check that it works as before in its new place.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: Once it's copied, let's change all the numbers and colors!
+        text: It's copied! Right, let's change all the numbers and colors in one go!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "First, "
+          - "Please wait just a little. First, "
           - span:
               text: run it under the same conditions as the original
               style: keyword
-          - . If something is different right after the move, you can look for what was missed in the copy. If it's the same, go on to your changes.
+          - . If something is different right after the move, you can look for what was missed in the copy. If it is the same, you can go on to your changes.
         figure:
           asset: figure_remix_transfer
           alt: A diagram about moving a little at a time
@@ -137,13 +137,13 @@ scenes:
         styles:
           - pura
         anchor: feature-2
-        text: Duplicate the lesson sprite and give it another name, then click the G script in the copy and compare it with the original.
+        text: Please duplicate the lesson sprite and give it another name, then click the G script in the copy and compare it with the original.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Move a little at a time" for myself. What do I use, and what should I check?
+        text: OK. I'll try "Move a little at a time", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -179,20 +179,20 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First compare them inside the lesson sprite only. If you move something to another project, save the one you're copying to as well.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. G lines up the original's five stars, and H lines up three stars for the changed idea. First, please compare them inside the lesson sprite only. If you move something to another project, save the one you are copying to as well.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
         point: sprite.list
-        text: Duplicate the lesson sprite, or export it as a sprite and load it into another practice project. Save the original project and the one you're copying to first.
+        text: Please save the original project and the one you are copying to first. Then duplicate the lesson sprite, or export it as a sprite and load it into another practice project.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-1
-        text: I'll give the copied sprite a name that shows which version it came from. Then I'll run the G script from the code area.
+        text: I'll give the copied sprite a name that shows which version it came from. That's the label on the box. Then I run the G script from the code area!
         figure:
           asset: result_transfer_practice_1
           alt: The hat of the G script is outlined in red. Right after running it, five stars are lined up. After 1.8 seconds, there are no stars.
@@ -202,7 +202,7 @@ scenes:
         styles:
           - pura
         anchor: practice-2
-        text: Check that there are 5 stars with a spacing of 60 that disappear after about 1.8 seconds, and check where the variables belong. Read whether the definition and the clone hat it needs are still there.
+        text: Please check that there are 5 stars with a spacing of 60 that disappear after about 1.8 seconds, and check where the variables belong. Please also read whether the definition and the clone hat it needs are still there.
         figure:
           asset: blocks_transfer_check
           alt: 'From the top: the G script, the definition "line up stars" and the "when I start as a clone" script. "line up stars 5 60", the define hat, the clone hat and "wait 1.8 seconds" are outlined in red.'
@@ -212,7 +212,7 @@ scenes:
         styles:
           - moko
         anchor: practice-3
-        text: I'll check that I haven't set off any other sprites in the project I copied to. Once it works the same, I'll start the next change.
+        text: I'll check that I haven't set off any other sprites in the project I copied to, too. Once it works the same, I can finally start the next change!
         waitFor: advance
     - goto: more
   more:
@@ -251,25 +251,25 @@ scenes:
           Which would you try here?
           A: Copy it and change how it works at the same time
           B: Check how it works right after the move
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: B. If you get it working the same first, it's easier to look into the effects of later changes.
+        text: The answer is B. If you get it working the same first, it is easier to look into the effects of later changes.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: If you press G on the keyboard, the original and the copy may both react. While you compare, click the script you want to run.
+        text: Please note that if you press G on the keyboard, the original and the copy may both react. While you compare, please click the script you want to run.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: If there are variables, messages or costumes with the same name, I'll check that it uses the ones I meant.
+        text: What if there are variables, messages or costumes with the same name? I'll check which one it uses, and that it's the one I meant.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -277,8 +277,8 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          If I get it working the same first, it's easier to look into the effects of later changes.
+          I'll check for myself what I touched and what happened.
+          Get it working the same first. Then when I change something, I can tell what it did!
         waitFor: advance
 bubbleStyles:
   pura:
